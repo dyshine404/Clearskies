@@ -110,7 +110,7 @@ const ImageScene: React.FC<{ lesson: Lesson; scene: Scene; credits: Credits; fra
       </AbsoluteFill>
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0.25) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 65%, rgba(0,0,0,0.55) 100%)" }} />
       <Heading text={scene.heading} color={lesson.color} />
-      <div style={{ position: "absolute", top: 48, right: 40, maxWidth: 420, textAlign: "right", color: "rgba(255,255,255,0.8)", fontFamily: sans, fontSize: 15, textShadow: "0 1px 3px #000" }}>
+      <div style={{ position: "absolute", top: 48, right: 40, maxWidth: 420, textAlign: "right", color: "rgba(255,255,255,0.92)", fontFamily: sans, fontSize: 15, background: "rgba(10,8,6,0.62)", padding: "6px 10px", borderRadius: 6 }}>
         {credit.caption}
       </div>
     </AbsoluteFill>

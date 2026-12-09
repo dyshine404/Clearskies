@@ -1,0 +1,30 @@
+import { levelFor, useProgress } from "../progress";
+
+export function Header() {
+  const s = useProgress();
+  const lvl = levelFor(s.xp);
+  return (
+    <header className="header">
+      <a href="#/" className="brand">
+        <span className="brand-mark">RR</span>
+        <span>
+          <strong>Roots Rising</strong>
+          <small>African American Studies</small>
+        </span>
+      </a>
+      <nav className="nav">
+        <a href="#/">Lessons</a>
+        <a href="#/rewards">Rewards</a>
+        <a href="#/about">Sources</a>
+      </nav>
+      <a href="#/rewards" className="hud" title="Your level and XP">
+        <span className="hud-streak" title="Daily streak">🔥 {s.streak}</span>
+        <span className="hud-level">
+          Lv {lvl.index} · {lvl.name}
+          <span className="bar"><span style={{ width: `${Math.round(lvl.pct * 100)}%` }} /></span>
+        </span>
+        <span className="hud-xp">{s.xp} XP</span>
+      </a>
+    </header>
+  );
+}

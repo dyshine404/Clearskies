@@ -1,0 +1,62 @@
+import { useEffect, useState } from "react";
+import { Dashboard } from "./views/Dashboard";
+import { LessonView } from "./views/LessonView";
+import { QuizView } from "./views/QuizView";
+import { Rewards } from "./views/Rewards";
+import { About } from "./views/About";
+import { Certificate } from "./views/Certificate";
+import { PopQuiz, usePopQuizScheduler } from "./components/PopQuiz";
+import { Toasts } from "./components/Toasts";
+import { Header } from "./components/Header";
+import { checkIn } from "./progress";
+import { PopItem } from "./data";
+
+export function useRoute() {
+  const [hash, setHash] = useState(() => window.location.hash || "#/");
+  useEffect(() => {
+    const on = () => {
+      setHash(window.location.hash || "#/");
+      window.scrollTo(0, 0);
+    };
+    window.addEventListener("hashchange", on);
+    return () => window.removeEventListener("hashchange", on);
+  }, []);
+  return hash.replace(/^#/, "").split("/").filter(Boolean);
+}
+
+export const go = (path: string) => {
+  window.location.hash = path;
+};
+
+export default function App() {
+  const route = useRoute();
+  const [pop, setPop] = useState<PopItem | null>(null);
+  const busy = route[0] === "lesson" && route[2] === "quiz";
+  const { trigger } = usePopQuizScheduler({ paused: busy || !!pop, onFire: setPop });
+
+  useEffect(() => checkIn(), []);
+
+  let view;
+  if (route[0] === "lesson" && route[1] && route[2] === "quiz") view = <QuizView id={route[1]} />;
+  else if (route[0] === "lesson" && route[1]) view = <LessonView id={route[1]} onMilestone={(id) => trigger(id, 0.6)} />;
+  else if (route[0] === "rewards") view = <Rewards />;
+  else if (route[0] === "about") view = <About />;
+  else if (route[0] === "certificate") view = <Certificate />;
+  else view = <Dashboard onPop={() => trigger(undefined, 1)} />;
+
+  return (
+    <>
+      <Header />
+      <main className="main">{view}</main>
+      <footer className="footer">
+        <div className="kente" />
+        <p>
+          Roots Rising · Content checked against the National Archives, Library of Congress, National Park Service,
+          Smithsonian, and other reliable sources. <a href="#/about">Sources &amp; credits</a>
+        </p>
+      </footer>
+      {pop && <PopQuiz item={pop} onClose={() => setPop(null)} />}
+      <Toasts />
+    </>
+  );
+}

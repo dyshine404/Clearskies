@@ -1,2 +1,55 @@
-# Clearskies
-A weather tracking app that sends user notifications !!
+# Roots Rising: African American Studies
+
+An interactive learning app that covers African American history from the great kingdoms of West Africa to the present.
+
+**What's inside**
+
+- **8 narrated video lessons.** Each video is built in code with [Remotion](https://www.remotion.dev). It uses public-domain archival images from the Library of Congress, plus captions and a human-sounding narrator.
+- **Free, open-source voices.** Narration and the "Listen to this reading" audio come from [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M), an Apache-2.0 neural text-to-speech model. Two narrators alternate between lessons.
+- **Readings, key terms, and sources** for every lesson.
+- **Quizzes.** Each lesson has 5 multiple-choice questions with explanations. Answer order is shuffled on every attempt, and 4/5 passes.
+- **Pop quizzes.** Surprise true/false questions with a 20-second timer. They pop up every few minutes, sometimes right after a video or reading, or whenever you tap "Pop quiz me".
+- **Rewards.** Earn XP, climb 8 levels (Seeker → Elder), keep a daily streak, collect 14 badges and 8 Era Seals, and print a graduation certificate.
+
+## Accuracy
+
+Every claim was written from reliable sources: the National Archives, Library of Congress, National Park Service, Smithsonian NMAAHC/NMAH, the U.S. Senate and House historians, Stanford's King Institute, SlaveVoyages.org, ASALH, NobelPrize.org, Pulitzer.org, and Britannica. Two independent fact-checking passes then verified each lesson claim by claim, and their corrections were applied. Estimates and debated points are labeled as such. The lessons also correct common myths (for example, Harriet Tubman made about 13 trips and guided about 70 people, not "19 trips and 300 people"). Each lesson lists its sources in the app.
+
+## Project layout
+
+```
+content/lessons.json             all lesson text, video scripts, quizzes, pop quizzes, sources
+content/image-credits.json       Library of Congress image credits and rights statements
+content/narration-manifest.json  narration clip durations (generated)
+scripts/                         TTS generation (Kokoro) for video narration and readings
+video/                           Remotion project that renders the lesson videos
+app/                             React + Vite web app (videos, audio and posters live in app/public)
+```
+
+## Run the app
+
+```bash
+cd app
+npm install
+npm run dev      # http://localhost:5173
+npm run build    # static site in app/dist, deployable to any static host
+```
+
+Progress is stored in the browser's localStorage.
+
+## Regenerate the media (optional)
+
+```bash
+# 1. Voices: Kokoro-82M via kokoro-onnx
+python3 -m venv .venv && .venv/bin/pip install kokoro-onnx soundfile numpy
+curl -LO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+curl -LO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+cd scripts
+../.venv/bin/python generate_narration.py     --model ../kokoro-v1.0.onnx --voices ../voices-v1.0.bin
+../.venv/bin/python generate_reading_audio.py --model ../kokoro-v1.0.onnx --voices ../voices-v1.0.bin
+
+# 2. Videos (Remotion). Writes app/public/videos/<lesson>.mp4 and .jpg posters
+cd ../video && npm install && npm run render
+```
+
+To edit a lesson, change `content/lessons.json`, then regenerate the narration and re-render that video with `npm run render -- <lesson-id>`.

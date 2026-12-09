@@ -132,3 +132,4 @@ dist
 # generated narration clips (regenerate with scripts/generate_narration.py)
 video/public/audio/
 video/public/image-credits.json
+__pycache__/

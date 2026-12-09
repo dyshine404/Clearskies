@@ -1,1 +1,292 @@
-{"missing":[]}
+{
+  "cudjo": {
+    "file": "images/cudjo.jpg",
+    "title": "Kazoola (plate in Historic sketches of the South, by Emma Langdon Roche)",
+    "caption": "Cudjo Lewis (Kossola), Clotilda survivor, Africatown, Alabama. Published 1914",
+    "creator": "Emma Langdon Roche (author); photographer unknown",
+    "date": "1914",
+    "url": "https://www.loc.gov/item/14014314/",
+    "rights": "No rights advisory given; published in the United States in 1914 (public domain).",
+    "source": "Library of Congress"
+  },
+  "catalan_atlas": {
+    "file": "images/catalan_atlas.jpg",
+    "title": "Mapamondi [facsimile of the Catalan Atlas of 1375]",
+    "caption": "Mansa Musa of Mali on the Catalan Atlas, 1375 (detail, 1959 facsimile)",
+    "creator": "Attributed to Abraham Cresques; facsimile Barcelona, 1959",
+    "date": "1375 (facsimile 1959)",
+    "url": "https://www.loc.gov/item/2010587630/",
+    "rights": "No rights advisory given; faithful facsimile of a 1375 manuscript map (public domain).",
+    "source": "Library of Congress"
+  },
+  "tubman": {
+    "file": "images/tubman.jpg",
+    "title": "[Portrait of Harriet Tubman] / Powelson, photographer, 77 Genesee St., Auburn, New York.",
+    "caption": "Harriet Tubman, c. 1868–69. Photo by Benjamin F. Powelson",
+    "creator": "Benjamin F. Powelson",
+    "date": "1868 or 1869",
+    "url": "https://www.loc.gov/item/2018645050/",
+    "rights": "No known restrictions on publication.",
+    "source": "Library of Congress"
+  },
+  "douglass": {
+    "file": "images/douglass.jpg",
+    "title": "[Frederick Douglass, head-and-shoulders portrait, facing right]",
+    "caption": "Frederick Douglass, 1870. Photo by George Francis Schreiber",
+    "creator": "George Francis Schreiber",
+    "date": "1870",
+    "url": "https://www.loc.gov/item/2004671911/",
+    "rights": "No known restrictions on publication.",
+    "source": "Library of Congress"
+  },
+  "sojourner": {
+    "file": "images/sojourner.jpg",
+    "title": "Sojourner Truth",
+    "caption": "Sojourner Truth, 1864: \"I sell the shadow to support the substance\"",
+    "creator": "Unknown photographer",
+    "date": "1864",
+    "url": "https://www.loc.gov/item/98501244/",
+    "rights": "No known restrictions on publication.",
+    "source": "Library of Congress"
+  },
+  "wells": {
+    "file": "images/wells.jpg",
+    "title": "[Ida B. Wells, head-and-shoulders portrait, facing slightly right]",
+    "caption": "Ida B. Wells, engraved portrait published 1891",
+    "creator": "Unknown",
+    "date": "1891",
+    "url": "https://www.loc.gov/item/93505758/",
+    "rights": "No known restrictions on publication.",
+    "source": "Library of Congress"
+  },
+  "dubois": {
+    "file": "images/dubois.jpg",
+    "title": "W.E.B. (William Edward Burghardt) Du Bois, 1868-1963",
+    "caption": "W. E. B. Du Bois, 1919. Photo by C. M. Battey",
+    "creator": "C. M. (Cornelius Marion) Battey",
+    "date": "1919",
+    "url": "https://www.loc.gov/item/2003681451/",
+    "rights": "No known restrictions on publication.",
+    "source": "Library of Congress"
+  },
+  "hughes": {
+    "file": "images/hughes.jpg",
+    "title": "Mr. Langston Hughes, Negro poet and playwright. Chicago, Illinois",
+    "caption": "Langston Hughes in Chicago, April 1942. Photo by Jack Delano",
+    "creator": "Jack Delano (U.S. Farm Security Administration/Office of War Information)",
+    "date": "1942",
+    "url": "https://www.loc.gov/item/2017830101/",
+    "rights": "No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White Photographs https://www.loc.gov/rr/print/res/071_fsab.html",
+    "source": "Library of Congress"
+  },
+  "hurston": {
+    "file": "images/hurston.jpg",
+    "title": "[Zora Hurston, half-length portrait, standing, facing slightly left, beating the hountar, or mama drum]",
+    "caption": "Zora Neale Hurston playing the hountar, or mama drum, 1937",
+    "creator": "New York World-Telegram & Sun",
+    "date": "1937",
+    "url": "https://www.loc.gov/item/93513271/",
+    "rights": "No known restrictions on publication for NYWT&S staff photographs. For information see \"New York World-Telegram & Sun...\" https://hdl.loc.gov/loc.pnp/res.076.nyw",
+    "source": "Library of Congress"
+  },
+  "ellington": {
+    "file": "images/ellington.jpg",
+    "title": "[Portrait of Duke Ellington, Paramount Theater, New York, N.Y., ca. Sept. 1946]",
+    "caption": "Duke Ellington at the Paramount Theater, New York, c. 1946. Photo by William P. Gottlieb",
+    "creator": "William P. Gottlieb",
+    "date": "c. 1946",
+    "url": "https://www.loc.gov/item/2023867643/",
+    "rights": "Mr. Gottlieb has dedicated these works to the public domain, but rights of privacy and publicity may apply.",
+    "source": "Library of Congress"
+  },
+  "malcolm": {
+    "file": "images/malcolm.jpg",
+    "title": "[Malcolm X at a press conference given by Martin Luther King at the U.S. Capitol about the Senate debate on the Civil Rights Act of 1964]",
+    "caption": "Malcolm X at the U.S. Capitol, March 26, 1964. Photo by Marion S. Trikosko",
+    "creator": "Marion S. Trikosko (U.S. News & World Report)",
+    "date": "1964-03-26",
+    "url": "https://www.loc.gov/item/2003688131/",
+    "rights": "No known restrictions on publication.",
+    "source": "Library of Congress"
+  },
+  "carmichael": {
+    "file": "images/carmichael.jpg",
+    "title": "Black Panther Convention, Lincoln Memorial",
+    "caption": "Black Panther Party convention at the Lincoln Memorial, June 19, 1970",
+    "creator": "Thomas J. O'Halloran and Warren K. Leffler (U.S. News & World Report)",
+    "date": "1970-06-19",
+    "url": "https://www.loc.gov/item/2003688170/",
+    "rights": "No known restrictions on publication.",
+    "source": "Library of Congress"
+  },
+  "chisholm": {
+    "file": "images/chisholm.jpg",
+    "title": "Congresswoman Shirley Chisholm announcing her candidacy for presidential nomination",
+    "caption": "Shirley Chisholm announces her run for president, Jan. 25, 1972",
+    "creator": "Thomas J. O'Halloran (U.S. News & World Report)",
+    "date": "1972-01-25",
+    "url": "https://www.loc.gov/item/2003688123/",
+    "rights": "No known restrictions on publication.",
+    "source": "Library of Congress"
+  },
+  "obama": {
+    "file": "images/obama.jpg",
+    "title": "Official portrait of President-elect Barack Obama",
+    "caption": "Barack Obama, official portrait, January 2009. Photo by Pete Souza",
+    "creator": "Pete Souza",
+    "date": "2009-01-13",
+    "url": "https://www.loc.gov/item/2010647151/",
+    "rights": "No known restrictions on publication.",
+    "source": "Library of Congress"
+  },
+  "march": {
+    "file": "images/march.jpg",
+    "title": "Civil rights March on Washington, D.C.",
+    "caption": "Marchers at the March on Washington, August 28, 1963. Photo by Warren K. Leffler",
+    "creator": "Warren K. Leffler (U.S. News & World Report)",
+    "date": "1963-08-28",
+    "url": "https://www.loc.gov/item/2003654393/",
+    "rights": "No known restrictions on publication.",
+    "source": "Library of Congress"
+  },
+  "selma": {
+    "file": "images/selma.jpg",
+    "title": "[Participants, some carrying American flags, marching in the civil rights march from Selma to Montgomery, Alabama in 1965]",
+    "caption": "Marchers carry flags on the Selma to Montgomery march, 1965. Photo by Peter Pettus",
+    "creator": "Peter Pettus",
+    "date": "1965 (printed 1999-2000)",
+    "url": "https://www.loc.gov/item/2003675345/",
+    "rights": "No known restrictions on publication.",
+    "source": "Library of Congress"
+  },
+  "brown": {
+    "file": "images/brown.jpg",
+    "title": "Thurgood Marshall, attorney for the NAACP",
+    "caption": "Thurgood Marshall, NAACP attorney who argued Brown v. Board, 1957",
+    "creator": "Thomas J. O'Halloran (U.S. News & World Report)",
+    "date": "1957-09-17",
+    "url": "https://www.loc.gov/item/2003688132/",
+    "rights": "No known restrictions on publication.",
+    "source": "Library of Congress"
+  },
+  "slave_auction": {
+    "file": "images/slave_auction.jpg",
+    "title": "Slave auction at Richmond, Virginia",
+    "caption": "Slave auction at Richmond, Virginia. Illustrated London News, Sept. 27, 1856",
+    "creator": "The Illustrated London News",
+    "date": "1856",
+    "url": "https://www.loc.gov/item/98510266/",
+    "rights": "No known restrictions on publication.",
+    "source": "Library of Congress"
+  },
+  "plantation": {
+    "file": "images/plantation.jpg",
+    "title": "Five generations on Smith's Plantation, Beaufort, South Carolina",
+    "caption": "Five generations on Smith's Plantation, Beaufort, S.C., 1862. Photo by Timothy O'Sullivan",
+    "creator": "Timothy H. O'Sullivan",
+    "date": "1862",
+    "url": "https://www.loc.gov/item/98504449/",
+    "rights": "No known restrictions on publication.",
+    "source": "Library of Congress"
+  },
+  "tubman_raid": {
+    "file": "images/tubman_raid.jpg",
+    "title": "[2nd South Carolina Infantry Regiment raid on rice plantation, Combahee, South Carolina, and escaped slave named Gordon]",
+    "caption": "Raid on the Combahee River plantations, S.C. Harper's Weekly, July 4, 1863",
+    "creator": "Harper's Weekly",
+    "date": "1863-07-04",
+    "url": "https://www.loc.gov/item/2014645368/",
+    "rights": "No known restrictions on publication.",
+    "source": "Library of Congress"
+  },
+  "emancipation": {
+    "file": "images/emancipation.jpg",
+    "title": "Reading the Emancipation Proclamation / H.W. Herrick, del., J.W. Watts, sc.",
+    "caption": "Reading the Emancipation Proclamation. Engraving after H. W. Herrick, c. 1864",
+    "creator": "Henry Walker Herrick (artist); James W. Watts (engraver)",
+    "date": "c. 1864",
+    "url": "https://www.loc.gov/item/2003678043/",
+    "rights": "No known restrictions on publication.",
+    "source": "Library of Congress"
+  },
+  "first_legislators": {
+    "file": "images/first_legislators.jpg",
+    "title": "The first colored senator and representatives - in the 41st and 42nd Congress of the United States",
+    "caption": "The first Black senator and representatives, incl. Hiram Revels. Currier & Ives, 1872",
+    "creator": "Currier & Ives",
+    "date": "1872",
+    "url": "https://www.loc.gov/item/98501907/",
+    "rights": "No known restrictions on publication.",
+    "source": "Library of Congress"
+  },
+  "freedmen_school": {
+    "file": "images/freedmen_school.jpg",
+    "title": "The Misses Cooke's school room, Freedman's Bureau, Richmond, Va. / from a sketch by Jas. E. Taylor.",
+    "caption": "Freedmen's Bureau school room, Richmond, Virginia, 1866. Sketch by James E. Taylor",
+    "creator": "James E. Taylor (Frank Leslie's Illustrated Newspaper)",
+    "date": "1866",
+    "url": "https://www.loc.gov/item/98510871/",
+    "rights": "No known restrictions on publication.",
+    "source": "Library of Congress"
+  },
+  "tulsa": {
+    "file": "images/tulsa.jpg",
+    "title": "Little Africa on fire, Tulsa, Okla. Race riot, June 1st, 1921",
+    "caption": "Smoke rises over Greenwood during the Tulsa Race Massacre, June 1, 1921",
+    "creator": "Unknown (American National Red Cross photograph collection)",
+    "date": "1921-06-01",
+    "url": "https://www.loc.gov/item/2017679764/",
+    "rights": "No known restrictions on publication. (American National Red Cross photograph collection)",
+    "source": "Library of Congress"
+  },
+  "colored_sign": {
+    "file": "images/colored_sign.jpg",
+    "title": "Negro drinking at \"Colored\" water cooler in streetcar terminal, Oklahoma City, Oklahoma",
+    "caption": "A segregated \"Colored\" water cooler, Oklahoma City, 1939. Photo by Russell Lee",
+    "creator": "Russell Lee (U.S. Farm Security Administration)",
+    "date": "1939-07",
+    "url": "https://www.loc.gov/item/2017740552/",
+    "rights": "No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White Photographs https://www.loc.gov/rr/print/res/071_fsab.html",
+    "source": "Library of Congress"
+  },
+  "migration": {
+    "file": "images/migration.jpg",
+    "title": "Group of Florida migrants on their way to Cranberry, New Jersey, to pick potatoes. Near Shawboro, North Carolina",
+    "caption": "Florida migrant workers traveling north to New Jersey, 1940. Photo by Jack Delano",
+    "creator": "Jack Delano (U.S. Farm Security Administration)",
+    "date": "1940-07",
+    "url": "https://www.loc.gov/item/2017791105/",
+    "rights": "No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White Photographs https://www.loc.gov/rr/print/res/071_fsab.html",
+    "source": "Library of Congress"
+  },
+  "usct": {
+    "file": "images/usct.jpg",
+    "title": "[District of Columbia. Company E, 4th U.S. Colored Infantry, at Fort Lincoln]",
+    "caption": "Company E, 4th U.S. Colored Infantry, at Fort Lincoln, D.C., c. 1863–66",
+    "creator": "William Morris Smith",
+    "date": "between 1863 and 1866",
+    "url": "https://www.loc.gov/item/2018667050/",
+    "rights": "No known restrictions on publication.",
+    "source": "Library of Congress"
+  },
+  "sahara": {
+    "file": "images/sahara.jpg",
+    "title": "Mapamondi [facsimile of the Catalan Atlas of 1375]",
+    "caption": "A camel rider and tents in the Sahara, as drawn on the Catalan Atlas, 1375 (detail, 1959 facsimile)",
+    "creator": "Attributed to Abraham Cresques; facsimile Barcelona, 1959",
+    "date": "1375 (facsimile 1959)",
+    "url": "https://www.loc.gov/item/2010587630/",
+    "rights": "No rights advisory given; faithful facsimile of a 1375 manuscript map (public domain).",
+    "source": "Library of Congress"
+  },
+  "missing": [
+    "griot",
+    "timbuktu",
+    "slave_ship",
+    "jamestown",
+    "harlem_street",
+    "parks",
+    "sitin",
+    "woodson"
+  ]
+}

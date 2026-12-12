@@ -1,9 +1,13 @@
 import { CREDITS, LESSONS } from "../data";
 import { useState } from "react";
 import { resetProgress } from "../progress";
+import { LEVEL_INFO, LevelId } from "../data";
+import { deleteProfile, updateProfile, useActiveProfile } from "../profiles";
 
 export function About() {
   const [confirming, setConfirming] = useState(false);
+  const [removing, setRemoving] = useState(false);
+  const me = useActiveProfile()!;
   return (
     <div className="page about">
       <p className="eyebrow">About this app</p>
@@ -50,8 +54,24 @@ export function About() {
         </p>
       </section>
       <section>
+        <h2>Learner profile &amp; difficulty</h2>
+        <p>
+          Signed in as {me.avatar} <b>{me.name}</b>, age {me.age}. The level is set from the learner's age when the
+          profile is created. A parent or teacher can change it here at any time.
+        </p>
+        <div className="level-choices">
+          {(Object.keys(LEVEL_INFO) as LevelId[]).map((l) => (
+            <button key={l} className={`level-choice ${me.level === l ? "on" : ""}`} onClick={() => updateProfile(me.id, { level: l })} aria-pressed={me.level === l}>
+              <b>{LEVEL_INFO[l].icon} {LEVEL_INFO[l].name}</b>
+              <small>{LEVEL_INFO[l].ages}</small>
+              <span>{LEVEL_INFO[l].blurb}</span>
+            </button>
+          ))}
+        </div>
+      </section>
+      <section>
         <h2>Your data</h2>
-        <p>Your progress is saved only in this browser (localStorage). Nothing is sent to a server.</p>
+        <p>Profiles and progress are saved only in this browser, on this device. Nothing is sent to a server, so a learner's progress does not follow them to another device.</p>
         {!confirming ? (
           <button className="btn ghost" onClick={() => setConfirming(true)}>Reset my progress</button>
         ) : (
@@ -59,6 +79,15 @@ export function About() {
             Erase all XP, badges, and progress?{" "}
             <button className="btn primary" onClick={() => { resetProgress(); setConfirming(false); }}>Yes, reset</button>{" "}
             <button className="btn ghost" onClick={() => setConfirming(false)}>Cancel</button>
+          </p>
+        )}{" "}
+        {!removing ? (
+          <button className="btn ghost" onClick={() => setRemoving(true)}>Delete this profile</button>
+        ) : (
+          <p>
+            Delete {me.name}'s profile and all its progress?{" "}
+            <button className="btn primary" onClick={() => deleteProfile(me.id)}>Yes, delete</button>{" "}
+            <button className="btn ghost" onClick={() => setRemoving(false)}>Cancel</button>
           </p>
         )}
       </section>

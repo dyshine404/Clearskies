@@ -6,9 +6,11 @@ An interactive learning app that covers African American history from the great 
 
 - **8 narrated video lessons.** Each video is built in code with [Remotion](https://www.remotion.dev). It uses public-domain archival images from the Library of Congress, plus captions and a human-sounding narrator.
 - **Free, open-source voices.** Narration and the "Listen to this reading" audio come from [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M), an Apache-2.0 neural text-to-speech model. Two narrators alternate between lessons.
+- **Learner profiles.** Each learner signs in to their own profile (nickname, avatar, age, optional 4-digit secret code) with separate XP, badges and progress. Profiles are stored in the browser on that device only.
+- **Difficulty by age.** Explorer (ages 6–8): short simple readings, 3-question quizzes with 3 choices, 30-second pop quizzes. Trailblazer (9–12): clearer shorter readings, 5-question quizzes, 20 seconds. Scholar (13–18): full readings, 7-question quizzes with challenge questions, 15 seconds. A parent or teacher can change a learner's level on the Sources page. Level content lives in `content/levels.json`.
 - **Readings, key terms, and sources** for every lesson.
 - **Quizzes.** Each lesson has 5 multiple-choice questions with explanations. Answer order is shuffled on every attempt, and 4/5 passes.
-- **Pop quizzes.** Surprise true/false questions with a 20-second timer. They pop up every few minutes, sometimes right after a video or reading, or whenever you tap "Pop quiz me".
+- **Pop quizzes.** Surprise true/false questions with a timer. They can appear a few seconds after a video, reading or quiz, when a learner returns to the lesson list, or at a random moment every few minutes. Each moment only has a chance of setting one off, so learners can't predict them.
 - **Rewards.** Earn XP, climb 8 levels (Seeker → Elder), keep a daily streak, collect 14 badges and 8 Era Seals, and print a graduation certificate.
 
 ## Accuracy

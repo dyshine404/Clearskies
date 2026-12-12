@@ -1,47 +1,84 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { PopItem, lessonById } from "../data";
+import { LEVEL_INFO, PopItem, lessonById } from "../data";
+import { useActiveProfile } from "../profiles";
 import { answerPop, pickPop, XP } from "../progress";
 
-const LIMIT = 20; // seconds to answer
+export type Milestone = "video" | "reading" | "quiz" | "home" | "open";
+
+/** How likely a surprise quiz is after each kind of moment. Nothing is guaranteed, so learners can't predict it. */
+const CHANCE: Record<Milestone, number> = { video: 0.6, reading: 0.5, quiz: 0.45, home: 0.3, open: 0.15 };
+const MIN_GAP_MS = 45_000; // never two pop quizzes back to back
+const DROUGHT_LIMIT = 3; // ...but after 3 quiet moments in a row, the next one always fires
 
 /**
- * Fires surprise pop quizzes: on a random timer (every ~2–4 minutes of active use),
- * and sometimes right after the learner finishes a video or reading.
+ * Surprise pop quizzes. They can appear:
+ *  - a few seconds after a learner finishes a video, a reading or a quiz, returns to the lesson list
+ *    or opens a lesson (each with its own odds, after a random 1.5–7 second pause), and
+ *  - at a random moment every 100–300 seconds while the app is in use.
+ * They never interrupt a quiz in progress or a playing video, and wait until the learner is free.
  */
 export function usePopQuizScheduler({ paused, onFire }: { paused: boolean; onFire: (p: PopItem) => void }) {
   const pausedRef = useRef(paused);
   pausedRef.current = paused;
-  const fire = useCallback(
-    (lesson?: string) => {
+  const lastPop = useRef(0);
+  const drought = useRef(0);
+  const pending = useRef<number | null>(null);
+
+  const blocked = () =>
+    pausedRef.current ||
+    document.visibilityState !== "visible" ||
+    Array.from(document.querySelectorAll("video, audio")).some((m) => !(m as HTMLMediaElement).paused);
+
+  // Try to show a quiz now; if the learner is busy, keep trying for about a minute.
+  const attempt = useCallback(
+    (lesson: string | undefined, triesLeft: number) => {
+      if (pending.current) window.clearTimeout(pending.current);
+      pending.current = null;
+      if (blocked()) {
+        if (triesLeft > 0) pending.current = window.setTimeout(() => attempt(lesson, triesLeft - 1), 4000);
+        return;
+      }
       const item = pickPop(lesson);
-      if (item) onFire(item);
+      if (!item) return;
+      lastPop.current = Date.now();
+      drought.current = 0;
+      onFire(item);
     },
     [onFire],
   );
+
   useEffect(() => {
     let t: number;
     const schedule = () => {
-      const delay = (120 + Math.random() * 120) * 1000;
       t = window.setTimeout(() => {
-        const videoPlaying = Array.from(document.querySelectorAll("video, audio")).some((v) => !(v as HTMLMediaElement).paused);
-        if (!pausedRef.current && !videoPlaying && document.visibilityState === "visible") fire();
+        if (Date.now() - lastPop.current > MIN_GAP_MS && !blocked()) attempt(undefined, 0);
         schedule();
-      }, delay);
+      }, (100 + Math.random() * 200) * 1000);
     };
     schedule();
-    return () => window.clearTimeout(t);
-  }, [fire]);
-  const trigger = useCallback(
-    (lesson: string | undefined, chance: number) => {
-      if (pausedRef.current || Math.random() > chance) return;
-      window.setTimeout(() => fire(lesson), 900);
+    return () => {
+      window.clearTimeout(t);
+      if (pending.current) window.clearTimeout(pending.current);
+    };
+  }, [attempt]);
+
+  const milestone = useCallback(
+    (kind: Milestone, lesson?: string) => {
+      if (Date.now() - lastPop.current < MIN_GAP_MS || pending.current) return;
+      const due = drought.current >= DROUGHT_LIMIT && kind !== "open";
+      if (!due && Math.random() > CHANCE[kind]) {
+        drought.current += 1;
+        return;
+      }
+      pending.current = window.setTimeout(() => attempt(lesson, 15), 1500 + Math.random() * 5500);
     },
-    [fire],
+    [attempt],
   );
-  return { trigger };
+  return { milestone };
 }
 
 export function PopQuiz({ item, onClose }: { item: PopItem; onClose: () => void }) {
+  const LIMIT = LEVEL_INFO[useActiveProfile()?.level ?? "trailblazer"].popSeconds; // younger learners get more time
   const [left, setLeft] = useState(LIMIT);
   const [answer, setAnswer] = useState<boolean | null>(null);
   const [timedOut, setTimedOut] = useState(false);
@@ -60,7 +97,7 @@ export function PopQuiz({ item, onClose }: { item: PopItem; onClose: () => void 
       }
     }, 200);
     return () => window.clearInterval(iv);
-  }, [done, item.id]);
+  }, [done, item.id, LIMIT]);
 
   const choose = (v: boolean) => {
     if (done) return;

@@ -10,6 +10,8 @@ import { Toasts } from "./components/Toasts";
 import { Header } from "./components/Header";
 import { checkIn } from "./progress";
 import { PopItem } from "./data";
+import { ProfileGate } from "./views/ProfileGate";
+import { useActiveProfile } from "./profiles";
 
 /**
  * Routes are plain hashes (#lessons, #lesson-<id>, #quiz-<id>, #rewards, #sources, #certificate)
@@ -35,17 +37,30 @@ export default function App() {
   const route = useRoute();
   const [pop, setPop] = useState<PopItem | null>(null);
   const busy = route[0] === "lesson" && route[2] === "quiz";
-  const { trigger } = usePopQuizScheduler({ paused: busy || !!pop, onFire: setPop });
+  const me = useActiveProfile();
+  const { milestone } = usePopQuizScheduler({ paused: busy || !!pop || !me, onFire: setPop });
+  const page = route.join("/");
 
-  useEffect(() => checkIn(), []);
+  useEffect(() => {
+    if (me) checkIn();
+  }, [me]);
+
+  // Arriving on the lesson list or opening a lesson can (sometimes) set off a surprise quiz.
+  useEffect(() => {
+    if (!me) return;
+    if (route[0] === "lesson" && !route[2]) milestone("open", route[1]);
+    else if (route[0] !== "lesson" && route[0] !== "sources" && route[0] !== "certificate") milestone("home");
+  }, [page, me]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  if (!me) return <ProfileGate />;
 
   let view;
-  if (route[0] === "lesson" && route[1] && route[2] === "quiz") view = <QuizView id={route[1]} />;
-  else if (route[0] === "lesson" && route[1]) view = <LessonView id={route[1]} onMilestone={(id) => trigger(id, 0.6)} />;
+  if (route[0] === "lesson" && route[1] && route[2] === "quiz") view = <QuizView key={route[1]} id={route[1]} onDone={(id) => milestone("quiz", id)} />;
+  else if (route[0] === "lesson" && route[1]) view = <LessonView id={route[1]} onMilestone={(id, kind) => milestone(kind, id)} />;
   else if (route[0] === "rewards") view = <Rewards />;
   else if (route[0] === "sources") view = <About />;
   else if (route[0] === "certificate") view = <Certificate />;
-  else view = <Dashboard onPop={() => trigger(undefined, 1)} />;
+  else view = <Dashboard />;
 
   return (
     <>

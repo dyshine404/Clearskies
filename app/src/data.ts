@@ -1,17 +1,37 @@
 import lessonsJson from "../../content/lessons.json";
 import creditsJson from "../../content/image-credits.json";
+import levelsJson from "../../content/levels.json";
 
 export type QuizQ = { q: string; choices: string[]; answer: number; explanation: string };
 export type PopQ = { statement: string; answer: boolean; explanation: string };
 export type Source = { title: string; publisher: string; url: string };
+export type Section = { heading: string; body: string };
 export type Lesson = {
   id: string; number: number; title: string; era: string; color: string; summary: string;
-  reading: { heading: string; body: string }[];
+  reading: Section[];
   keyTerms: { term: string; definition: string }[];
   video: { scenes: { kind: string; heading: string; narration: string; image?: string }[] };
   quiz: QuizQ[]; popQuiz: PopQ[]; sources: Source[];
 };
 export type Credit = { file: string; title: string; caption: string; creator?: string; date?: string; source: string; url: string; rights: string };
+
+/* ------------------------------------------------------------------ *
+ * Difficulty levels, chosen from each learner's age
+ * ------------------------------------------------------------------ */
+export type LevelId = "explorer" | "trailblazer" | "scholar";
+export const LEVEL_INFO: Record<LevelId, { name: string; ages: string; icon: string; blurb: string; popSeconds: number; passPct: number }> = {
+  explorer: { name: "Explorer", ages: "Ages 6–8", icon: "🌱", blurb: "Short, simple readings. 3-question quizzes with 3 choices. Extra time on pop quizzes.", popSeconds: 30, passPct: 0.66 },
+  trailblazer: { name: "Trailblazer", ages: "Ages 9–12", icon: "🧭", blurb: "Clear, shorter readings. 5-question quizzes.", popSeconds: 20, passPct: 0.8 },
+  scholar: { name: "Scholar", ages: "Ages 13–18", icon: "🎓", blurb: "Full readings. 7-question quizzes with challenge questions. Faster pop quizzes.", popSeconds: 15, passPct: 0.85 },
+};
+export const levelForAge = (age: number): LevelId => (age <= 8 ? "explorer" : age <= 12 ? "trailblazer" : "scholar");
+
+type LevelFile = Record<string, {
+  explorer: { reading: Section[]; quiz: QuizQ[]; popQuiz: PopQ[] };
+  trailblazer: { reading: Section[] };
+  scholarQuiz: QuizQ[];
+}>;
+const LEVELS_DATA = levelsJson as unknown as LevelFile;
 
 export const LESSONS = lessonsJson as unknown as Lesson[];
 const raw = creditsJson as unknown as Record<string, Credit | string[]>;
@@ -22,8 +42,20 @@ export const CREDITS: Record<string, Credit> = Object.fromEntries(
 export const lessonById = (id: string) => LESSONS.find((l) => l.id === id);
 export const videoUrl = (id: string) => `videos/${id}.mp4`;
 export const posterUrl = (id: string) => `videos/${id}.jpg`;
-export const readingAudioUrl = (id: string) => `audio/reading-${id}.mp3`;
+export const readingAudioUrl = (id: string, level: LevelId) =>
+  level === "scholar" ? `audio/reading-${id}.mp3` : `audio/reading-${id}-${level}.mp3`;
 
-/** Every pop-quiz item, tagged with its lesson, with a stable id. */
-export const POP_POOL = LESSONS.flatMap((l) => l.popQuiz.map((p, i) => ({ ...p, lessonId: l.id, id: `${l.id}:${i}` })));
-export type PopItem = (typeof POP_POOL)[number];
+export type PopItem = PopQ & { lessonId: string; id: string };
+
+/** The reading, quiz and pop-quiz pool a learner at this level gets for a lesson. */
+export function contentFor(lesson: Lesson, level: LevelId) {
+  const extra = LEVELS_DATA[lesson.id];
+  const reading = level === "explorer" ? extra.explorer.reading : level === "trailblazer" ? extra.trailblazer.reading : lesson.reading;
+  const quiz = level === "explorer" ? extra.explorer.quiz : level === "scholar" ? [...lesson.quiz, ...extra.scholarQuiz] : lesson.quiz;
+  // Explorer pop quizzes have their own ids ("x:<lesson>:<n>"); older levels share the standard pool.
+  const pops: PopItem[] = level === "explorer"
+    ? extra.explorer.popQuiz.map((p, i) => ({ ...p, lessonId: lesson.id, id: `x:${lesson.id}:${i}` }))
+    : lesson.popQuiz.map((p, i) => ({ ...p, lessonId: lesson.id, id: `${lesson.id}:${i}` }));
+  const pass = Math.ceil(quiz.length * LEVEL_INFO[level].passPct);
+  return { reading, quiz, pops, pass };
+}

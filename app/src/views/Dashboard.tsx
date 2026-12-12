@@ -1,8 +1,12 @@
-import { LESSONS, posterUrl } from "../data";
-import { levelFor, lessonComplete, PASS_SCORE, useProgress, XP } from "../progress";
+import { LESSONS, LEVEL_INFO, contentFor, posterUrl } from "../data";
+import { useActiveProfile } from "../profiles";
+import { levelFor, lessonComplete, useProgress, XP } from "../progress";
 
-export function Dashboard({ onPop }: { onPop: () => void }) {
+export function Dashboard() {
   const s = useProgress();
+  const me = useActiveProfile()!;
+  const info = LEVEL_INFO[me.level];
+  const sample = contentFor(LESSONS[0], me.level);
   const lvl = levelFor(s.xp);
   const done = LESSONS.filter((l) => lessonComplete(s, l.id)).length;
   const nextLesson = LESSONS.find((l) => !lessonComplete(s, l.id));
@@ -10,11 +14,11 @@ export function Dashboard({ onPop }: { onPop: () => void }) {
     <div className="page">
       <section className="hero">
         <div className="hero-text">
-          <p className="eyebrow">African American Studies</p>
+          <p className="eyebrow">{me.avatar} Welcome, {me.name} · {info.icon} {info.name} level</p>
           <h1>Our story, from ancient empires to today.</h1>
           <p className="lede">
-            Eight narrated video lessons, readings built on trusted sources, quizzes, and surprise pop quizzes.
-            Earn XP, level up, collect badges, and graduate with a certificate.
+            Eight narrated video lessons, readings and quizzes matched to your level, and surprise pop quizzes
+            that can show up at any time. Earn XP, level up, collect badges, and graduate with a certificate.
           </p>
           <div className="hero-actions">
             {nextLesson && (
@@ -23,7 +27,6 @@ export function Dashboard({ onPop }: { onPop: () => void }) {
               </a>
             )}
             {!nextLesson && <a className="btn primary big" href="#certificate">🎓 View your certificate</a>}
-            <button className="btn ghost big" onClick={onPop}>⚡ Pop quiz me</button>
           </div>
         </div>
         <div className="hero-card">
@@ -56,7 +59,7 @@ export function Dashboard({ onPop }: { onPop: () => void }) {
                 <div className="checks">
                   <span className={p.videoDone ? "on" : ""}>▶ Video</span>
                   <span className={p.readingDone ? "on" : ""}>📖 Reading</span>
-                  <span className={(p.bestScore ?? 0) >= PASS_SCORE ? "on" : ""}>✏️ Quiz {p.bestScore !== undefined ? `${p.bestScore}/5` : ""}</span>
+                  <span className={p.passed ? "on" : ""}>✏️ Quiz {p.best ? `${p.best.score}/${p.best.total}` : ""}</span>
                 </div>
               </div>
             </a>
@@ -70,9 +73,9 @@ export function Dashboard({ onPop }: { onPop: () => void }) {
           <li><b>+{XP.video} XP</b> for watching a lesson video</li>
           <li><b>+{XP.reading} XP</b> for finishing a reading</li>
           <li><b>+{XP.quizCorrect} XP</b> per correct quiz answer, plus <b>+{XP.quizPerfect}</b> for a perfect score</li>
-          <li><b>+{XP.popCorrect} XP</b> per pop quiz, plus <b>+{XP.popFast}</b> if you answer in under 5 seconds</li>
+          <li><b>+{XP.popCorrect} XP</b> per surprise pop quiz, plus <b>+{XP.popFast}</b> if you answer in under 5 seconds. You never know when one is coming!</li>
           <li><b>+{XP.dailyStreak} XP</b> each day you come back. Keep your streak alive!</li>
-          <li>Finish a lesson's video, reading, and quiz ({PASS_SCORE}/5 or better) to earn its <b>Era Seal</b>.</li>
+          <li>Finish a lesson's video, reading, and quiz ({sample.pass}/{sample.quiz.length} or better) to earn its <b>Era Seal</b>.</li>
         </ul>
       </section>
     </div>

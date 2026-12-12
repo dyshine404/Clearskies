@@ -1,10 +1,12 @@
 import { useEffect, useRef, useState } from "react";
-import { CREDITS, LESSONS, lessonById, posterUrl, readingAudioUrl, videoUrl } from "../data";
-import { completeReading, completeVideo, PASS_SCORE, useProgress } from "../progress";
+import { CREDITS, LESSONS, LEVEL_INFO, contentFor, lessonById, posterUrl, readingAudioUrl, videoUrl } from "../data";
+import { useActiveProfile } from "../profiles";
+import { completeReading, completeVideo, useProgress } from "../progress";
 
-export function LessonView({ id, onMilestone }: { id: string; onMilestone: (lessonId: string) => void }) {
+export function LessonView({ id, onMilestone }: { id: string; onMilestone: (lessonId: string, kind: "video" | "reading") => void }) {
   const lesson = lessonById(id);
   const s = useProgress();
+  const level = useActiveProfile()!.level;
   const [tab, setTab] = useState<"read" | "terms" | "sources">("read");
   const endRef = useRef<HTMLDivElement>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -15,7 +17,7 @@ export function LessonView({ id, onMilestone }: { id: string; onMilestone: (less
     const ob = new IntersectionObserver((entries) => {
       if (entries.some((e) => e.isIntersecting) && !s.lessons[id]?.readingDone) {
         completeReading(id);
-        onMilestone(id);
+        onMilestone(id, "reading");
       }
     }, { threshold: 1 });
     ob.observe(endRef.current);
@@ -24,6 +26,7 @@ export function LessonView({ id, onMilestone }: { id: string; onMilestone: (less
 
   if (!lesson) return <div className="page"><p>Lesson not found. <a href="#lessons">Back to lessons</a></p></div>;
   const p = s.lessons[id] ?? {};
+  const content = contentFor(lesson, level);
   const idx = LESSONS.indexOf(lesson);
   const prev = LESSONS[idx - 1];
   const next = LESSONS[idx + 1];
@@ -52,7 +55,7 @@ export function LessonView({ id, onMilestone }: { id: string; onMilestone: (less
           poster={posterUrl(id)}
           src={videoUrl(id)}
           onTimeUpdate={onTime}
-          onEnded={() => onMilestone(id)}
+          onEnded={() => onMilestone(id, "video")}
         />
       </div>
       <div className="video-meta">
@@ -70,9 +73,9 @@ export function LessonView({ id, onMilestone }: { id: string; onMilestone: (less
         <article className="reading">
           <div className="listen">
             <span>🎧 Listen to this reading</span>
-            <audio controls preload="none" src={readingAudioUrl(id)} />
+            <audio key={level} controls preload="none" src={readingAudioUrl(id, level)} />
           </div>
-          {lesson.reading.map((r) => (
+          {content.reading.map((r) => (
             <section key={r.heading}>
               <h2>{r.heading}</h2>
               <p>{r.body}</p>
@@ -114,7 +117,7 @@ export function LessonView({ id, onMilestone }: { id: string; onMilestone: (less
       <div className="quiz-cta">
         <div>
           <h2>Ready for the quiz?</h2>
-          <p>5 questions · score {PASS_SCORE}/5 to pass {p.bestScore !== undefined && <>· your best: <b>{p.bestScore}/5</b></>}</p>
+          <p>{LEVEL_INFO[level].icon} {LEVEL_INFO[level].name} quiz · {content.quiz.length} questions · score {content.pass}/{content.quiz.length} to pass {p.best && <>· your best: <b>{p.best.score}/{p.best.total}</b></>}</p>
         </div>
         <a className="btn primary big" href={`#quiz-${id}`}>Take the quiz →</a>
       </div>

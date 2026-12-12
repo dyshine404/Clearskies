@@ -1,8 +1,11 @@
 import { levelFor, useProgress } from "../progress";
+import { signOut, useActiveProfile } from "../profiles";
+import { LEVEL_INFO } from "../data";
 
 export function Header() {
   const s = useProgress();
   const lvl = levelFor(s.xp);
+  const me = useActiveProfile();
   return (
     <header className="header">
       <a href="#lessons" className="brand">
@@ -25,6 +28,12 @@ export function Header() {
         </span>
         <span className="hud-xp">{s.xp} XP</span>
       </a>
+      {me && (
+        <button className="who" onClick={signOut} title="Switch learner">
+          <span className="avatar sm">{me.avatar}</span>
+          <span><b>{me.name}</b><small>{LEVEL_INFO[me.level].name} · switch</small></span>
+        </button>
+      )}
     </header>
   );
 }

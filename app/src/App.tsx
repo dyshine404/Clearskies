@@ -11,22 +11,25 @@ import { Header } from "./components/Header";
 import { checkIn } from "./progress";
 import { PopItem } from "./data";
 
-export function useRoute() {
-  const [hash, setHash] = useState(() => window.location.hash || "#/");
+/**
+ * Routes are plain hashes (#lessons, #lesson-<id>, #quiz-<id>, #rewards, #sources, #certificate)
+ * so the app works on any static host, including sandboxed embeds that only pass simple hashes.
+ */
+export function useRoute(): string[] {
+  const [hash, setHash] = useState(() => window.location.hash);
   useEffect(() => {
     const on = () => {
-      setHash(window.location.hash || "#/");
+      setHash(window.location.hash);
       window.scrollTo(0, 0);
     };
     window.addEventListener("hashchange", on);
     return () => window.removeEventListener("hashchange", on);
   }, []);
-  return hash.replace(/^#/, "").split("/").filter(Boolean);
+  const h = hash.replace(/^#/, "");
+  const m = h.match(/^(lesson|quiz)-(.+)$/);
+  if (m) return m[1] === "quiz" ? ["lesson", m[2], "quiz"] : ["lesson", m[2]];
+  return [h];
 }
-
-export const go = (path: string) => {
-  window.location.hash = path;
-};
 
 export default function App() {
   const route = useRoute();
@@ -40,7 +43,7 @@ export default function App() {
   if (route[0] === "lesson" && route[1] && route[2] === "quiz") view = <QuizView id={route[1]} />;
   else if (route[0] === "lesson" && route[1]) view = <LessonView id={route[1]} onMilestone={(id) => trigger(id, 0.6)} />;
   else if (route[0] === "rewards") view = <Rewards />;
-  else if (route[0] === "about") view = <About />;
+  else if (route[0] === "sources") view = <About />;
   else if (route[0] === "certificate") view = <Certificate />;
   else view = <Dashboard onPop={() => trigger(undefined, 1)} />;
 
@@ -52,7 +55,7 @@ export default function App() {
         <div className="kente" />
         <p>
           Roots Rising · Content checked against the National Archives, Library of Congress, National Park Service,
-          Smithsonian, and other reliable sources. <a href="#/about">Sources &amp; credits</a>
+          Smithsonian, and other reliable sources. <a href="#sources">Sources &amp; credits</a>
         </p>
       </footer>
       {pop && <PopQuiz item={pop} onClose={() => setPop(null)} />}

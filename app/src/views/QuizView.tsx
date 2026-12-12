@@ -62,9 +62,9 @@ export function QuizView({ id }: { id: string }) {
           </p>
           <div className="hero-actions center">
             <button className="btn ghost big" onClick={retry}>↻ Try again</button>
-            <a className="btn ghost big" href={`#/lesson/${id}`}>Review lesson</a>
-            {passed && next && <a className="btn primary big" href={`#/lesson/${next.id}`}>Next: Lesson {next.number} →</a>}
-            {passed && !next && <a className="btn primary big" href="#/rewards">See your rewards →</a>}
+            <a className="btn ghost big" href={`#lesson-${id}`}>Review lesson</a>
+            {passed && next && <a className="btn primary big" href={`#lesson-${next.id}`}>Next: Lesson {next.number} →</a>}
+            {passed && !next && <a className="btn primary big" href="#rewards">See your rewards →</a>}
           </div>
         </div>
       </div>
@@ -73,7 +73,7 @@ export function QuizView({ id }: { id: string }) {
 
   return (
     <div className="page quiz" style={{ ["--accent" as string]: lesson.color }}>
-      <a href={`#/lesson/${id}`} className="back">← Back to lesson</a>
+      <a href={`#lesson-${id}`} className="back">← Back to lesson</a>
       <p className="eyebrow">Lesson {lesson.number} quiz · Question {i + 1} of {lesson.quiz.length}</p>
       <div className="progress-dots">
         {lesson.quiz.map((_, k) => (

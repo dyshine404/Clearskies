@@ -5,7 +5,7 @@ export function Header() {
   const lvl = levelFor(s.xp);
   return (
     <header className="header">
-      <a href="#/" className="brand">
+      <a href="#lessons" className="brand">
         <span className="brand-mark">RR</span>
         <span>
           <strong>Roots Rising</strong>
@@ -13,11 +13,11 @@ export function Header() {
         </span>
       </a>
       <nav className="nav">
-        <a href="#/">Lessons</a>
-        <a href="#/rewards">Rewards</a>
-        <a href="#/about">Sources</a>
+        <a href="#lessons">Lessons</a>
+        <a href="#rewards">Rewards</a>
+        <a href="#sources">Sources</a>
       </nav>
-      <a href="#/rewards" className="hud" title="Your level and XP">
+      <a href="#rewards" className="hud" title="Your level and XP">
         <span className="hud-streak" title="Daily streak">🔥 {s.streak}</span>
         <span className="hud-level">
           Lv {lvl.index} · {lvl.name}

@@ -1,7 +1,9 @@
 import { CREDITS, LESSONS } from "../data";
+import { useState } from "react";
 import { resetProgress } from "../progress";
 
 export function About() {
+  const [confirming, setConfirming] = useState(false);
   return (
     <div className="page about">
       <p className="eyebrow">About this app</p>
@@ -50,7 +52,15 @@ export function About() {
       <section>
         <h2>Your data</h2>
         <p>Your progress is saved only in this browser (localStorage). Nothing is sent to a server.</p>
-        <button className="btn ghost" onClick={() => { if (confirm("Reset all XP, badges, and progress?")) resetProgress(); }}>Reset my progress</button>
+        {!confirming ? (
+          <button className="btn ghost" onClick={() => setConfirming(true)}>Reset my progress</button>
+        ) : (
+          <p>
+            Erase all XP, badges, and progress?{" "}
+            <button className="btn primary" onClick={() => { resetProgress(); setConfirming(false); }}>Yes, reset</button>{" "}
+            <button className="btn ghost" onClick={() => setConfirming(false)}>Cancel</button>
+          </p>
+        )}
       </section>
     </div>
   );

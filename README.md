@@ -26,7 +26,11 @@ video/                           Remotion project that renders the lesson videos
 app/                             React + Vite web app (videos, audio and posters live in app/public)
 ```
 
-## Run the app
+## Use it online
+
+The app is hosted as a web page, so there is nothing to install: open the link and start learning. The same `app/dist` build can also be uploaded to any static host (Netlify, GitHub Pages, Vercel).
+
+## Run the app locally
 
 ```bash
 cd app

@@ -30,7 +30,7 @@ export function Rewards() {
         {LESSONS.map((l) => {
           const on = !!s.badges[sealFor(l.id)] || lessonComplete(s, l.id);
           return (
-            <a key={l.id} href={`#/lesson/${l.id}`} className={`seal-card ${on ? "on" : ""}`} style={{ ["--accent" as string]: l.color }}>
+            <a key={l.id} href={`#lesson-${l.id}`} className={`seal-card ${on ? "on" : ""}`} style={{ ["--accent" as string]: l.color }}>
               <span className="seal-icon">{on ? "★" : l.number}</span>
               <small>{l.title}</small>
             </a>
@@ -65,7 +65,7 @@ export function Rewards() {
           </ul>
         </>
       )}
-      {s.badges["graduate"] && <p><a className="btn primary big" href="#/certificate">🎓 View your certificate</a></p>}
+      {s.badges["graduate"] && <p><a className="btn primary big" href="#certificate">🎓 View your certificate</a></p>}
     </div>
   );
 }

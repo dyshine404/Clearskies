@@ -18,11 +18,11 @@ export function Dashboard({ onPop }: { onPop: () => void }) {
           </p>
           <div className="hero-actions">
             {nextLesson && (
-              <a className="btn primary big" href={`#/lesson/${nextLesson.id}`}>
+              <a className="btn primary big" href={`#lesson-${nextLesson.id}`}>
                 {done === 0 && !s.lessons[nextLesson.id] ? "Start Lesson 1" : `Continue: Lesson ${nextLesson.number}`}
               </a>
             )}
-            {!nextLesson && <a className="btn primary big" href="#/certificate">🎓 View your certificate</a>}
+            {!nextLesson && <a className="btn primary big" href="#certificate">🎓 View your certificate</a>}
             <button className="btn ghost big" onClick={onPop}>⚡ Pop quiz me</button>
           </div>
         </div>
@@ -44,7 +44,7 @@ export function Dashboard({ onPop }: { onPop: () => void }) {
           const p = s.lessons[l.id] ?? {};
           const complete = lessonComplete(s, l.id);
           return (
-            <a key={l.id} className={`lesson-card ${complete ? "complete" : ""}`} href={`#/lesson/${l.id}`} style={{ ["--accent" as string]: l.color }}>
+            <a key={l.id} className={`lesson-card ${complete ? "complete" : ""}`} href={`#lesson-${l.id}`} style={{ ["--accent" as string]: l.color }}>
               <div className="lesson-thumb" style={{ backgroundImage: `url(${posterUrl(l.id)})` }}>
                 <span className="lesson-num">{l.number}</span>
                 {complete && <span className="seal" title="Era Seal earned">★</span>}

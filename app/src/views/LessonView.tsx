@@ -22,7 +22,7 @@ export function LessonView({ id, onMilestone }: { id: string; onMilestone: (less
     return () => ob.disconnect();
   }, [id, tab, lesson, s.lessons, onMilestone]);
 
-  if (!lesson) return <div className="page"><p>Lesson not found. <a href="#/">Back to lessons</a></p></div>;
+  if (!lesson) return <div className="page"><p>Lesson not found. <a href="#lessons">Back to lessons</a></p></div>;
   const p = s.lessons[id] ?? {};
   const idx = LESSONS.indexOf(lesson);
   const prev = LESSONS[idx - 1];
@@ -38,7 +38,7 @@ export function LessonView({ id, onMilestone }: { id: string; onMilestone: (less
 
   return (
     <div className="page lesson" style={{ ["--accent" as string]: lesson.color }}>
-      <a href="#/" className="back">← All lessons</a>
+      <a href="#lessons" className="back">← All lessons</a>
       <p className="eyebrow">Lesson {lesson.number} · {lesson.era}</p>
       <h1>{lesson.title}</h1>
       <p className="lede">{lesson.summary}</p>
@@ -116,12 +116,12 @@ export function LessonView({ id, onMilestone }: { id: string; onMilestone: (less
           <h2>Ready for the quiz?</h2>
           <p>5 questions · score {PASS_SCORE}/5 to pass {p.bestScore !== undefined && <>· your best: <b>{p.bestScore}/5</b></>}</p>
         </div>
-        <a className="btn primary big" href={`#/lesson/${id}/quiz`}>Take the quiz →</a>
+        <a className="btn primary big" href={`#quiz-${id}`}>Take the quiz →</a>
       </div>
 
       <div className="pager">
-        {prev ? <a href={`#/lesson/${prev.id}`}>← Lesson {prev.number}: {prev.title}</a> : <span />}
-        {next ? <a href={`#/lesson/${next.id}`}>Lesson {next.number}: {next.title} →</a> : <span />}
+        {prev ? <a href={`#lesson-${prev.id}`}>← Lesson {prev.number}: {prev.title}</a> : <span />}
+        {next ? <a href={`#lesson-${next.id}`}>Lesson {next.number}: {next.title} →</a> : <span />}
       </div>
     </div>
   );

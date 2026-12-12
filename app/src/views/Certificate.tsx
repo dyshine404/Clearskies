@@ -9,7 +9,7 @@ export function Certificate() {
       <div className="page">
         <h1>🎓 Certificate locked</h1>
         <p className="lede">Complete all 8 lessons (video, reading, and a passing quiz score) to unlock your certificate.</p>
-        <a className="btn primary big" href="#/">Back to lessons</a>
+        <a className="btn primary big" href="#lessons">Back to lessons</a>
       </div>
     );
   }
@@ -18,7 +18,8 @@ export function Certificate() {
     <div className="page">
       <div className="no-print name-row">
         <label>Name on certificate: <input value={draft} onChange={(e) => setDraft(e.target.value)} onBlur={() => setName(draft.trim())} placeholder="Your name" /></label>
-        <button className="btn primary" onClick={() => { setName(draft.trim()); window.print(); }}>🖨 Print / Save PDF</button>
+        <button className="btn primary" onClick={() => { setName(draft.trim()); try { window.print(); } catch { /* printing may be blocked when embedded */ } }}>🖨 Print / Save PDF</button>
+        <small className="muted">If printing is blocked where you are viewing this, take a screenshot instead.</small>
       </div>
       <div className="certificate">
         <div className="kente" />

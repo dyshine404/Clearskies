@@ -2,7 +2,7 @@
 
 Usage: python scripts/generate_reading_audio.py --model kokoro-v1.0.onnx --voices voices-v1.0.bin
 Writes app/public/audio/reading-<lesson>.mp3 for the full (Scholar) reading and
-reading-<lesson>-explorer.mp3 / reading-<lesson>-trailblazer.mp3 for the simpler levels (requires ffmpeg).
+reading-<lesson>-explorer.mp3 / -trailblazer.mp3 / -historian.mp3 for the other levels (requires ffmpeg).
 """
 import argparse, json, os, re, subprocess, tempfile
 import numpy as np
@@ -27,9 +27,10 @@ def main():
     ap.add_argument("--model", required=True)
     ap.add_argument("--voices", required=True)
     ap.add_argument("--only", default=None)
-    ap.add_argument("--levels", default="scholar,trailblazer,explorer")
+    ap.add_argument("--levels", default="scholar,trailblazer,explorer,historian")
     a = ap.parse_args()
     levels = json.load(open(os.path.join(ROOT, "content/levels.json")))
+    historian = json.load(open(os.path.join(ROOT, "content/historian.json")))
     k = Kokoro(a.model, a.voices)
     out = os.path.join(ROOT, "app/public/audio")
     os.makedirs(out, exist_ok=True)
@@ -38,8 +39,13 @@ def main():
             continue
         voice = VOICES[li % 2]
         for level in a.levels.split(","):
-            reading = lesson["reading"] if level == "scholar" else levels[lesson["id"]][level]["reading"]
-            speed = {"scholar": 1.0, "trailblazer": 0.95, "explorer": 0.88}[level]  # slower for younger listeners
+            if level == "scholar":
+                reading = lesson["reading"]
+            elif level == "historian":  # the full reading plus the "how historians know" section
+                reading = lesson["reading"] + [historian[lesson["id"]]["deeper"]]
+            else:
+                reading = levels[lesson["id"]][level]["reading"]
+            speed = {"scholar": 1.0, "historian": 1.0, "trailblazer": 0.95, "explorer": 0.88}[level]  # slower for younger listeners
             parts = []
             sr = 24000
             for text in [f"Lesson {lesson['number']}. {lesson['title']}."] + [p for r in reading for p in (r["heading"] + ".", r["body"])]:

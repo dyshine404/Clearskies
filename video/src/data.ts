@@ -5,7 +5,10 @@ export type Scene = { kind: "title" | "image" | "fact"; heading: string; narrati
 export type Lesson = { id: string; number: number; title: string; era: string; color: string; video: { scenes: Scene[] } };
 export type Credit = { file: string; caption: string };
 
-export const LESSONS = lessons as unknown as Lesson[];
+import sourceVideos from "../../content/source-videos.json";
+
+/** Lesson videos plus one "source spotlight" video per lesson (ids end in "-sources"). */
+export const LESSONS = [...(lessons as unknown as Lesson[]), ...(Object.values(sourceVideos) as unknown as Lesson[])];
 export const MANIFEST = manifest as Record<string, { voice: string; scenes: { file: string; seconds: number }[] }>;
 
 export const FPS = 30;

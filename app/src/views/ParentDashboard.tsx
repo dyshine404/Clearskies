@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { LESSONS, LEVEL_INFO, LevelId, lessonById } from "../data";
+import { ALL_SOURCES, LESSONS, LEVEL_INFO, LEVEL_ORDER, LevelId, SOURCES, lessonById } from "../data";
 import { LEVELS, State, lessonComplete, levelFor, readProgressFor } from "../progress";
 import { Profile, checkParentPin, hasParentPin, setLearnerPin, setParentPin, updateProfile, useProfiles } from "../profiles";
 
@@ -193,6 +193,7 @@ function LearnerReport({ learner }: { learner: Profile }) {
     `Time today: ${fmtDuration(today)} · Last 7 days: ${fmtDuration(week)} · All time: ${fmtDuration(total)}`,
     `Days active in the last 30: ${activeDays30} · Last active: ${ago(s.lastActive)}`,
     `Lessons completed: ${done} of 8 · Average quiz score: ${avg === null ? "no quizzes yet" : avg + "%"}`,
+    `Primary sources examined: ${Object.keys(s.sources).length} of ${ALL_SOURCES.length}`,
     `Pop quizzes: ${s.popRight} of ${s.popAnswered} correct · XP ${s.xp} (Level ${lvl.index}, ${lvl.name})`,
     ...quizzes.slice(0, 5).map((q) => `- ${fmtDate(q.t)}: ${lessonById(q.lessonId)?.title ?? q.lessonId} quiz ${q.score}/${q.total}${q.missed.length ? `; missed: ${q.missed.join(" | ")}` : ""}`),
   ].join("\n");
@@ -221,6 +222,7 @@ function LearnerReport({ learner }: { learner: Profile }) {
         <Stat label="Days active (30 days)" value={String(activeDays30)} />
         <Stat label="Lessons completed" value={`${done} / 8`} />
         <Stat label="Average quiz score" value={avg === null ? "—" : `${avg}%`} />
+        <Stat label="Sources examined" value={`${Object.keys(s.sources).length} / ${ALL_SOURCES.length}`} />
         <Stat label="Pop quizzes right" value={s.popAnswered ? `${s.popRight} / ${s.popAnswered} (${popPct}%)` : "—"} />
         <Stat label="XP & rank" value={`${s.xp} · ${lvl.name}`} sub={lvl.next ? `${lvl.next.xp - s.xp} XP to ${lvl.next.name}` : `Top rank of ${LEVELS.length}`} />
       </div>
@@ -231,7 +233,7 @@ function LearnerReport({ learner }: { learner: Profile }) {
         <h3>Lessons</h3>
         <div className="table-wrap">
           <table className="data-table">
-            <thead><tr><th>Lesson</th><th>Video</th><th>Reading</th><th>Best quiz</th><th>Status</th></tr></thead>
+            <thead><tr><th>Lesson</th><th>Video</th><th>Reading</th><th>Archive</th><th>Best quiz</th><th>Status</th></tr></thead>
             <tbody>
               {LESSONS.map((l) => {
                 const p = s.lessons[l.id] ?? {};
@@ -240,6 +242,7 @@ function LearnerReport({ learner }: { learner: Profile }) {
                     <td>{l.number}. {l.title}</td>
                     <td>{p.videoDone ? "✓ Watched" : "—"}</td>
                     <td>{p.readingDone ? "✓ Read" : "—"}</td>
+                    <td className="num">{(SOURCES[l.id] ?? []).filter((x) => s.sources[x.id]).length}/{(SOURCES[l.id] ?? []).length}</td>
                     <td className="num">{p.best ? `${p.best.score}/${p.best.total}` : "—"}</td>
                     <td>{lessonComplete(s, l.id) ? "✅ Complete" : p.best && !p.passed ? "⚠️ Quiz not passed yet" : p.videoDone || p.readingDone ? "In progress" : "Not started"}</td>
                   </tr>
@@ -290,6 +293,22 @@ function LearnerReport({ learner }: { learner: Profile }) {
           </ul>
         )}
       </div>
+
+      {Object.keys(s.journal).length > 0 && (
+        <div className="panel">
+          <h3>Written responses</h3>
+          <ul className="quiz-log">
+            {Object.entries(s.journal).map(([k, j]) => (
+              <li key={k}>
+                <b>{lessonById(k.split(":")[0])?.title}</b>
+                <small className="muted"> · {fmtDate(j.t)}</small>
+                <p className="muted small">{j.prompt}</p>
+                <p className="journal-text">{j.text}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
 
       <LearnerSettings learner={learner} />
     </section>
@@ -369,7 +388,7 @@ function LearnerSettings({ learner }: { learner: Profile }) {
       <div className="settings-row">
         <label className="field">Difficulty level
           <select value={learner.level} onChange={(e) => { updateProfile(learner.id, { level: e.target.value as LevelId }); setMsg("Level updated."); }}>
-            {(Object.keys(LEVEL_INFO) as LevelId[]).map((id) => (
+            {LEVEL_ORDER.map((id) => (
               <option key={id} value={id}>{LEVEL_INFO[id].icon} {LEVEL_INFO[id].name} ({LEVEL_INFO[id].ages})</option>
             ))}
           </select>

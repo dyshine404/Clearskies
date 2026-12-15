@@ -1,7 +1,7 @@
 import { CREDITS, LESSONS } from "../data";
 import { useState } from "react";
 import { resetProgress } from "../progress";
-import { LEVEL_INFO, LevelId } from "../data";
+import { LEVEL_INFO, LEVEL_ORDER } from "../data";
 import { deleteProfile, updateProfile, useActiveProfile } from "../profiles";
 
 export function About() {
@@ -60,7 +60,7 @@ export function About() {
           profile is created. A parent or teacher can change it here at any time.
         </p>
         <div className="level-choices">
-          {(Object.keys(LEVEL_INFO) as LevelId[]).map((l) => (
+          {LEVEL_ORDER.map((l) => (
             <button key={l} className={`level-choice ${me.level === l ? "on" : ""}`} onClick={() => updateProfile(me.id, { level: l })} aria-pressed={me.level === l}>
               <b>{LEVEL_INFO[l].icon} {LEVEL_INFO[l].name}</b>
               <small>{LEVEL_INFO[l].ages}</small>

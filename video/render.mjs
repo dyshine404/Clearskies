@@ -8,11 +8,20 @@ import { execFileSync } from "node:child_process";
 const only = process.argv[2];
 const out = path.resolve("../app/public/videos");
 fs.mkdirSync(out, { recursive: true });
-if (fs.existsSync("../content/image-credits.json")) fs.copyFileSync("../content/image-credits.json", "public/image-credits.json");
+// Image credits for lesson videos, plus an entry for each primary source used in the source-spotlight videos.
+const credits = JSON.parse(fs.readFileSync("../content/image-credits.json", "utf8"));
+const sources = JSON.parse(fs.readFileSync("../content/sources.json", "utf8"));
+for (const s of Object.values(sources).flat()) {
+  credits[`src-${s.id}`] = { file: `images/src-${s.id}.jpg`, caption: `${s.title}, ${s.date}. ${s.source}` };
+}
+fs.writeFileSync("public/image-credits.json", JSON.stringify(credits));
 const serveUrl = await bundle({ entryPoint: path.resolve("src/index.ts") });
-const lessons = JSON.parse(fs.readFileSync("../content/lessons.json", "utf8"));
+const lessons = [
+  ...JSON.parse(fs.readFileSync("../content/lessons.json", "utf8")),
+  ...Object.values(JSON.parse(fs.readFileSync("../content/source-videos.json", "utf8"))),
+];
 for (const l of lessons) {
-  if (only && l.id !== only) continue;
+  if (only === "sources" ? !l.id.endsWith("-sources") : only && l.id !== only) continue; // "sources" renders only the source-spotlight videos
   const composition = await selectComposition({ serveUrl, id: l.id, inputProps: { lessonId: l.id } });
   console.log(`Rendering ${l.id} (${(composition.durationInFrames / 30).toFixed(1)}s)…`);
   await renderMedia({

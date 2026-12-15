@@ -41,7 +41,11 @@ def main():
     lessons = json.load(open(os.path.join(ROOT, "content/lessons.json")))
     mpath = os.path.join(ROOT, "content/narration-manifest.json")
     manifest = json.load(open(mpath)) if os.path.exists(mpath) else {}
-    for li, lesson in enumerate(lessons):
+    # Source-spotlight videos (content/source-videos.json) are narrated the same way as lesson videos.
+    spath = os.path.join(ROOT, "content/source-videos.json")
+    spot = json.load(open(spath)) if os.path.exists(spath) else {}
+    jobs = [(li, l) for li, l in enumerate(lessons)] + [(li + 1, spot[l["id"]]) for li, l in enumerate(lessons) if l["id"] in spot]
+    for li, lesson in jobs:
         if a.only and lesson["id"] != a.only:
             continue
         voice = VOICES[li % 2]

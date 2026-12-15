@@ -34,7 +34,11 @@ The app is a static website, so there is nothing to install: open the link and s
 
 **Free website with GitHub Pages.** `.github/workflows/deploy-pages.yml` builds and publishes the app every time `main` changes. One-time setup: in the repository, open **Settings → Pages** and set **Source** to **GitHub Actions**. The site then lives at `https://<owner>.github.io/<repo>/`. The same `app/dist` build can also be uploaded to any other static host (Netlify, Vercel, Cloudflare Pages).
 
-## Parent / teacher view
+## Family accounts (usernames and passwords)
+
+With a free Supabase project connected (see [`supabase/README.md`](supabase/README.md)), a parent or teacher creates a family account with an email and password, then creates a username and password for each learner. Learners sign in on any device and their progress follows them; the parent sees everyone's progress from their own phone or computer. Without it, the app uses profiles saved on one device, described below.
+
+## Parent / teacher view (device-only profiles)
 
 Open **Parents & teachers** on the "Who's learning today?" screen (or the link in the footer). The first visit asks a grown-up to create a 4-digit parent code. The view shows, for each learner: time today, in the last 7 days and all time, a 14-day chart of minutes per day, lessons completed, quiz history with the questions that were missed, recent pop quizzes, and settings for the difficulty level and the learner's secret code.
 

@@ -1,11 +1,20 @@
 import { levelFor, useProgress } from "../progress";
 import { signOut, useActiveProfile } from "../profiles";
 import { LEVEL_INFO } from "../data";
+import { useSyncState } from "../cloud";
+
+const SYNC_TEXT = {
+  idle: "Progress is saved to your account",
+  saving: "Saving your progress…",
+  saved: "Progress saved to your account",
+  offline: "Offline: progress is kept on this device and will be saved when you reconnect",
+};
 
 export function Header() {
   const s = useProgress();
   const lvl = levelFor(s.xp);
   const me = useActiveProfile();
+  const sync = useSyncState();
   return (
     <header className="header">
       <a href="#lessons" className="brand">
@@ -29,9 +38,15 @@ export function Header() {
         <span className="hud-xp">{s.xp} XP</span>
       </a>
       {me && (
-        <button className="who" onClick={signOut} title="Switch learner">
+        <button className="who" onClick={signOut} title={me.cloud ? "Sign out" : "Switch learner"}>
           <span className="avatar sm">{me.avatar}</span>
-          <span><b>{me.name}</b><small>{LEVEL_INFO[me.level].name} · switch</small></span>
+          <span>
+            <b>{me.name}</b>
+            <small>
+              {LEVEL_INFO[me.level].name} · {me.cloud ? "sign out" : "switch"}
+              {me.cloud && <span className={`sync ${sync}`} title={SYNC_TEXT[sync]} aria-label={SYNC_TEXT[sync]}>{sync === "offline" ? " ⚠️" : " ☁️"}</span>}
+            </small>
+          </span>
         </button>
       )}
     </header>

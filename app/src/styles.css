@@ -370,3 +370,22 @@ button { font: inherit; cursor: pointer; }
 .response textarea { display: block; width: 100%; margin-top: 10px; font: inherit; line-height: 1.5; padding: 10px 12px; border-radius: 10px; border: 2px solid #d8cab4; resize: vertical; }
 .response-foot { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 10px; flex-wrap: wrap; }
 .journal-text { white-space: pre-wrap; margin: 6px 0 0; }
+
+/* ---------- Family accounts ---------- */
+.gate-links { display: flex; flex-direction: column; align-items: center; gap: 8px; margin-top: 22px; padding-top: 18px; border-top: 1px solid #e5d9c6; text-align: center; }
+.gate-links a { font-weight: 700; color: var(--teal); }
+.gate-links .link-btn { color: var(--muted); }
+.pw-row { display: flex; align-items: center; gap: 10px; max-width: 320px; }
+.pw-row input { flex: 1; min-width: 0; }
+.seg { display: inline-flex; background: #efe6d8; border-radius: 999px; padding: 4px; margin-bottom: 14px; flex-wrap: wrap; }
+.seg button { border: 0; background: transparent; padding: 8px 16px; border-radius: 999px; font-weight: 700; color: var(--muted); }
+.seg button.on { background: white; color: var(--ink); box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1); }
+.check { display: flex; gap: 10px; align-items: flex-start; margin: 14px 0; font-size: 0.92rem; }
+.check input { margin-top: 4px; width: 18px; height: 18px; flex-shrink: 0; }
+.ov-card.add { border-style: dashed; background: transparent; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; background: #f3ead9; padding: 1px 6px; border-radius: 6px; }
+.panel.created { border-color: var(--green); background: #f1f7ef; }
+.danger { margin-top: 16px; }
+.danger summary { cursor: pointer; color: var(--red); font-weight: 700; }
+.new-learner .field input { max-width: 240px; }
+.who .sync { font-size: 0.8em; }

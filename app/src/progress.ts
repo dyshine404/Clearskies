@@ -59,6 +59,8 @@ export type State = {
   sources: Record<string, { t: string; correct: boolean; gotIt?: boolean }>;
   /** Written responses (Historian level): "<lessonId>:<prompt index>" -> text. */
   journal: Record<string, { t: string; prompt: string; text: string; rewarded?: boolean }>;
+  /** When this progress last changed (used to keep devices in sync for family accounts). */
+  updatedAt?: string;
 };
 
 export type QuizRecord = { t: string; lessonId: string; level: LevelId; score: number; total: number; missed: string[] };
@@ -103,7 +105,7 @@ function load(): State {
     if (raw) return migrate(JSON.parse(raw));
     // The first learner created on this device inherits any earlier single-learner progress.
     const legacy = localStorage.getItem(LEGACY_KEY);
-    if (legacy) {
+    if (legacy && !profile.cloud) {
       localStorage.removeItem(LEGACY_KEY);
       return migrate(JSON.parse(legacy));
     }
@@ -124,8 +126,35 @@ export function readProgressFor(profileId: string): State {
   return fresh();
 }
 
+/** Called after every change; the family-account module uses it to save progress online. */
+const commitHooks = new Set<(profileId: string, s: State) => void>();
+export const onCommit = (cb: (profileId: string, s: State) => void) => (commitHooks.add(cb), () => commitHooks.delete(cb));
+
+/** Turn saved progress (from this device or the family account) into a full State. */
+export const parseProgress = (raw: unknown): State => migrate((raw && typeof raw === "object" ? raw : {}) as Record<string, unknown>);
+
+/**
+ * Use progress from the family account if it is newer than the copy on this device.
+ * Returns true if it was adopted.
+ */
+export function adoptProgress(profileId: string, raw: unknown): boolean {
+  const incoming = parseProgress(raw);
+  const local = getActiveProfile()?.id === profileId ? state : readProgressFor(profileId);
+  if ((local.updatedAt ?? "") >= (incoming.updatedAt ?? "") && local.updatedAt) return false;
+  try {
+    localStorage.setItem(keyFor(profileId), JSON.stringify(incoming));
+  } catch {
+    /* ignore */
+  }
+  if (getActiveProfile()?.id === profileId) {
+    state = incoming;
+    listeners.forEach((l) => l());
+  }
+  return true;
+}
+
 function commit(next: State) {
-  state = next;
+  state = { ...next, updatedAt: new Date().toISOString() };
   const profile = getActiveProfile();
   if (profile) {
     try {
@@ -133,6 +162,7 @@ function commit(next: State) {
     } catch {
       /* storage may be unavailable (private mode) */
     }
+    commitHooks.forEach((h) => h(profile.id, state));
   }
   listeners.forEach((l) => l());
 }

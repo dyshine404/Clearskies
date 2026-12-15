@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { ReactNode, useMemo, useState } from "react";
 import { ALL_SOURCES, LESSONS, LEVEL_INFO, LEVEL_ORDER, LevelId, SOURCES, lessonById } from "../data";
 import { LEVELS, State, lessonComplete, levelFor, readProgressFor } from "../progress";
 import { Profile, checkParentPin, hasParentPin, setLearnerPin, setParentPin, updateProfile, useProfiles } from "../profiles";
@@ -36,7 +36,7 @@ export function fmtDuration(seconds: number) {
   return `${h} h ${m % 60} min`;
 }
 
-function ago(iso?: string) {
+export function ago(iso?: string) {
   if (!iso) return "never";
   const s = (Date.now() - new Date(iso).getTime()) / 1000;
   if (s < 90) return "just now";
@@ -150,7 +150,7 @@ function Reports({ onLock }: { onLock: () => void }) {
   );
 }
 
-function weekSeconds(s: State) {
+export function weekSeconds(s: State) {
   return lastNDays(7).reduce((sum, d) => sum + (s.days[dayKey(d)]?.seconds ?? 0), 0);
 }
 
@@ -175,8 +175,11 @@ function Overview({ profiles, selected, onPick }: { profiles: Profile[]; selecte
   );
 }
 
-function LearnerReport({ learner }: { learner: Profile }) {
-  const s = useMemo(() => readProgressFor(learner.id), [learner.id]);
+export type ReportLearner = Pick<Profile, "id" | "name" | "avatar" | "age" | "level">;
+
+/** One learner's report. Pass `state` for a learner whose progress comes from the family account. */
+export function LearnerReport({ learner, state, settings }: { learner: ReportLearner; state?: State; settings?: ReactNode }) {
+  const s = useMemo(() => state ?? readProgressFor(learner.id), [learner.id, state]);
   const today = s.days[dayKey(new Date())]?.seconds ?? 0;
   const week = weekSeconds(s);
   const total = Object.values(s.days).reduce((a, d) => a + d.seconds, 0);
@@ -310,7 +313,7 @@ function LearnerReport({ learner }: { learner: Profile }) {
         </div>
       )}
 
-      <LearnerSettings learner={learner} />
+      {settings ?? <LearnerSettings learner={learner as Profile} />}
     </section>
   );
 }

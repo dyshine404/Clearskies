@@ -1,1 +1,722 @@
-{}
+{
+  "kingdoms-1": {
+    "whatYoung": "This is a very old book page from Timbuktu, written by hand in Arabic. In it, a wise teacher gives a king advice about ruling fairly.",
+    "young": {
+      "look": "Find the words written in red ink. Then look at the edges of the page. Are they neat or worn?",
+      "q": {
+        "q": "How was this book made?",
+        "choices": [
+          "It was written by hand",
+          "It was printed by a machine",
+          "It was typed on a computer"
+        ],
+        "answer": 0,
+        "explanation": "Scholars and scribes in Timbuktu wrote and copied books by hand, line by line."
+      }
+    },
+    "older": {
+      "look": "A Songhai ruler wrote to a scholar with questions about how to govern, and the scholar wrote back. Think about what that tells you about how rulers made decisions.",
+      "q": {
+        "q": "What does this manuscript suggest about the Songhai Empire?",
+        "choices": [
+          "Its rulers asked written questions of Muslim scholars about law and government",
+          "Its people could not read or write",
+          "It was ruled from Europe",
+          "It had no contact with the wider Islamic world"
+        ],
+        "answer": 0,
+        "explanation": "The book records a Songhai ruler's questions and a scholar's written answers, showing a literate court connected to Islamic learning."
+      }
+    }
+  },
+  "kingdoms-2": {
+    "whatYoung": "This old book page from Timbuktu is about the stars. People in Timbuktu studied science and copied books by hand.",
+    "young": {
+      "look": "Look at the ink. What two colors can you find?",
+      "q": {
+        "q": "What is this book about?",
+        "choices": [
+          "The stars",
+          "Cooking",
+          "Sports"
+        ],
+        "answer": 0,
+        "explanation": "Its title is Knowledge of the Movement of the Stars. It is a book about astronomy."
+      }
+    },
+    "older": {
+      "look": "The Library of Congress says this text draws on ancient Greek and Roman astronomy, with discoveries added by Muslim scholars.",
+      "q": {
+        "q": "What does this manuscript show about Timbuktu's libraries?",
+        "choices": [
+          "They kept books on science, not only on religion and law",
+          "They held only books about trade",
+          "They had no books written in Arabic",
+          "Their books were all printed in Europe"
+        ],
+        "answer": 0,
+        "explanation": "An astronomy book kept in a Timbuktu family library shows that scholars there studied science too."
+      }
+    }
+  },
+  "kingdoms-3": {
+    "whatYoung": "This is an old map made in France in 1679. It shows the big desert and the lands of West Africa, with names like Tombutum, which means Timbuktu.",
+    "young": {
+      "look": "Find the word DESERT in big letters. Then find a river with a long name that starts with N.",
+      "q": {
+        "q": "What is the name of the big river drawn across the map?",
+        "choices": [
+          "The Niger",
+          "The Mississippi",
+          "The Thames"
+        ],
+        "answer": 0,
+        "explanation": "The map labels it Le Niger, which is French for the Niger River."
+      }
+    },
+    "older": {
+      "look": "The mapmaker never visited West Africa. He copied older maps and travelers' reports, yet he still labeled Melli (Mali), Tombutum (Timbuktu) and Gago (Gao).",
+      "q": {
+        "q": "Why would a mapmaker in Paris in 1679 still label Mali and Timbuktu?",
+        "choices": [
+          "Their fame had spread through older maps and travelers' reports",
+          "He had lived in Timbuktu for many years",
+          "Mali had conquered France",
+          "Timbuktu was the capital of France's empire"
+        ],
+        "answer": 0,
+        "explanation": "Sanson built his map from older maps and reports. The great West African kingdoms were still famous in Europe long after their peak."
+      }
+    }
+  },
+  "middle-passage-1": {
+    "whatYoung": "This drawing shows a ship called the Brookes. People who wanted to stop the slave trade made it to show how crowded and cruel the ships were.",
+    "young": {
+      "look": "Look at the long shape of the ship from above. What fills up the inside of the ship?",
+      "q": {
+        "q": "Why did people make this drawing?",
+        "choices": [
+          "To show how cruel the slave ships were",
+          "To sell tickets for a trip",
+          "To teach people how to build boats"
+        ],
+        "answer": 0,
+        "explanation": "Abolitionists, people who wanted to end the slave trade, printed this plan so everyone could see the suffering on board."
+      }
+    },
+    "older": {
+      "look": "Read the title and the line about the lower deck. This plan follows a 1788 law that was supposed to limit crowding. Consider why abolitionists chose a calm, technical drawing to make their argument.",
+      "q": {
+        "q": "Why was this plain, measured diagram so powerful as evidence against the slave trade?",
+        "choices": [
+          "It showed, in the ship's own measurements, how many people were packed in even under the rules",
+          "It was drawn by an enslaved person on board",
+          "It proved the ship never sailed",
+          "It was a secret plan stolen from the king"
+        ],
+        "answer": 0,
+        "explanation": "The diagram uses the language of measurement to show that even a 'regulated' voyage packed people into tiny spaces. Many readers found this impossible to ignore."
+      }
+    }
+  },
+  "middle-passage-2": {
+    "whatYoung": "This is an old newspaper ad from 1760. It tells people that African men, women and children who had just been brought on a ship were going to be sold. That was cruel and wrong.",
+    "young": {
+      "look": "Find the words TO BE SOLD at the top. Then find the name of the ship.",
+      "q": {
+        "q": "What was this advertisement about?",
+        "choices": [
+          "Selling people who had been brought from Africa",
+          "Selling a new house",
+          "A party at a farm"
+        ],
+        "answer": 0,
+        "explanation": "The ad announced a sale of about 250 African people. It is proof that people were bought and sold openly in the colonies."
+      }
+    },
+    "older": {
+      "look": "The ad says the sellers took care to keep the captives free from smallpox. Ask who wrote this, who it was written for, and what it leaves out.",
+      "q": {
+        "q": "Why does the advertisement mention smallpox?",
+        "choices": [
+          "To convince buyers that the captives were healthy and worth buying",
+          "To warn people to stay away from the sale",
+          "To ask doctors to help the captives",
+          "To report a law that ended the sale"
+        ],
+        "answer": 0,
+        "explanation": "The sellers wrote for buyers. They treated people as goods and promised that the 'cargo' was healthy, saying nothing of the captives' suffering."
+      }
+    }
+  },
+  "middle-passage-3": {
+    "whatYoung": "These are old newspaper ads from 1784. They tried to sell people, even a family with two children. Ads like this show how slavery tore families apart.",
+    "young": {
+      "look": "Find the small picture in the top left corner. Then look closely at the old letters: some letter s's look like the letter f.",
+      "q": {
+        "q": "When were these ads printed?",
+        "choices": [
+          "In 1784, a long time ago",
+          "Last year",
+          "In the year 2000"
+        ],
+        "answer": 0,
+        "explanation": "The ad is dated May 19, 1784, just after the American Revolution ended."
+      }
+    },
+    "older": {
+      "look": "These ads ran the year after the American Revolution ended, a war fought in the name of liberty. Look at how the second ad describes a mother, father and their children.",
+      "q": {
+        "q": "What contradiction does this source reveal about the new United States?",
+        "choices": [
+          "A nation founded on liberty still sold people, including whole families",
+          "The Revolution had already ended slavery everywhere",
+          "Only Britain allowed slavery after 1783",
+          "Newspapers refused to print sale advertisements"
+        ],
+        "answer": 0,
+        "explanation": "Right after a war for freedom, American newspapers still printed ads to sell people. The ideals of the Revolution did not apply to the enslaved."
+      }
+    }
+  },
+  "resistance-1": {
+    "whatYoung": "This is the very first page of The North Star, a newspaper started by Frederick Douglass. He had escaped from slavery, and he used his newspaper to fight against it.",
+    "young": {
+      "look": "Find the big words THE NORTH STAR at the top. Then find the name FREDERICK DOUGLASS.",
+      "q": {
+        "q": "Who was one of the editors of this newspaper?",
+        "choices": [
+          "Frederick Douglass",
+          "Abraham Lincoln",
+          "George Washington"
+        ],
+        "answer": 0,
+        "explanation": "The page names Frederick Douglass and M. R. Delany as editors."
+      }
+    },
+    "older": {
+      "look": "Read the motto: 'Right is of no sex—truth is of no color.' Douglass now spoke for himself in print rather than through white allies.",
+      "q": {
+        "q": "What does the motto tell you about The North Star's goals?",
+        "choices": [
+          "It argued for equal rights regardless of race or sex",
+          "It supported slavery in the South",
+          "It covered only business news",
+          "It wanted women kept out of politics"
+        ],
+        "answer": 0,
+        "explanation": "'Right is of no sex—truth is of no color' declared the paper's support for both abolition and women's rights."
+      }
+    }
+  },
+  "resistance-2": {
+    "whatYoung": "This is the top of The Liberator, a newspaper that wanted to end slavery. Its picture shows people being sold on one side and people living in freedom on the other side.",
+    "young": {
+      "look": "Look at the picture at the top. Find the date of this newspaper.",
+      "q": {
+        "q": "What did The Liberator want?",
+        "choices": [
+          "To end slavery",
+          "To build more ships",
+          "To sell farms"
+        ],
+        "answer": 0,
+        "explanation": "The Liberator was an antislavery newspaper edited by William Lloyd Garrison in Boston."
+      }
+    },
+    "older": {
+      "look": "Compare the two sides of the masthead drawing: an auction on one side, freedom on the other. The motto reads 'Our Country is the World, our Countrymen are all Mankind.'",
+      "q": {
+        "q": "How does the masthead make its argument?",
+        "choices": [
+          "It contrasts a slave auction with a scene of freedom to show what abolition would change",
+          "It shows a map of Boston's harbor",
+          "It advertises goods for sale",
+          "It celebrates the Southern economy"
+        ],
+        "answer": 0,
+        "explanation": "By placing slavery and freedom side by side, the image asks readers to choose freedom before they read a single word."
+      }
+    }
+  },
+  "resistance-3": {
+    "whatYoung": "This picture tells the story of Anthony Burns. He escaped from slavery, but he was caught in Boston. Many people protested to try to help him.",
+    "young": {
+      "look": "Find Anthony Burns in the big oval in the middle. Then find a small scene with bars, like a window in a jail.",
+      "q": {
+        "q": "Where is Anthony Burns's portrait in this print?",
+        "choices": [
+          "In the big oval in the middle",
+          "On the back of the paper",
+          "There is no portrait"
+        ],
+        "answer": 0,
+        "explanation": "His portrait is in the center, with small scenes from his life all around it."
+      }
+    },
+    "older": {
+      "look": "Burns was arrested in Boston in 1854 under the Fugitive Slave Act. Notice that the small scenes tell his life as a story, from sale to escape to arrest.",
+      "q": {
+        "q": "Why would antislavery Northerners buy a print like this in 1855?",
+        "choices": [
+          "To keep his story alive and build anger against the Fugitive Slave Act",
+          "To celebrate the law that returned him to slavery",
+          "To advertise a ship company",
+          "To remember a famous Boston merchant"
+        ],
+        "answer": 0,
+        "explanation": "Burns's arrest set off huge protests in Boston. Prints like this spread his story and turned many Northerners against the Fugitive Slave Act."
+      }
+    }
+  },
+  "reconstruction-1": {
+    "whatYoung": "This is a fancy poster of the Emancipation Proclamation. President Abraham Lincoln signed it in 1863 to say that enslaved people in the states fighting the United States were free.",
+    "young": {
+      "look": "Find President Lincoln's face at the top. Then find the bird with spread wings above him.",
+      "q": {
+        "q": "Whose picture is at the top of this poster?",
+        "choices": [
+          "Abraham Lincoln",
+          "Frederick Douglass",
+          "Harriet Tubman"
+        ],
+        "answer": 0,
+        "explanation": "The round portrait at the top shows President Abraham Lincoln."
+      }
+    },
+    "older": {
+      "look": "This decorated print was sold to be framed and hung at home. Its small pictures show scenes of slavery and scenes of freedom and schooling.",
+      "q": {
+        "q": "What does a decorated print like this tell you about how people saw the Proclamation in 1864?",
+        "choices": [
+          "Many treated it as a historic document worth displaying at home",
+          "Most people had never heard of it",
+          "It was kept secret until after the war",
+          "It was printed only for soldiers"
+        ],
+        "answer": 0,
+        "explanation": "Printers sold decorated copies because many Americans saw the Proclamation as a turning point they wanted to keep and display."
+      }
+    }
+  },
+  "reconstruction-2": {
+    "whatYoung": "This old Texas newspaper printed the order that said all enslaved people in Texas were free. It was given on June 19, 1865, the day we now call Juneteenth.",
+    "young": {
+      "look": "Find the words 'all slaves are free' in the lower left. Then find the date June 19, 1865.",
+      "q": {
+        "q": "What did this order say?",
+        "choices": [
+          "All enslaved people in Texas were free",
+          "School was closed for the summer",
+          "A new city was being built"
+        ],
+        "answer": 0,
+        "explanation": "General Orders No. 3 told the people of Texas that all slaves were free."
+      }
+    },
+    "older": {
+      "look": "The Emancipation Proclamation was signed in 1863. This order was read in Galveston in June 1865, and this Dallas newspaper printed it twelve days later.",
+      "q": {
+        "q": "What does this source show about how freedom reached enslaved people in Texas?",
+        "choices": [
+          "News of freedom had to be enforced by Union troops and spread slowly through the state",
+          "Every enslaved person in Texas was freed in 1863",
+          "Texas newspapers refused to print the order",
+          "The order was issued by the Texas governor"
+        ],
+        "answer": 0,
+        "explanation": "Freedom came to Texas when U.S. Army General Granger announced it in 1865, and newspapers carried the news across the state over the following days and weeks."
+      }
+    }
+  },
+  "reconstruction-3": {
+    "whatYoung": "This drawing from 1867 shows Black men voting for the first time. Voting means helping choose leaders.",
+    "young": {
+      "look": "Find the man putting his ballot, his vote, into a glass jar. Then find the soldier waiting in line.",
+      "q": {
+        "q": "What are the men in this picture doing?",
+        "choices": [
+          "Lining up to vote",
+          "Lining up to buy food",
+          "Getting on a train"
+        ],
+        "answer": 0,
+        "explanation": "The picture is called 'The First Vote.' It shows Black men voting for the first time."
+      }
+    },
+    "older": {
+      "look": "The artist chose three kinds of new voters: a worker, a well-dressed city man, and a Union soldier.",
+      "q": {
+        "q": "Why might the artist have shown a Union soldier in the line?",
+        "choices": [
+          "To remind readers that Black men had fought for the nation and earned the vote",
+          "To show that only soldiers could vote",
+          "To suggest the army controlled the election",
+          "To show the soldier was there to stop the voting"
+        ],
+        "answer": 0,
+        "explanation": "About 180,000 Black men served in the Union Army. Including a soldier argued that they had earned full citizenship."
+      }
+    }
+  },
+  "jim-crow-1": {
+    "whatYoung": "The Tulsa Star was a newspaper made by and for Black people in Tulsa, Oklahoma. This page was printed in 1921, a few months before the Greenwood neighborhood was attacked and burned.",
+    "young": {
+      "look": "Find the big words THE TULSA STAR. What shape are the lines behind the letters?",
+      "q": {
+        "q": "Who made The Tulsa Star?",
+        "choices": [
+          "Black people in Tulsa, for Black readers",
+          "The President",
+          "A newspaper in England"
+        ],
+        "answer": 0,
+        "explanation": "The Tulsa Star was written by and for Black people in Tulsa, Oklahoma."
+      }
+    },
+    "older": {
+      "look": "Read the boxes beside the masthead: 'An Uncompromising Defender of the Colored Race' and the circulation claim. Then read the headline about families forced to flee.",
+      "q": {
+        "q": "What does this front page tell you about Greenwood before 1921?",
+        "choices": [
+          "It supported a Black-owned press that reported on racial violence and defended Black rights",
+          "It had no businesses of its own",
+          "Its newspapers ignored news about race",
+          "Its readers lived mainly in Georgia"
+        ],
+        "answer": 0,
+        "explanation": "A proud, widely read Black newspaper is evidence of Greenwood's thriving community, and its headlines show readers already knew about racial violence."
+      }
+    }
+  },
+  "jim-crow-2": {
+    "whatYoung": "W. E. B. Du Bois made this colorful chart in 1900. Each circle shows how many Black teachers worked in Georgia's public schools in a certain year.",
+    "young": {
+      "look": "Look at the four circles and the numbers inside them. Which circle is the biggest?",
+      "q": {
+        "q": "Look at the years under the circles. Which year had the most Black teachers?",
+        "choices": [
+          "1897",
+          "1886",
+          "1889"
+        ],
+        "answer": 0,
+        "explanation": "The biggest circle, for 1897, shows 3,316 teachers, the most on the chart."
+      }
+    },
+    "older": {
+      "look": "Du Bois made this chart for the 1900 world's fair in Paris, where people from many nations would see it.",
+      "q": {
+        "q": "Why did Du Bois use numbers and charts for this exhibit?",
+        "choices": [
+          "To prove with data that Black Americans had made great progress since slavery",
+          "To show that schools in Georgia were closing",
+          "To advertise teaching jobs in France",
+          "To argue that education was not important"
+        ],
+        "answer": 0,
+        "explanation": "Du Bois answered racist claims with evidence. His charts showed growth in education, property and work."
+      }
+    }
+  },
+  "jim-crow-3": {
+    "whatYoung": "In 1917, thousands of Black people in New York marched quietly down a big street. They were protesting against violence toward Black people. Women and children wore white.",
+    "young": {
+      "look": "Look at the people at the front. What color are they wearing?",
+      "q": {
+        "q": "How did these marchers protest?",
+        "choices": [
+          "They marched in silence",
+          "They shouted and sang loudly",
+          "They stayed home"
+        ],
+        "answer": 0,
+        "explanation": "It was called the Silent Protest Parade. The marchers did not speak or sing."
+      }
+    },
+    "older": {
+      "look": "Find the sign about Crispus Attucks, a Black man killed in the Boston Massacre of 1770. Notice the American flags on the buildings.",
+      "q": {
+        "q": "Why would marchers carry a sign about Crispus Attucks in 1917?",
+        "choices": [
+          "To remind Americans that Black people had shed blood for the country from its very beginning",
+          "To advertise a new history book",
+          "To celebrate a victory in World War I",
+          "To protest against the city of Boston"
+        ],
+        "answer": 0,
+        "explanation": "The sign points out that one of the first people to die for American independence was a Black man, so Black Americans deserved equal protection."
+      }
+    }
+  },
+  "harlem-1": {
+    "whatYoung": "The Monitor was a newspaper for Black readers in Omaha, Nebraska. This page talks about new books by Black writers like Langston Hughes.",
+    "young": {
+      "look": "Find the big name THE MONITOR at the top. Then find the photograph of a man in a suit.",
+      "q": {
+        "q": "What city was this newspaper from?",
+        "choices": [
+          "Omaha, Nebraska",
+          "Paris, France",
+          "Los Angeles, California"
+        ],
+        "answer": 0,
+        "explanation": "The page says Omaha, Nebraska, under the name of the newspaper."
+      }
+    },
+    "older": {
+      "look": "This front-page story about new books by Black writers ran in Nebraska, more than a thousand miles from Harlem.",
+      "q": {
+        "q": "What does this article suggest about the Harlem Renaissance?",
+        "choices": [
+          "News of it reached Black readers across the country, not just in New York",
+          "Only people in Harlem knew about it",
+          "It was mainly about sports",
+          "It had ended by 1927"
+        ],
+        "answer": 0,
+        "explanation": "Black newspapers spread news of the movement, so readers far from Harlem followed its new writers."
+      }
+    }
+  },
+  "harlem-2": {
+    "whatYoung": "This photograph shows Black American soldiers playing music in Paris during World War I. Their leader, James Reese Europe, helped bring jazz to France.",
+    "young": {
+      "look": "Find the bandleader with his arm stretched out. What instruments can you see the soldiers playing?",
+      "q": {
+        "q": "What are these soldiers doing?",
+        "choices": [
+          "Playing music",
+          "Cooking dinner",
+          "Building a bridge"
+        ],
+        "answer": 0,
+        "explanation": "They are the band of the 369th Infantry, playing jazz for wounded American soldiers."
+      }
+    },
+    "older": {
+      "look": "The 369th Infantry was a Black regiment from New York. Many of these musicians came home to Harlem after the war.",
+      "q": {
+        "q": "How is this photograph connected to the Harlem Renaissance?",
+        "choices": [
+          "Black soldiers came home proud of their service, and their jazz helped shape the music of 1920s Harlem",
+          "It shows the Cotton Club in Harlem",
+          "It proves jazz began in France",
+          "It was taken at a Harlem poetry reading"
+        ],
+        "answer": 0,
+        "explanation": "James Reese Europe's band brought jazz to Europe. After the war, returning soldiers and their music helped fuel Harlem's creative boom."
+      }
+    }
+  },
+  "harlem-3": {
+    "whatYoung": "This is a page from The Savannah Tribune, a Black newspaper in Georgia, from 1925. A small article on it is about the exciting new Black writers in Harlem.",
+    "young": {
+      "look": "Find the date at the top of the page. Then find the drawing of a man's face in the advertisement.",
+      "q": {
+        "q": "When was this newspaper printed?",
+        "choices": [
+          "September 3, 1925",
+          "July 4, 1776",
+          "June 19, 2021"
+        ],
+        "answer": 0,
+        "explanation": "The top of the page says Thursday, September 3, 1925."
+      }
+    },
+    "older": {
+      "look": "The article 'A Negro Literary Renaissance' was reprinted from the New York World and names Jessie Fauset, Jean Toomer, Claude McKay, Countee Cullen and Langston Hughes. Use the close-up to read it.",
+      "q": {
+        "q": "Why is this article useful to historians?",
+        "choices": [
+          "It shows people were already calling it a renaissance in 1925, while the movement was happening",
+          "It was written by Langston Hughes himself",
+          "It proves the movement began in Savannah",
+          "It is the only record of these writers"
+        ],
+        "answer": 0,
+        "explanation": "People were already describing a 'Negro literary renaissance' in 1925, while the movement was happening. The name 'Harlem Renaissance' became common later."
+      }
+    }
+  },
+  "civil-rights-1": {
+    "whatYoung": "This photograph was taken at the March on Washington in 1963, when about 250,000 people came together to ask for jobs and freedom.",
+    "young": {
+      "look": "Read the signs. Find one that says what the marchers want. Can you find the tall monument far away?",
+      "q": {
+        "q": "What do the signs ask for?",
+        "choices": [
+          "Equal rights",
+          "A new playground",
+          "Lower prices for candy"
+        ],
+        "answer": 0,
+        "explanation": "Signs say 'WE DEMAND EQUAL RIGHTS' and 'WE MARCH FOR FIRST CLASS CITIZENSHIP NOW!'"
+      }
+    },
+    "older": {
+      "look": "Look for the men in white caps marked M: volunteer marshals. Notice the sign from a ministers' conference.",
+      "q": {
+        "q": "What does this photograph show about how the march was organized?",
+        "choices": [
+          "Churches and other groups took part, and volunteer marshals helped keep order",
+          "It was a small, unplanned gathering",
+          "Police organized the march",
+          "Only students attended"
+        ],
+        "answer": 0,
+        "explanation": "Church groups, unions and civil rights organizations planned the march, and trained marshals kept the huge crowd peaceful."
+      }
+    }
+  },
+  "civil-rights-2": {
+    "whatYoung": "In 1965, these people stood outside the White House holding signs. They wanted the President to protect Black people's right to vote.",
+    "young": {
+      "look": "Read the signs. Find the one that says THE RIGHT TO VOTE.",
+      "q": {
+        "q": "Where were these people standing?",
+        "choices": [
+          "Outside the White House",
+          "On a beach",
+          "In a school gym"
+        ],
+        "answer": 0,
+        "explanation": "They demonstrated outside the White House in Washington, D.C."
+      }
+    },
+    "older": {
+      "look": "This photograph was taken five days after police attacked marchers in Selma, Alabama, on Bloody Sunday.",
+      "q": {
+        "q": "How does this photograph connect Selma to national change?",
+        "choices": [
+          "Protests spread to Washington, adding pressure for the Voting Rights Act passed that August",
+          "It shows the march from Selma to Montgomery",
+          "It shows President Johnson opposing voting rights",
+          "It shows that protests stopped after Selma"
+        ],
+        "answer": 0,
+        "explanation": "Bloody Sunday sparked protests across the country, including at the White House. Congress passed the Voting Rights Act in August 1965."
+      }
+    }
+  },
+  "civil-rights-3": {
+    "whatYoung": "This is the first page of the Civil Rights Act of 1964. This law said businesses like restaurants and hotels could not turn people away because of their race.",
+    "young": {
+      "look": "Find the words AN ACT near the top. Then find the date at the very top of the page.",
+      "q": {
+        "q": "What kind of document is this?",
+        "choices": [
+          "A law",
+          "A birthday card",
+          "A menu"
+        ],
+        "answer": 0,
+        "explanation": "It is the Civil Rights Act of 1964, a federal law."
+      }
+    },
+    "older": {
+      "look": "The first section of the Act is titled 'Voting Rights.' This page comes from the official book of U.S. laws.",
+      "q": {
+        "q": "Why might historians study the printed law itself rather than news stories about it?",
+        "choices": [
+          "It gives the exact legal words that courts and officials had to follow",
+          "It includes photographs of the signing",
+          "It tells how people felt about the law",
+          "It lists everyone who protested"
+        ],
+        "answer": 0,
+        "explanation": "A law's text is the primary source for what it actually required, not what people said about it."
+      }
+    }
+  },
+  "black-power-1": {
+    "whatYoung": "In 1967, Thurgood Marshall became the first Black justice on the U.S. Supreme Court. In this photo his wife helps him put on his black robe while his family watches.",
+    "young": {
+      "look": "Find the man in the long black robe. Who is helping him with his collar?",
+      "q": {
+        "q": "What is Thurgood Marshall wearing?",
+        "choices": [
+          "A judge's robe",
+          "A firefighter's coat",
+          "A baseball uniform"
+        ],
+        "answer": 0,
+        "explanation": "He is putting on the black robe Supreme Court justices wear."
+      }
+    },
+    "older": {
+      "look": "Marshall had argued Brown v. Board of Education before this same court in 1954. This photograph was taken for a news magazine on his first day as a justice.",
+      "q": {
+        "q": "Why is this family scene historically significant?",
+        "choices": [
+          "It marks the first Black justice joining the Court where he had once argued Brown v. Board",
+          "It shows Marshall's graduation from law school",
+          "It shows Marshall losing an election",
+          "It was taken at the March on Washington"
+        ],
+        "answer": 0,
+        "explanation": "The lawyer who helped end legal school segregation became a member of the same Supreme Court in 1967."
+      }
+    }
+  },
+  "black-power-2": {
+    "whatYoung": "Shirley Chisholm was the first Black woman elected to the U.S. Congress. In 1972 she ran for President. Here she is giving a speech.",
+    "young": {
+      "look": "Find the microphones. Then find the big round seal on the front of the podium.",
+      "q": {
+        "q": "What is Shirley Chisholm doing in this picture?",
+        "choices": [
+          "Giving a speech",
+          "Reading a book in bed",
+          "Riding a bike"
+        ],
+        "answer": 0,
+        "explanation": "She is speaking at the 1972 Democratic National Convention."
+      }
+    },
+    "older": {
+      "look": "Chisholm did not win the nomination, but she spoke from the main stage of a major party convention in 1972.",
+      "q": {
+        "q": "Why does this moment matter even though she did not win the nomination?",
+        "choices": [
+          "She showed that a Black woman could compete for the presidency on the national stage",
+          "She was elected President that year",
+          "She was the first woman ever to vote",
+          "She ran for the Republican nomination"
+        ],
+        "answer": 0,
+        "explanation": "Chisholm's campaign broke barriers and opened the way for later Black and women candidates."
+      }
+    }
+  },
+  "black-power-3": {
+    "whatYoung": "This is the law from 2021 that made Juneteenth a national holiday. Juneteenth, on June 19, remembers the day freedom was announced in Texas in 1865.",
+    "young": {
+      "look": "Find the date at the top of the page. Then find the word JUNETEENTH.",
+      "q": {
+        "q": "What did this law do?",
+        "choices": [
+          "Made Juneteenth a national holiday",
+          "Built a new school",
+          "Named a new state"
+        ],
+        "answer": 0,
+        "explanation": "It added Juneteenth National Independence Day, June 19, to the list of federal holidays."
+      }
+    },
+    "older": {
+      "look": "Compare this short law with the 1865 newspaper that printed General Orders No. 3 in the Reconstruction lesson.",
+      "q": {
+        "q": "How are this law and General Orders No. 3 connected?",
+        "choices": [
+          "The holiday this law created remembers the day that order was announced in 1865",
+          "This law repealed General Orders No. 3",
+          "Both were signed by Abraham Lincoln",
+          "Both were written in 1865"
+        ],
+        "answer": 0,
+        "explanation": "Juneteenth marks June 19, 1865, when General Granger announced General Orders No. 3 in Galveston. In 2021 it became a federal holiday."
+      }
+    }
+  }
+}

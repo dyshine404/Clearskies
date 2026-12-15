@@ -1,0 +1,322 @@
+{
+  "kingdoms": {
+    "id": "kingdoms-sources",
+    "number": 1,
+    "title": "From the Archive",
+    "era": "Great Kingdoms of West Africa",
+    "color": "#C8892B",
+    "video": {
+      "scenes": [
+        {
+          "kind": "title",
+          "heading": "From the Archive",
+          "narration": "From the archive. Great Kingdoms of West Africa. Here are three real pieces of history. Historians call them primary sources."
+        },
+        {
+          "kind": "image",
+          "heading": "Askia's Questions and al-Maghili's Answers",
+          "image": "src-kingdoms-1",
+          "narration": "This is the first page of a handwritten Arabic book kept in a family library in Timbuktu, Mali. In it, a scholar named al-Maghili answers seven questions from the ruler of the Songhai Empire about how to govern fairly. It shows that West African kings asked scholars for advice and that books were treasured in Timbuktu."
+        },
+        {
+          "kind": "image",
+          "heading": "Knowledge of the Movement of the Stars",
+          "image": "src-kingdoms-2",
+          "narration": "This is a page from a handwritten Arabic book about astronomy, the study of the stars, kept in a library in Timbuktu, Mali. Scholars and scribes in Timbuktu wrote and copied books like this one by hand. It shows that people in West Africa studied science as well as religion and law."
+        },
+        {
+          "kind": "image",
+          "heading": "Sanson's Map of the Sahara and West Africa",
+          "image": "src-kingdoms-3",
+          "narration": "This is a French map of North and West Africa printed in Paris in 1679. The mapmaker never visited these lands; he copied from older maps and travelers' reports. Even so, the map still names places from the great kingdoms, such as Tombutum (Timbuktu), Melli (Mali), Mandinga, and Gago (Gao)."
+        },
+        {
+          "kind": "fact",
+          "heading": "Your turn",
+          "fact": "Who made it? When? Why?",
+          "narration": "Now it's your turn. Open each source, look closely, and ask: who made this, when, and why?"
+        }
+      ]
+    }
+  },
+  "middle-passage": {
+    "id": "middle-passage-sources",
+    "number": 2,
+    "title": "From the Archive",
+    "era": "1619 and the Middle Passage",
+    "color": "#7A4E2D",
+    "video": {
+      "scenes": [
+        {
+          "kind": "title",
+          "heading": "From the Archive",
+          "narration": "From the archive. 1619 and the Middle Passage. Here are three real pieces of history. Historians call them primary sources."
+        },
+        {
+          "kind": "image",
+          "heading": "Stowage of the British Slave Ship “Brookes”",
+          "image": "src-middle-passage-1",
+          "narration": "This diagram shows how enslaved African people were packed into a real British ship called the Brookes. People who wanted to end the slave trade printed it so that everyone could see how cruel the crossing was. It became one of the best-known pictures used in the fight against the slave trade."
+        },
+        {
+          "kind": "image",
+          "heading": "“To Be Sold”: Newspaper Advertisement, Charleston",
+          "image": "src-middle-passage-2",
+          "narration": "This is an advertisement from a South Carolina newspaper in 1760. It announces the sale of about 250 African people who had just been brought across the ocean on a ship called the Bance Island. It is evidence that human beings were bought and sold openly, like goods, in the American colonies."
+        },
+        {
+          "kind": "image",
+          "heading": "“Negroes for Sale”: Newspaper Advertisements",
+          "image": "src-middle-passage-3",
+          "narration": "These are two advertisements from a newspaper printed in 1784, the year after the American Revolution ended. The first offers for sale African men and women who had just arrived on a ship called the Two Brothers. The second offers thirty people for sale, including a family with two children."
+        },
+        {
+          "kind": "fact",
+          "heading": "Your turn",
+          "fact": "Who made it? When? Why?",
+          "narration": "Now it's your turn. Open each source, look closely, and ask: who made this, when, and why?"
+        }
+      ]
+    }
+  },
+  "resistance": {
+    "id": "resistance-sources",
+    "number": 3,
+    "title": "From the Archive",
+    "era": "Resistance and the Road to Freedom",
+    "color": "#3F6E5A",
+    "video": {
+      "scenes": [
+        {
+          "kind": "title",
+          "heading": "From the Archive",
+          "narration": "From the archive. Resistance and the Road to Freedom. Here are three real pieces of history. Historians call them primary sources."
+        },
+        {
+          "kind": "image",
+          "heading": "The North Star, Vol. 1, No. 1 (front page)",
+          "image": "src-resistance-1",
+          "narration": "This is the front page of the very first issue of The North Star, the antislavery newspaper Frederick Douglass started in Rochester, New York. Douglass had escaped from slavery, and now he ran his own newspaper. The paper was named for the star that freedom seekers followed north."
+        },
+        {
+          "kind": "image",
+          "heading": "Masthead of The Liberator",
+          "image": "src-resistance-2",
+          "narration": "This is the top of the front page of The Liberator, an antislavery newspaper edited by William Lloyd Garrison in Boston. The picture in the masthead shows a slave auction on the left and a scene of freedom on the right. This issue was printed during the Civil War."
+        },
+        {
+          "kind": "image",
+          "heading": "Anthony Burns",
+          "image": "src-resistance-3",
+          "narration": "This print tells the story of Anthony Burns, who escaped from slavery in Virginia and was arrested in Boston in 1854 under the Fugitive Slave Act. His portrait is in the middle, and small scenes from his life are around it. His arrest and trial set off large protests in Boston."
+        },
+        {
+          "kind": "fact",
+          "heading": "Your turn",
+          "fact": "Who made it? When? Why?",
+          "narration": "Now it's your turn. Open each source, look closely, and ask: who made this, when, and why?"
+        }
+      ]
+    }
+  },
+  "reconstruction": {
+    "id": "reconstruction-sources",
+    "number": 4,
+    "title": "From the Archive",
+    "era": "Emancipation and Reconstruction",
+    "color": "#2F4C7A",
+    "video": {
+      "scenes": [
+        {
+          "kind": "title",
+          "heading": "From the Archive",
+          "narration": "From the archive. Emancipation and Reconstruction. Here are three real pieces of history. Historians call them primary sources."
+        },
+        {
+          "kind": "image",
+          "heading": "Proclamation of Emancipation (decorated print)",
+          "image": "src-reconstruction-1",
+          "narration": "This is a decorated poster of the Emancipation Proclamation, the order President Abraham Lincoln issued on January 1, 1863. The order declared that enslaved people in the states fighting against the United States were free. Prints like this were made so people could keep and display the words."
+        },
+        {
+          "kind": "image",
+          "heading": "General Orders, No. 3 in the Dallas Herald",
+          "image": "src-reconstruction-2",
+          "narration": "This Texas newspaper printed the orders that U.S. Army General Gordon Granger issued in Galveston on June 19, 1865. General Orders, No. 3 told the people of Texas that all enslaved people were free. That day is remembered every year as Juneteenth."
+        },
+        {
+          "kind": "image",
+          "heading": "“The First Vote,” Harper’s Weekly front page",
+          "image": "src-reconstruction-3",
+          "narration": "This is the front page of Harper's Weekly, a popular illustrated newspaper. The drawing shows Black men lining up to vote for the first time, two years after the Civil War ended. The men in line stand for different kinds of new voters: a worker, a well-dressed man, and a soldier."
+        },
+        {
+          "kind": "fact",
+          "heading": "Your turn",
+          "fact": "Who made it? When? Why?",
+          "narration": "Now it's your turn. Open each source, look closely, and ask: who made this, when, and why?"
+        }
+      ]
+    }
+  },
+  "jim-crow": {
+    "id": "jim-crow-sources",
+    "number": 5,
+    "title": "From the Archive",
+    "era": "Jim Crow and the Great Migration",
+    "color": "#8A3B3B",
+    "video": {
+      "scenes": [
+        {
+          "kind": "title",
+          "heading": "From the Archive",
+          "narration": "From the archive. Jim Crow and the Great Migration. Here are three real pieces of history. Historians call them primary sources."
+        },
+        {
+          "kind": "image",
+          "heading": "The Tulsa Star (front page)",
+          "image": "src-jim-crow-1",
+          "narration": "The Tulsa Star was a newspaper written by and for Black people in Tulsa, Oklahoma. This front page was printed about four months before a white mob destroyed Tulsa's Greenwood neighborhood in 1921. One headline reports that Black families in Georgia were being forced to flee their homes."
+        },
+        {
+          "kind": "image",
+          "heading": "Du Bois chart: Negro Teachers in Georgia Public Schools",
+          "image": "src-jim-crow-2",
+          "narration": "W. E. B. Du Bois prepared this hand-drawn chart for a world's fair in Paris in 1900. Each colored circle shows how many Black teachers worked in Georgia's public schools in a certain year. Du Bois used charts like this to show with facts and numbers how much Black Americans had achieved since slavery ended."
+        },
+        {
+          "kind": "image",
+          "heading": "Silent Protest Parade, New York City",
+          "image": "src-jim-crow-3",
+          "narration": "In 1917 thousands of Black New Yorkers marched down Fifth Avenue without speaking or singing. They were protesting attacks on Black people, including the violence in East St. Louis, Illinois, that summer. Women and children dressed in white walked at the front."
+        },
+        {
+          "kind": "fact",
+          "heading": "Your turn",
+          "fact": "Who made it? When? Why?",
+          "narration": "Now it's your turn. Open each source, look closely, and ask: who made this, when, and why?"
+        }
+      ]
+    }
+  },
+  "harlem": {
+    "id": "harlem-sources",
+    "number": 6,
+    "title": "From the Archive",
+    "era": "The Harlem Renaissance",
+    "color": "#6B3FA0",
+    "video": {
+      "scenes": [
+        {
+          "kind": "title",
+          "heading": "From the Archive",
+          "narration": "From the archive. The Harlem Renaissance. Here are three real pieces of history. Historians call them primary sources."
+        },
+        {
+          "kind": "image",
+          "heading": "The Monitor: “Many New Books By and About Negroes”",
+          "image": "src-harlem-1",
+          "narration": "The Monitor was a Black newspaper in Omaha, Nebraska. This front page reports on new books by Countee Cullen, Claude McKay, James Weldon Johnson, Langston Hughes, and other writers. It shows that news of the Harlem Renaissance reached readers far from New York."
+        },
+        {
+          "kind": "image",
+          "heading": "James Reese Europe’s Army Band Plays Jazz in Paris",
+          "image": "src-harlem-2",
+          "narration": "Lieutenant James Reese Europe leads the band of the 369th Infantry Regiment, a Black regiment from New York, outside a hospital in Paris during World War I. The band is playing jazz for wounded American soldiers. After the war, jazz became the sound of the Harlem Renaissance."
+        },
+        {
+          "kind": "image",
+          "heading": "The Savannah Tribune: “A Negro Literary Renaissance”",
+          "image": "src-harlem-3",
+          "narration": "This is the editorial page of The Savannah Tribune, a Black newspaper in Georgia. Near the bottom is a short article called 'A Negro Literary Renaissance' about the new writers in Harlem. It names Jessie Fauset, Jean Toomer, Claude McKay, Countee Cullen, and Langston Hughes while the movement was still new."
+        },
+        {
+          "kind": "fact",
+          "heading": "Your turn",
+          "fact": "Who made it? When? Why?",
+          "narration": "Now it's your turn. Open each source, look closely, and ask: who made this, when, and why?"
+        }
+      ]
+    }
+  },
+  "civil-rights": {
+    "id": "civil-rights-sources",
+    "number": 7,
+    "title": "From the Archive",
+    "era": "The Civil Rights Movement",
+    "color": "#B5462F",
+    "video": {
+      "scenes": [
+        {
+          "kind": "title",
+          "heading": "From the Archive",
+          "narration": "From the archive. The Civil Rights Movement. Here are three real pieces of history. Historians call them primary sources."
+        },
+        {
+          "kind": "image",
+          "heading": "Marshals and Marchers at the March on Washington",
+          "image": "src-civil-rights-1",
+          "narration": "This photograph was taken at the March on Washington for Jobs and Freedom on August 28, 1963. Volunteer marshals in white shirts and caps helped keep the huge crowd safe and orderly. The marchers' signs show what they were asking for."
+        },
+        {
+          "kind": "image",
+          "heading": "Voting Rights Demonstrators Outside the White House",
+          "image": "src-civil-rights-2",
+          "narration": "Five days after police attacked voting rights marchers in Selma, Alabama, these demonstrators stood outside the White House. Their signs asked the president to protect Black citizens and their right to vote. The Voting Rights Act became law that August."
+        },
+        {
+          "kind": "image",
+          "heading": "Civil Rights Act of 1964 (first printed page)",
+          "image": "src-civil-rights-3",
+          "narration": "This is the first page of the Civil Rights Act of 1964 as printed in the official book of United States laws. The law banned segregation in public places such as restaurants and hotels and made it illegal for employers to discriminate. President Lyndon B. Johnson signed it on July 2, 1964."
+        },
+        {
+          "kind": "fact",
+          "heading": "Your turn",
+          "fact": "Who made it? When? Why?",
+          "narration": "Now it's your turn. Open each source, look closely, and ask: who made this, when, and why?"
+        }
+      ]
+    }
+  },
+  "black-power": {
+    "id": "black-power-sources",
+    "number": 8,
+    "title": "From the Archive",
+    "era": "Black Power, Black Studies, and Beyond",
+    "color": "#1F6F78",
+    "video": {
+      "scenes": [
+        {
+          "kind": "title",
+          "heading": "From the Archive",
+          "narration": "From the archive. Black Power, Black Studies, and Beyond. Here are three real pieces of history. Historians call them primary sources."
+        },
+        {
+          "kind": "image",
+          "heading": "Thurgood Marshall Puts On His Supreme Court Robes",
+          "image": "src-black-power-1",
+          "narration": "Thurgood Marshall became the first Black justice of the United States Supreme Court in 1967. In this photograph his wife, Cecilia, helps him with his robe while their sons, Thurgood Jr. and John, watch. Years earlier, Marshall was the lawyer who won Brown v. Board of Education."
+        },
+        {
+          "kind": "image",
+          "heading": "Shirley Chisholm at the Democratic National Convention",
+          "image": "src-black-power-2",
+          "narration": "Shirley Chisholm was the first Black woman elected to the United States Congress. In 1972 she ran for president, and here she speaks to the Democratic National Convention in Miami Beach, Florida. She did not win the nomination, but her campaign opened the door for others."
+        },
+        {
+          "kind": "image",
+          "heading": "Juneteenth National Independence Day Act",
+          "image": "src-black-power-3",
+          "narration": "This is the law that made Juneteenth a national holiday in the United States. It adds 'Juneteenth National Independence Day, June 19' to the official list of federal holidays. The law is short enough to fit on one page."
+        },
+        {
+          "kind": "fact",
+          "heading": "Your turn",
+          "fact": "Who made it? When? Why?",
+          "narration": "Now it's your turn. Open each source, look closely, and ask: who made this, when, and why?"
+        }
+      ]
+    }
+  }
+}

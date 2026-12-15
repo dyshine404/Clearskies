@@ -60,6 +60,7 @@ export function ProfileGate() {
         ) : (
           <NewProfile onCancel={profiles.length ? () => setMode("pick") : undefined} />
         )}
+        {!unlock && <p className="gate-parent"><a href="#parents">👪 Parents &amp; teachers: see progress and time</a></p>}
       </div>
     </div>
   );

@@ -41,7 +41,7 @@ export function QuizView({ id, onDone }: { id: string; onDone: (lessonId: string
       setPicked(null);
     } else {
       setFinished(true);
-      submitQuiz(id, correct, total, content.pass);
+      submitQuiz(id, correct, total, content.pass, quiz.filter((_, k) => !correct.includes(k)).map((x) => x.q));
       onDone(id);
     }
   };

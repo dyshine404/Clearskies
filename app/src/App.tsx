@@ -12,9 +12,11 @@ import { checkIn } from "./progress";
 import { PopItem } from "./data";
 import { ProfileGate } from "./views/ProfileGate";
 import { useActiveProfile } from "./profiles";
+import { ParentDashboard } from "./views/ParentDashboard";
+import { useActivityTracker } from "./activity";
 
 /**
- * Routes are plain hashes (#lessons, #lesson-<id>, #quiz-<id>, #rewards, #sources, #certificate)
+ * Routes are plain hashes (#lessons, #lesson-<id>, #quiz-<id>, #rewards, #sources, #certificate, #parents)
  * so the app works on any static host, including sandboxed embeds that only pass simple hashes.
  */
 export function useRoute(): string[] {
@@ -36,10 +38,14 @@ export function useRoute(): string[] {
 export default function App() {
   const route = useRoute();
   const [pop, setPop] = useState<PopItem | null>(null);
-  const busy = route[0] === "lesson" && route[2] === "quiz";
+  const parents = route[0] === "parents";
+  const busy = parents || (route[0] === "lesson" && route[2] === "quiz");
   const me = useActiveProfile();
   const { milestone } = usePopQuizScheduler({ paused: busy || !!pop || !me, onFire: setPop });
   const page = route.join("/");
+
+  // Learning time is not counted while a grown-up is looking at the parent view.
+  useActivityTracker(parents ? undefined : me?.id);
 
   useEffect(() => {
     if (me) checkIn();
@@ -47,11 +53,12 @@ export default function App() {
 
   // Arriving on the lesson list or opening a lesson can (sometimes) set off a surprise quiz.
   useEffect(() => {
-    if (!me) return;
+    if (!me || parents) return;
     if (route[0] === "lesson" && !route[2]) milestone("open", route[1]);
     else if (route[0] !== "lesson" && route[0] !== "sources" && route[0] !== "certificate") milestone("home");
   }, [page, me]); // eslint-disable-line react-hooks/exhaustive-deps
 
+  if (parents) return <ParentDashboard />;
   if (!me) return <ProfileGate />;
 
   let view;
@@ -70,7 +77,7 @@ export default function App() {
         <div className="kente" />
         <p>
           Roots Rising · Content checked against the National Archives, Library of Congress, National Park Service,
-          Smithsonian, and other reliable sources. <a href="#sources">Sources &amp; credits</a>
+          Smithsonian, and other reliable sources. <a href="#sources">Sources &amp; credits</a> · <a href="#parents">Parents &amp; teachers</a>
         </p>
       </footer>
       {pop && <PopQuiz item={pop} onClose={() => setPop(null)} />}

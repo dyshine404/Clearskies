@@ -47,12 +47,20 @@ export type State = {
   streak: number;
   lastVisit?: string; // YYYY-MM-DD
   log: { t: string; text: string; xp: number }[];
+  /** For the parent dashboard: active minutes and visits per day (YYYY-MM-DD). */
+  days: Record<string, { seconds: number; visits: number }>;
+  lastActive?: string; // ISO time of the last activity
+  quizLog: QuizRecord[];
+  popLog: { t: string; lessonId: string; statement: string; correct: boolean; timedOut?: boolean }[];
 };
+
+export type QuizRecord = { t: string; lessonId: string; level: LevelId; score: number; total: number; missed: string[] };
 
 const LEGACY_KEY = "roots-rising-progress-v1"; // single-learner progress from before profiles existed
 const keyFor = (profileId: string) => `roots-rising-progress-v1:${profileId}`;
 const fresh = (): State => ({
   xp: 0, lessons: {}, popCorrect: [], popAnswered: 0, popRight: 0, fastPops: 0, badges: {}, streak: 0, log: [],
+  days: {}, quizLog: [], popLog: [],
 });
 
 let state: State = load();
@@ -94,6 +102,17 @@ function load(): State {
     }
   } catch {
     /* ignore corrupt or unavailable storage */
+  }
+  return fresh();
+}
+
+/** Read a learner's saved progress without signing them in (parent dashboard). */
+export function readProgressFor(profileId: string): State {
+  try {
+    const raw = localStorage.getItem(keyFor(profileId));
+    if (raw) return migrate(JSON.parse(raw));
+  } catch {
+    /* ignore */
   }
   return fresh();
 }
@@ -252,9 +271,10 @@ export function completeReading(id: string) {
 }
 
 /** Record a finished quiz: `correctIdx` are the question indexes answered correctly, out of `total`. */
-export function submitQuiz(id: string, correctIdx: number[], total: number, pass: number) {
+export function submitQuiz(id: string, correctIdx: number[], total: number, pass: number, missed: string[] = []) {
   const level = currentLevel();
   update((s) => {
+    s = { ...s, quizLog: [{ t: new Date().toISOString(), lessonId: id, level, score: correctIdx.length, total, missed }, ...s.quizLog].slice(0, 120) };
     const p = lp(s, id);
     const prevCorrect = new Set(p.correctQs ?? []);
     const keys = correctIdx.map((i) => `${level}:${i}`);
@@ -276,9 +296,10 @@ export function submitQuiz(id: string, correctIdx: number[], total: number, pass
   });
 }
 
-export function answerPop(popId: string, correct: boolean, seconds: number) {
+export function answerPop(popId: string, correct: boolean, seconds: number, info?: { lessonId: string; statement: string; timedOut?: boolean }) {
   update((s) => {
     let next: State = { ...s, popAnswered: s.popAnswered + 1, popRight: s.popRight + (correct ? 1 : 0) };
+    if (info) next = { ...next, popLog: [{ t: new Date().toISOString(), ...info, correct }, ...s.popLog].slice(0, 120) };
     if (!correct) return next;
     if (!s.popCorrect.includes(popId)) {
       next = { ...next, popCorrect: [...s.popCorrect, popId] };
@@ -308,4 +329,29 @@ export function pickPop(preferLesson?: string) {
   const unanswered = pool.filter((p) => !state.popCorrect.includes(p.id));
   if (unanswered.length) pool = unanswered;
   return pool[Math.floor(Math.random() * pool.length)];
+}
+
+/* ------------------------------------------------------------------ *
+ * Time tracking for the parent dashboard
+ * ------------------------------------------------------------------ */
+export const TICK_SECONDS = 15;
+
+/** Count one sign-in for today. */
+export function recordVisit() {
+  if (!getActiveProfile()) return;
+  const t = today();
+  const day = state.days[t] ?? { seconds: 0, visits: 0 };
+  commit({ ...state, days: { ...state.days, [t]: { ...day, visits: day.visits + 1 } }, lastActive: new Date().toISOString() });
+}
+
+/** Add active learning time (called every TICK_SECONDS while the learner is actually using the app). */
+export function addActiveTime(seconds: number) {
+  if (!getActiveProfile()) return;
+  const t = today();
+  const day = state.days[t] ?? { seconds: 0, visits: 0 };
+  const days = { ...state.days, [t]: { ...day, seconds: day.seconds + seconds } };
+  // keep about four months of daily history
+  const keys = Object.keys(days).sort();
+  for (const k of keys.slice(0, Math.max(0, keys.length - 120))) delete days[k];
+  commit({ ...state, days, lastActive: new Date().toISOString() });
 }

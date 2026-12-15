@@ -93,7 +93,7 @@ export function PopQuiz({ item, onClose }: { item: PopItem; onClose: () => void 
       setLeft(remaining);
       if (remaining <= 0) {
         setTimedOut(true);
-        answerPop(item.id, false, LIMIT);
+        answerPop(item.id, false, LIMIT, { lessonId: item.lessonId, statement: item.statement, timedOut: true });
       }
     }, 200);
     return () => window.clearInterval(iv);
@@ -102,7 +102,7 @@ export function PopQuiz({ item, onClose }: { item: PopItem; onClose: () => void 
   const choose = (v: boolean) => {
     if (done) return;
     setAnswer(v);
-    answerPop(item.id, v === item.answer, (performance.now() - started.current) / 1000);
+    answerPop(item.id, v === item.answer, (performance.now() - started.current) / 1000, { lessonId: item.lessonId, statement: item.statement });
   };
   const correct = answer === item.answer;
 

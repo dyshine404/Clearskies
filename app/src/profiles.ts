@@ -86,3 +86,17 @@ export function useActiveProfile(): Profile | null {
   const s = useProfiles();
   return s.profiles.find((p) => p.id === s.activeId) ?? null;
 }
+
+/* ------------------------------------------------------------------ *
+ * Parent / teacher access (separate code, kept on this device only)
+ * ------------------------------------------------------------------ */
+const PARENT_KEY = "roots-rising-parent-v1";
+const PARENT_SALT = "parent";
+export const hasParentPin = () => !!read<string>(() => localStorage, PARENT_KEY);
+export const setParentPin = (pin: string) => write(() => localStorage, PARENT_KEY, scramble(pin, PARENT_SALT));
+export const checkParentPin = (pin: string) => read<string>(() => localStorage, PARENT_KEY) === scramble(pin, PARENT_SALT);
+
+/** A parent can set, change or clear a learner's secret code (for a forgotten code). */
+export function setLearnerPin(id: string, pin: string | undefined) {
+  commit({ ...store, profiles: store.profiles.map((p) => (p.id === id ? { ...p, pin: pin ? scramble(pin, p.id) : undefined } : p)) });
+}

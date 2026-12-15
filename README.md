@@ -30,7 +30,15 @@ app/                             React + Vite web app (videos, audio and posters
 
 ## Use it online
 
-The app is hosted as a web page, so there is nothing to install: open the link and start learning. The same `app/dist` build can also be uploaded to any static host (Netlify, GitHub Pages, Vercel).
+The app is a static website, so there is nothing to install: open the link and start learning.
+
+**Free website with GitHub Pages.** `.github/workflows/deploy-pages.yml` builds and publishes the app every time `main` changes. One-time setup: in the repository, open **Settings → Pages** and set **Source** to **GitHub Actions**. The site then lives at `https://<owner>.github.io/<repo>/`. The same `app/dist` build can also be uploaded to any other static host (Netlify, Vercel, Cloudflare Pages).
+
+## Parent / teacher view
+
+Open **Parents & teachers** on the "Who's learning today?" screen (or the link in the footer). The first visit asks a grown-up to create a 4-digit parent code. The view shows, for each learner: time today, in the last 7 days and all time, a 14-day chart of minutes per day, lessons completed, quiz history with the questions that were missed, recent pop quizzes, and settings for the difficulty level and the learner's secret code.
+
+Time counts only while the app is on screen and the learner is active (or a video or reading audio is playing); it stops after 2 idle minutes. Everything is stored in the browser on that device. Nothing is sent to a server, so a parent sees progress on the device the child uses.
 
 ## Run the app locally
 

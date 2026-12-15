@@ -14,6 +14,11 @@ import { ProfileGate } from "./views/ProfileGate";
 import { useActiveProfile } from "./profiles";
 import { ParentDashboard } from "./views/ParentDashboard";
 import { useActivityTracker } from "./activity";
+import { CloudParent } from "./views/CloudParent";
+import { cloudEnabled, restoreLearnerSession } from "./cloud";
+
+// An email link (confirm sign-up, reset password) returns with ?code=…: open the parent area to finish it.
+if (cloudEnabled && /[?&]code=/.test(window.location.search) && !window.location.hash) window.location.hash = "parents";
 
 /**
  * Routes are plain hashes (#lessons, #lesson-<id>, #quiz-<id>, #rewards, #sources, #certificate, #parents)
@@ -38,7 +43,7 @@ export function useRoute(): string[] {
 export default function App() {
   const route = useRoute();
   const [pop, setPop] = useState<PopItem | null>(null);
-  const parents = route[0] === "parents";
+  const parents = route[0] === "parents" || route[0] === "parents-device";
   const busy = parents || (route[0] === "lesson" && route[2] === "quiz");
   const me = useActiveProfile();
   const { milestone } = usePopQuizScheduler({ paused: busy || !!pop || !me, onFire: setPop });
@@ -51,6 +56,11 @@ export default function App() {
     if (me) checkIn();
   }, [me]);
 
+  // A family-account learner: check the saved session and pick up progress from other devices.
+  useEffect(() => {
+    void restoreLearnerSession();
+  }, []);
+
   // Arriving on the lesson list or opening a lesson can (sometimes) set off a surprise quiz.
   useEffect(() => {
     if (!me || parents) return;
@@ -58,7 +68,8 @@ export default function App() {
     else if (route[0] !== "lesson" && route[0] !== "sources" && route[0] !== "certificate") milestone("home");
   }, [page, me]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  if (parents) return <ParentDashboard />;
+  if (route[0] === "parents") return cloudEnabled ? <CloudParent /> : <ParentDashboard />;
+  if (route[0] === "parents-device") return <ParentDashboard />;
   if (!me) return <ProfileGate />;
 
   let view;

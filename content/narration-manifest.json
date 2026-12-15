@@ -230,5 +230,205 @@
         "seconds": 11.115
       }
     ]
+  },
+  "kingdoms-sources": {
+    "voice": "am_michael",
+    "scenes": [
+      {
+        "file": "audio/kingdoms-sources/0.wav",
+        "seconds": 9.003
+      },
+      {
+        "file": "audio/kingdoms-sources/1.wav",
+        "seconds": 22.677
+      },
+      {
+        "file": "audio/kingdoms-sources/2.wav",
+        "seconds": 20.48
+      },
+      {
+        "file": "audio/kingdoms-sources/3.wav",
+        "seconds": 22.656
+      },
+      {
+        "file": "audio/kingdoms-sources/4.wav",
+        "seconds": 6.08
+      }
+    ]
+  },
+  "middle-passage-sources": {
+    "voice": "af_heart",
+    "scenes": [
+      {
+        "file": "audio/middle-passage-sources/0.wav",
+        "seconds": 9.728
+      },
+      {
+        "file": "audio/middle-passage-sources/1.wav",
+        "seconds": 17.877
+      },
+      {
+        "file": "audio/middle-passage-sources/2.wav",
+        "seconds": 20.864
+      },
+      {
+        "file": "audio/middle-passage-sources/3.wav",
+        "seconds": 19.968
+      },
+      {
+        "file": "audio/middle-passage-sources/4.wav",
+        "seconds": 5.419
+      }
+    ]
+  },
+  "resistance-sources": {
+    "voice": "am_michael",
+    "scenes": [
+      {
+        "file": "audio/resistance-sources/0.wav",
+        "seconds": 9.216
+      },
+      {
+        "file": "audio/resistance-sources/1.wav",
+        "seconds": 19.883
+      },
+      {
+        "file": "audio/resistance-sources/2.wav",
+        "seconds": 18.069
+      },
+      {
+        "file": "audio/resistance-sources/3.wav",
+        "seconds": 21.461
+      },
+      {
+        "file": "audio/resistance-sources/4.wav",
+        "seconds": 6.08
+      }
+    ]
+  },
+  "reconstruction-sources": {
+    "voice": "af_heart",
+    "scenes": [
+      {
+        "file": "audio/reconstruction-sources/0.wav",
+        "seconds": 8.661
+      },
+      {
+        "file": "audio/reconstruction-sources/1.wav",
+        "seconds": 20.437
+      },
+      {
+        "file": "audio/reconstruction-sources/2.wav",
+        "seconds": 19.563
+      },
+      {
+        "file": "audio/reconstruction-sources/3.wav",
+        "seconds": 18.069
+      },
+      {
+        "file": "audio/reconstruction-sources/4.wav",
+        "seconds": 5.419
+      }
+    ]
+  },
+  "jim-crow-sources": {
+    "voice": "am_michael",
+    "scenes": [
+      {
+        "file": "audio/jim-crow-sources/0.wav",
+        "seconds": 9.387
+      },
+      {
+        "file": "audio/jim-crow-sources/1.wav",
+        "seconds": 20.992
+      },
+      {
+        "file": "audio/jim-crow-sources/2.wav",
+        "seconds": 21.717
+      },
+      {
+        "file": "audio/jim-crow-sources/3.wav",
+        "seconds": 18.496
+      },
+      {
+        "file": "audio/jim-crow-sources/4.wav",
+        "seconds": 6.08
+      }
+    ]
+  },
+  "harlem-sources": {
+    "voice": "af_heart",
+    "scenes": [
+      {
+        "file": "audio/harlem-sources/0.wav",
+        "seconds": 7.467
+      },
+      {
+        "file": "audio/harlem-sources/1.wav",
+        "seconds": 16.981
+      },
+      {
+        "file": "audio/harlem-sources/2.wav",
+        "seconds": 18.901
+      },
+      {
+        "file": "audio/harlem-sources/3.wav",
+        "seconds": 19.541
+      },
+      {
+        "file": "audio/harlem-sources/4.wav",
+        "seconds": 5.419
+      }
+    ]
+  },
+  "civil-rights-sources": {
+    "voice": "am_michael",
+    "scenes": [
+      {
+        "file": "audio/civil-rights-sources/0.wav",
+        "seconds": 8.491
+      },
+      {
+        "file": "audio/civil-rights-sources/1.wav",
+        "seconds": 18.219
+      },
+      {
+        "file": "audio/civil-rights-sources/2.wav",
+        "seconds": 17.173
+      },
+      {
+        "file": "audio/civil-rights-sources/3.wav",
+        "seconds": 23.147
+      },
+      {
+        "file": "audio/civil-rights-sources/4.wav",
+        "seconds": 6.08
+      }
+    ]
+  },
+  "black-power-sources": {
+    "voice": "af_heart",
+    "scenes": [
+      {
+        "file": "audio/black-power-sources/0.wav",
+        "seconds": 8.747
+      },
+      {
+        "file": "audio/black-power-sources/1.wav",
+        "seconds": 18.965
+      },
+      {
+        "file": "audio/black-power-sources/2.wav",
+        "seconds": 18.261
+      },
+      {
+        "file": "audio/black-power-sources/3.wav",
+        "seconds": 14.336
+      },
+      {
+        "file": "audio/black-power-sources/4.wav",
+        "seconds": 5.419
+      }
+    ]
   }
 }

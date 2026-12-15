@@ -1,7 +1,7 @@
 import { CREDITS, LESSONS } from "../data";
 import { useState } from "react";
 import { resetProgress } from "../progress";
-import { LEVEL_INFO, LevelId } from "../data";
+import { LEVEL_INFO, LEVEL_ORDER } from "../data";
 import { deleteProfile, updateProfile, useActiveProfile } from "../profiles";
 
 export function About() {
@@ -57,10 +57,13 @@ export function About() {
         <h2>Learner profile &amp; difficulty</h2>
         <p>
           Signed in as {me.avatar} <b>{me.name}</b>, age {me.age}. The level is set from the learner's age when the
-          profile is created. A parent or teacher can change it here at any time.
+          profile is created. {me.cloud ? "Your parent or teacher can change it in the family account." : "A parent or teacher can change it here at any time."}
         </p>
+        {me.cloud ? (
+          <p className="level-preview">{LEVEL_INFO[me.level].icon} <b>{LEVEL_INFO[me.level].name}</b> level ({LEVEL_INFO[me.level].ages}). {LEVEL_INFO[me.level].blurb}</p>
+        ) : (
         <div className="level-choices">
-          {(Object.keys(LEVEL_INFO) as LevelId[]).map((l) => (
+          {LEVEL_ORDER.map((l) => (
             <button key={l} className={`level-choice ${me.level === l ? "on" : ""}`} onClick={() => updateProfile(me.id, { level: l })} aria-pressed={me.level === l}>
               <b>{LEVEL_INFO[l].icon} {LEVEL_INFO[l].name}</b>
               <small>{LEVEL_INFO[l].ages}</small>
@@ -68,7 +71,17 @@ export function About() {
             </button>
           ))}
         </div>
+        )}
       </section>
+      {me.cloud ? (
+        <section>
+          <h2>Your account</h2>
+          <p>
+            You're signed in as <b>{me.username}</b>. Your progress is saved to your family account, so you can sign in on any
+            device and pick up where you left off. Your parent or teacher can see your progress, but nobody else can.
+          </p>
+        </section>
+      ) : (
       <section>
         <h2>Your data</h2>
         <p>Profiles and progress are saved only in this browser, on this device. Nothing is sent to a server, so a learner's progress does not follow them to another device.</p>
@@ -91,6 +104,7 @@ export function About() {
           </p>
         )}
       </section>
+      )}
     </div>
   );
 }

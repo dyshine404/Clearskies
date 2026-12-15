@@ -1,0 +1,619 @@
+{
+  "kingdoms": {
+    "deeper": {
+      "heading": "How historians know: chronicles, griots, and archaeology",
+      "body": "No single kind of evidence tells the story of Ghana, Mali, and Songhai, so historians compare several. Arabic writers left the earliest written descriptions. Al-Bakri described Ghana around 1068 from Spain, relying on reports from merchants and on earlier books; he never visited West Africa. Ibn Battuta did travel to Mali, in 1352, and wrote the most detailed eyewitness account of its court. Later, scholars in Timbuktu wrote their own histories, including the Tarikh al-Sudan, finished around 1655. Oral tradition adds what outsiders missed. Griots carried the Epic of Sundiata for centuries before a well-known written version appeared in 1960, so historians treat it as a guide to values and memory, and test its details against other records.\n\nArchaeology changed the picture most. Older scholarship often assumed that West African cities grew only after trade with North Africa arrived. But excavations at Jenne-jeno in present-day Mali, begun in 1977, found a settlement founded more than two thousand years ago, which grew into a town well before the caravan trade across the Sahara expanded. Many historians now argue that West African urban life grew from local roots. That shift matters far beyond Africa. It replaced the old and false claim that Africa had no history before Europeans arrived with evidence of cities, states, and scholarship built by Africans themselves."
+    },
+    "quiz": [
+      {
+        "q": "Why do historians treat al-Bakri's description of Ghana differently from Ibn Battuta's account of Mali?",
+        "choices": [
+          "Al-Bakri wrote in Arabic, while Ibn Battuta wrote in a Mande language",
+          "Al-Bakri wrote centuries after Ibn Battuta had completed his journey",
+          "Al-Bakri relied on reports from others, while Ibn Battuta saw Mali's court himself",
+          "Al-Bakri was trained as a griot, while Ibn Battuta was an archaeologist"
+        ],
+        "answer": 2,
+        "explanation": "Al-Bakri never visited West Africa and depended on merchants and earlier books. Ibn Battuta traveled to Mali in 1352 and was an eyewitness."
+      },
+      {
+        "q": "How did the excavations at Jenne-jeno change historians' interpretation of West African cities?",
+        "choices": [
+          "They showed a town existed before the caravan trade expanded, pointing to local origins",
+          "They proved that Timbuktu was founded by merchants who had come from Cairo",
+          "They confirmed that cities appeared only after trade with North Africa began",
+          "They showed that the Epic of Sundiata was first written down in the 1200s"
+        ],
+        "answer": 0,
+        "explanation": "Jenne-jeno was settled long before trans-Saharan trade expanded, so many historians now see West African urban life as growing from local roots."
+      },
+      {
+        "q": "A historian wants to check a detail in the Epic of Sundiata. Which approach best fits the method described in the lesson?",
+        "choices": [
+          "Accept the detail, because oral tradition never changes over time",
+          "Reject the detail, because only written sources count as evidence",
+          "Rely only on the 1960 written version, because it is the most recent",
+          "Compare the detail with Arabic chronicles and archaeological finds"
+        ],
+        "answer": 3,
+        "explanation": "Historians value the epic for memory and values, and they test its details against other kinds of evidence."
+      }
+    ],
+    "popQuiz": [
+      {
+        "statement": "Al-Bakri based his description of the Ghana Empire on his own travels in West Africa.",
+        "answer": false,
+        "explanation": "Al-Bakri wrote from Spain and never visited West Africa. He relied on merchants' reports and earlier books."
+      },
+      {
+        "statement": "Excavations at Jenne-jeno suggest that West African towns developed before the trans-Saharan caravan trade expanded.",
+        "answer": true,
+        "explanation": "The site was first settled more than two thousand years ago and grew into a town well before that trade expanded, which points to local origins for urban life."
+      }
+    ],
+    "writing": [
+      "Which kind of evidence do you find most reliable for the history of Mali: Arabic chronicles, oral tradition, or archaeology? Support your answer with two examples from the lesson.",
+      "Explain why al-Umari's report about Mansa Musa's gold in Cairo should be used carefully, and what it can still tell historians."
+    ],
+    "sources": [
+      {
+        "title": "Old Towns of Djenné",
+        "publisher": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/116/"
+      },
+      {
+        "title": "Ibn Battuta",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Ibn-Battuta"
+      },
+      {
+        "title": "Kingdom of Ghana",
+        "publisher": "Boston University African Studies Center",
+        "url": "https://www.bu.edu/africa/outreach/teachingresources/history/ancient-to-medieval-history/k_o_ghana/"
+      }
+    ]
+  },
+  "middle-passage": {
+    "deeper": {
+      "heading": "How historians know: counting the slave trade",
+      "body": "For a long time, writers repeated guesses that fifteen or twenty million Africans had been carried across the Atlantic, with little evidence behind the numbers. In 1969 the historian Philip Curtin added up published records and estimated that about nine and a half million people arrived in the Americas. His work started decades of research in shipping registers, port books, and merchants' papers in many countries. The result is the SlaveVoyages database, which holds records of about thirty-six thousand voyages. Because some voyages left no surviving record, the figures of twelve and a half million people forced aboard and ten point seven million who arrived are careful estimates, not exact counts. The records are also one-sided. They were kept by traders, who logged people as cargo and rarely wrote down their names.\n\nHistorians also debate what 1619 meant. The records do not state the legal status of the first Africans in Virginia, and a few Africans in the early colony became free. One of them, Anthony Johnson, gained his freedom, and by the 1650s he and his wife Mary owned two hundred fifty acres. Laws such as the 1662 act closed that door over time. Finally, the 1808 ban did not end the trade in human beings. Historians estimate that about one million enslaved people were forced from the Upper South to the Deep South before the Civil War, a movement that divided countless families."
+    },
+    "quiz": [
+      {
+        "q": "Why are the SlaveVoyages totals described as estimates and not exact counts?",
+        "choices": [
+          "The database includes only the voyages that ended in mainland North America",
+          "Some voyages left no surviving records, so historians must project beyond documented ones",
+          "The figures come mainly from oral traditions that were collected in the 1900s",
+          "Historians have examined ship records from only one country's archives so far"
+        ],
+        "answer": 1,
+        "explanation": "The database documents about thirty-six thousand voyages, but not every voyage left records, so the totals are careful estimates."
+      },
+      {
+        "q": "Which evidence best supports the argument that race-based slavery in Virginia was built over time and was not fully fixed in 1619?",
+        "choices": [
+          "The White Lion was an English privateer sailing under Dutch authority",
+          "Congress banned the importation of enslaved people starting in 1808",
+          "The Clotilda landed illegally near Mobile, Alabama, in the year 1860",
+          "Anthony Johnson became free and farmed land before laws like the 1662 act"
+        ],
+        "answer": 3,
+        "explanation": "Johnson's freedom and landholding show that the system was not yet closed. Later laws, such as the 1662 act, made slavery permanent and inherited."
+      },
+      {
+        "q": "What does the forced movement of about one million people to the Deep South suggest about the 1808 ban on importation?",
+        "choices": [
+          "Ending imports did not end the buying and selling of people inside the United States",
+          "The ban quickly reduced the total number of enslaved people living in the country",
+          "The ban led most enslavers to move from the Deep South back to the Upper South",
+          "Ending imports made it impossible for historians to estimate the Atlantic trade"
+        ],
+        "answer": 0,
+        "explanation": "Slavery kept growing after 1808, and a large domestic trade moved enslaved people from the Upper South to the Deep South."
+      }
+    ],
+    "popQuiz": [
+      {
+        "statement": "Philip Curtin's 1969 estimate was lower than the figure of fifteen to twenty million that earlier writers often repeated.",
+        "answer": true,
+        "explanation": "Curtin estimated about nine and a half million arrivals, based on published records instead of guesses."
+      },
+      {
+        "statement": "The traders' records behind the SlaveVoyages database usually list the names of the captives on board.",
+        "answer": false,
+        "explanation": "Traders logged people as cargo and rarely recorded names, which is one limit of this evidence."
+      }
+    ],
+    "writing": [
+      "Should 1619 be treated as the starting point of American slavery, or as one step in a longer process? Use two pieces of evidence from the lesson.",
+      "What are the strengths and the limits of using traders' ship records to tell the history of the Middle Passage?"
+    ],
+    "sources": [
+      {
+        "title": "The Transatlantic Slave Trade Database",
+        "publisher": "National Endowment for the Humanities",
+        "url": "https://www.neh.gov/project/transatlantic-slave-trade-database"
+      },
+      {
+        "title": "Trans-Atlantic Slave Trade: Estimates",
+        "publisher": "SlaveVoyages",
+        "url": "https://www.slavevoyages.org/assessment/estimates"
+      },
+      {
+        "title": "Free Blacks in Colonial Virginia",
+        "publisher": "Encyclopedia Virginia (Virginia Humanities)",
+        "url": "https://encyclopediavirginia.org/entries/free-blacks-in-colonial-virginia/"
+      },
+      {
+        "title": "What Was the Second Middle Passage?",
+        "publisher": "PBS, The African Americans: Many Rivers to Cross",
+        "url": "https://www.pbs.org/wnet/african-americans-many-rivers-to-cross/history/what-was-the-2nd-middle-passage/"
+      }
+    ]
+  },
+  "resistance": {
+    "deeper": {
+      "heading": "How historians know: reading the sources on resistance",
+      "body": "Most surviving records of slavery were written by enslavers and officials, so historians have to read them with care. The surviving accounts of the Stono Rebellion come from white colonists, not from the rebels themselves. Nat Turner's words reach us through The Confessions of Nat Turner, a pamphlet written down and published in 1831 by Thomas R. Gray, a white lawyer who interviewed him in jail. Historians still debate how much of it is Turner's voice and how much is Gray's. Narratives by people who escaped, such as Frederick Douglass, give a different view. So do more than two thousand three hundred interviews with formerly enslaved people, collected by the Federal Writers' Project from 1936 to 1938. Those interviews are valuable but imperfect. The speakers were very old, and many of the interviewers were white Southerners.\n\nInterpretations have changed too. Early in the 1900s, influential white historians described slavery as mild and enslaved people as content. Later scholars, using the testimony of the enslaved, overturned that view. The Underground Railroad was also rethought. In 1961, Larry Gara argued that legend had exaggerated a vast organized network run by white abolitionists. It had overlooked the freedom seekers who planned their own escapes, and Black organizers such as William Still of Philadelphia, who recorded the stories of hundreds of people he helped."
+    },
+    "quiz": [
+      {
+        "q": "Why do historians debate how to use The Confessions of Nat Turner as evidence?",
+        "choices": [
+          "It was first published about a century after the revolt had ended",
+          "It was written from memory by Frederick Douglass in the 1840s",
+          "It was collected by the Federal Writers' Project in the 1930s",
+          "It was written down by a white lawyer, so Turner's own voice is uncertain"
+        ],
+        "answer": 3,
+        "explanation": "Thomas R. Gray recorded and published the pamphlet in 1831, so historians cannot be sure where Turner's words end and Gray's begin."
+      },
+      {
+        "q": "What was Larry Gara's main criticism of the popular legend of the Underground Railroad?",
+        "choices": [
+          "It gave too much credit to Harriet Tubman and to William Still",
+          "It overstated a white-run network and understated freedom seekers' own initiative",
+          "It ignored the effects of the Fugitive Slave Act of 1850 on the North",
+          "It claimed the network was much smaller than the evidence shows"
+        ],
+        "answer": 1,
+        "explanation": "Gara argued that the legend exaggerated an organized network of white abolitionists and overlooked freedom seekers and Black organizers."
+      },
+      {
+        "q": "How does the Southern response to Nat Turner's revolt help explain why written sources from enslaved people are scarce?",
+        "choices": [
+          "States required enslavers to destroy their plantation account books",
+          "States banned the sale of abolitionist newspapers in Northern cities",
+          "States restricted Black education, and some made teaching enslaved people to read or write a crime",
+          "States ordered that formerly enslaved people could never be interviewed"
+        ],
+        "answer": 2,
+        "explanation": "Laws against literacy meant that few enslaved people could leave written records, so historians rely on narratives, interviews, and careful reading of white sources."
+      }
+    ],
+    "popQuiz": [
+      {
+        "statement": "The Federal Writers' Project interviews with formerly enslaved people were recorded while slavery was still legal.",
+        "answer": false,
+        "explanation": "The interviews were collected from 1936 to 1938, about seventy years after slavery ended, when the speakers were very old."
+      },
+      {
+        "statement": "William Still was a Black organizer in Philadelphia who kept records of people escaping slavery.",
+        "answer": true,
+        "explanation": "Still recorded the stories of hundreds of freedom seekers he helped."
+      }
+    ],
+    "writing": [
+      "How far can historians trust The Confessions of Nat Turner as evidence of Turner's own thinking? Give two reasons.",
+      "Which did more to weaken slavery before the Civil War: everyday resistance and escape, or armed revolt? Argue from evidence in the lesson."
+    ],
+    "sources": [
+      {
+        "title": "The Confessions of Nat Turner (1831)",
+        "publisher": "Encyclopedia Virginia (Virginia Humanities)",
+        "url": "https://encyclopediavirginia.org/entries/confessions-of-nat-turner-the-1831/"
+      },
+      {
+        "title": "Born in Slavery: Slave Narratives from the Federal Writers' Project, 1936 to 1938",
+        "publisher": "Library of Congress",
+        "url": "https://www.loc.gov/collections/slave-narratives-from-the-federal-writers-project-1936-to-1938/about-this-collection/"
+      },
+      {
+        "title": "The Passing of a Pioneer (Larry Gara and The Liberty Line)",
+        "publisher": "National Park Service",
+        "url": "https://www.nps.gov/articles/000/the-passing-of-a-pioneer.htm"
+      },
+      {
+        "title": "William Still's The Underground Railroad (1872)",
+        "publisher": "National Park Service",
+        "url": "https://www.nps.gov/articles/000/inde-underground-railroad-wstill-1872.htm"
+      }
+    ]
+  },
+  "reconstruction": {
+    "deeper": {
+      "heading": "Failure or overthrow? How the story of Reconstruction changed",
+      "body": "For about half a century, most white historians taught that Reconstruction was a tragic mistake. This view is called the Dunning School, after Columbia University professor William A. Dunning and his students. They described Black voters and officeholders as unfit to govern and treated the return of white rule as a rescue. That interpretation gave scholarly cover to segregation and to laws that took the vote away from Black citizens. In 1935, W. E. B. Du Bois answered it in Black Reconstruction in America. He argued that freed people were central actors who helped build democracy in the South, and his final chapter, The Propaganda of History, accused historians of distorting the record. Most white scholars ignored him at the time. Decades later, historians came around to his view, and in 1988 Eric Foner's book Reconstruction called the period America's unfinished revolution.\n\nThe evidence supports the newer view. Historians estimate that as many as two thousand Black men held public office in these years. Reconstruction did not simply collapse. It was attacked by violence, such as the 1873 Colfax massacre in Louisiana, where more than one hundred Black men were killed. In 1876 the Supreme Court threw out the convictions that followed, ruling that the Fourteenth Amendment restrained states, not private individuals. Yet the amendments survived, and the civil rights movement later built on them."
+    },
+    "quiz": [
+      {
+        "q": "How did Du Bois's Black Reconstruction in America differ from the Dunning School's interpretation?",
+        "choices": [
+          "Du Bois presented freed people as builders of democracy, while the Dunning School portrayed Black political power as a mistake",
+          "Du Bois blamed the Freedmen's Bureau for the era's problems, while the Dunning School praised the bureau's schools",
+          "Du Bois argued that Reconstruction ended in 1865, while the Dunning School dated its end to the Compromise of 1877",
+          "Du Bois wrote only about Civil War battles, while the Dunning School studied the three Reconstruction amendments"
+        ],
+        "answer": 0,
+        "explanation": "Du Bois treated freed people as central actors in building Southern democracy. The Dunning School described Black voters and officeholders as unfit."
+      },
+      {
+        "q": "Which pair of facts best supports the claim that Reconstruction was overthrown and did not simply fail on its own?",
+        "choices": [
+          "Fisk and Howard were founded, and the Freedmen's Bureau helped open schools",
+          "The Emancipation Proclamation took effect, and the 54th Massachusetts fought at Fort Wagner",
+          "White supremacist violence struck places like Colfax, and federal troops were withdrawn in 1877",
+          "Freedom was announced in Galveston, and the 13th Amendment abolished slavery"
+        ],
+        "answer": 2,
+        "explanation": "Violence against Black citizens and the withdrawal of federal protection show that Reconstruction governments were brought down by force and political decisions."
+      },
+      {
+        "q": "Why did the Supreme Court's 1876 ruling after the Colfax massacre matter for Reconstruction?",
+        "choices": [
+          "It declared that the 15th Amendment was unconstitutional",
+          "It limited federal power to punish private violence against Black citizens",
+          "It ordered federal troops to remain in Louisiana until 1890",
+          "It removed the Black officeholders then serving in Congress"
+        ],
+        "answer": 1,
+        "explanation": "By holding that the Fourteenth Amendment restrained states and not private individuals, the Court made it harder for the federal government to prosecute racial violence."
+      }
+    ],
+    "popQuiz": [
+      {
+        "statement": "Du Bois published Black Reconstruction in America decades before Eric Foner's 1988 book on the period.",
+        "answer": true,
+        "explanation": "Du Bois's book appeared in 1935. Foner's Reconstruction was published in 1988."
+      },
+      {
+        "statement": "The Dunning School argued that Reconstruction failed because the federal government did too little to protect Black voters.",
+        "answer": false,
+        "explanation": "The Dunning School called Reconstruction a mistake and described Black voters and officeholders as unfit. Later historians rejected that view."
+      }
+    ],
+    "writing": [
+      "Was Reconstruction a failure, or was it overthrown? Use two pieces of evidence from the lesson.",
+      "Why does it matter who writes history? Use the Dunning School and W. E. B. Du Bois to support your answer."
+    ],
+    "sources": [
+      {
+        "title": "The Fifteenth Amendment in Flesh and Blood: Introduction (Black Americans in Congress)",
+        "publisher": "U.S. House of Representatives: History, Art & Archives",
+        "url": "https://history.house.gov/Exhibitions-and-Publications/BAIC/Historical-Essays/Fifteenth-Amendment/Introduction/"
+      },
+      {
+        "title": "U.S. v. Cruikshank",
+        "publisher": "Federal Judicial Center",
+        "url": "https://www.fjc.gov/history/timeline/us-v-cruikshank"
+      },
+      {
+        "title": "Black Officeholders in the South",
+        "publisher": "Facing History & Ourselves",
+        "url": "https://www.facinghistory.org/resource-library/black-officeholders-south"
+      }
+    ]
+  },
+  "jim-crow": {
+    "deeper": {
+      "heading": "How historians know: evidence, numbers, and the Woodward debate",
+      "body": "Ida B. Wells built her case with her opponents' own evidence. She drew on lynching reports and yearly tallies printed in white newspapers such as the Chicago Tribune, so her numbers could not be dismissed as invention. Those figures showed that fewer than one third of the victims had even been charged with rape, the excuse lynch mobs most often gave. Counting is still difficult. Tuskegee Institute recorded 4,743 lynchings between 1882 and 1968, and 3,446 of the victims were Black. The Equal Justice Initiative has documented more than four thousand racial terror lynchings of Black people in twelve Southern states between 1877 and 1950. The totals differ because the researchers covered different years and places and used different definitions.\n\nHistorians also argue about how Jim Crow began. In 1955, C. Vann Woodward argued in The Strange Career of Jim Crow that rigid segregation laws were not an ancient Southern custom. Most were written in the 1890s and after, which meant they were choices that could be undone. Critics replied that separation by custom was already widespread before those laws. Voting records show how deliberate the system was. In Louisiana, more than 130,000 Black men were registered to vote in 1896, but only about 1,300 by 1904, after a new state constitution. The Great Migration was, in part, an answer. Millions of people decided for themselves to leave."
+    },
+    "quiz": [
+      {
+        "q": "Why did Ida B. Wells's use of white newspapers' own reports strengthen her argument?",
+        "choices": [
+          "White editors had publicly endorsed her campaign against lynching",
+          "Her critics could not easily dismiss evidence drawn from their own side",
+          "White newspapers had recorded every lynching that ever took place",
+          "It showed that lynchings happened only in towns with newspapers"
+        ],
+        "answer": 1,
+        "explanation": "Because the reports and tallies came from white newspapers, her opponents could not claim she had invented the numbers."
+      },
+      {
+        "q": "Tuskegee Institute and the Equal Justice Initiative report different lynching totals. What is the best explanation?",
+        "choices": [
+          "One of the two organizations is known to have invented its figures",
+          "Tuskegee counted only the victims who were killed in Northern states",
+          "The Equal Justice Initiative left out all victims in the Deep South",
+          "They covered different years and places and used different definitions"
+        ],
+        "answer": 3,
+        "explanation": "The two counts cover different time periods and regions and define their categories differently, so their totals cannot be directly compared."
+      },
+      {
+        "q": "What was the larger significance of Woodward's argument that most segregation laws dated from the 1890s and after?",
+        "choices": [
+          "If segregation was created by fairly recent laws, it was not permanent and could be undone",
+          "It showed that segregation had already ended before the Plessy v. Ferguson decision",
+          "It proved that Reconstruction governments had written the first Jim Crow laws",
+          "If segregation was an ancient custom, then courts had no power to rule on it"
+        ],
+        "answer": 0,
+        "explanation": "Woodward's point was that Jim Crow laws were choices made at a particular time, which meant they could be changed."
+      }
+    ],
+    "popQuiz": [
+      {
+        "statement": "Historians agree on one exact count of lynching victims in the United States.",
+        "answer": false,
+        "explanation": "Counts differ because researchers cover different years and places and use different definitions."
+      },
+      {
+        "statement": "Black voter registration in Louisiana fell from more than 130,000 in 1896 to about 1,300 by 1904.",
+        "answer": true,
+        "explanation": "The collapse followed a new state constitution and shows how deliberately Black men were removed from the voting rolls."
+      }
+    ],
+    "writing": [
+      "Was the Great Migration mainly an escape from the South or a choice for something better? Use two pieces of evidence from the lesson.",
+      "Whose strategy answered Jim Crow more effectively, Booker T. Washington's or W. E. B. Du Bois's? Argue from evidence in the lesson."
+    ],
+    "sources": [
+      {
+        "title": "The Red Record, by Ida B. Wells-Barnett (1895)",
+        "publisher": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/14977"
+      },
+      {
+        "title": "Lynching in America: Confronting the Legacy of Racial Terror",
+        "publisher": "Equal Justice Initiative",
+        "url": "https://eji.org/reports/lynching-in-america/"
+      },
+      {
+        "title": "Lynching Information",
+        "publisher": "Tuskegee University Archives",
+        "url": "https://archive.tuskegee.edu/repository/digital-collection/lynching-information/"
+      },
+      {
+        "title": "Louisiana Constitution of 1898",
+        "publisher": "64 Parishes (Louisiana Endowment for the Humanities)",
+        "url": "https://64parishes.org/entry/louisiana-constitution-of-1898"
+      }
+    ]
+  },
+  "harlem": {
+    "deeper": {
+      "heading": "Art or propaganda? Debates inside the Harlem Renaissance",
+      "body": "The Harlem Renaissance was an argument as much as a celebration, and the evidence is in its own magazines. In June 1926, The Nation printed two essays one week apart. George Schuyler's essay, The Negro-Art Hokum, denied that there was a separate Black American art at all. Langston Hughes replied in The Negro Artist and the Racial Mountain that Black artists should draw on the lives of ordinary Black people without shame, whether or not white or Black audiences approved. That October, in The Crisis, W. E. B. Du Bois took another position in Criteria of Negro Art. He declared that \"all Art is propaganda\" and that it should serve the fight for rights. Money complicated these ideals. Many publishers and patrons were white, and at the Cotton Club Black musicians played for audiences that were almost entirely white. In his 1940 autobiography, The Big Sea, Hughes called it \"a Jim Crow club.\"\n\nHistorians disagree about what the movement achieved. David Levering Lewis argued in When Harlem Was in Vogue, published in 1981, that its leaders hoped art would win civil rights, and that this hope asked too much of art in a deeply racist society. Other scholars answer that the movement was larger than Harlem, and that it permanently changed how Black Americans were seen and how they saw themselves, shaping later writers and movements."
+    },
+    "quiz": [
+      {
+        "q": "How did Du Bois's position in Criteria of Negro Art differ from Hughes's position in The Negro Artist and the Racial Mountain?",
+        "choices": [
+          "Du Bois denied that a distinct Black art existed, while Hughes defended the idea of one",
+          "Du Bois wanted art kept apart from politics, while Hughes wanted only protest poetry",
+          "Du Bois wanted art to serve the fight for rights, while Hughes stressed portraying Black life without shame",
+          "Du Bois praised the role of white patrons, while Hughes refused to publish in magazines"
+        ],
+        "answer": 2,
+        "explanation": "Du Bois declared that art should serve the struggle for rights. Hughes stressed the artist's freedom to draw on ordinary Black life, whatever audiences thought."
+      },
+      {
+        "q": "Why is the Cotton Club useful evidence for the limits of the Harlem Renaissance?",
+        "choices": [
+          "Black performers were celebrated on stage while the audience remained almost entirely white",
+          "It shows that jazz was unpopular with white New Yorkers during the 1920s",
+          "It proves that Black musicians refused to perform for white customers",
+          "It shows that the Great Depression had closed Harlem's clubs by 1927"
+        ],
+        "answer": 0,
+        "explanation": "Duke Ellington's orchestra starred there, yet the audiences were almost entirely white. Hughes called it \"a Jim Crow club.\""
+      },
+      {
+        "q": "Which statement best summarizes the disagreement between David Levering Lewis and other scholars?",
+        "choices": [
+          "They disagree about whether Langston Hughes ever lived and wrote in Harlem",
+          "They disagree about whether the movement began before the Civil War",
+          "They disagree about whether jazz or the blues was the older form of music",
+          "They disagree about judging the movement by civil rights gains or by lasting cultural change"
+        ],
+        "answer": 3,
+        "explanation": "Lewis stressed that art could not win civil rights in a deeply racist society. Others point to the movement's lasting change in culture and identity."
+      }
+    ],
+    "popQuiz": [
+      {
+        "statement": "Langston Hughes wrote The Negro Artist and the Racial Mountain as a reply to an essay by George Schuyler.",
+        "answer": true,
+        "explanation": "Both essays appeared in The Nation in June 1926, one week apart."
+      },
+      {
+        "statement": "W. E. B. Du Bois argued that art should have nothing to do with the struggle for rights.",
+        "answer": false,
+        "explanation": "In Criteria of Negro Art, Du Bois declared that \"all Art is propaganda\" and should serve the fight for rights."
+      }
+    ],
+    "writing": [
+      "Should art be judged by its beauty or by what it does for a cause? Take a side, using the positions of Hughes and Du Bois.",
+      "Was the Harlem Renaissance a success? Define success and support your answer with two pieces of evidence from the lesson."
+    ],
+    "sources": [
+      {
+        "title": "The Negro Artist and the Racial Mountain, by Langston Hughes (1926)",
+        "publisher": "The Nation",
+        "url": "https://www.thenation.com/article/archive/negro-artist-and-racial-mountain/"
+      },
+      {
+        "title": "The Negro Artist and the Racial Mountain (with introduction)",
+        "publisher": "Poetry Foundation",
+        "url": "https://www.poetryfoundation.org/articles/69395/the-negro-artist-and-the-racial-mountain"
+      },
+      {
+        "title": "Writing: W. E. B. Du Bois, Criteria of Negro Art (1926), and Alain Locke, Art or Propaganda? (1928)",
+        "publisher": "National Humanities Center",
+        "url": "https://nationalhumanitiescenter.org/pds/maai3/protest/text10/text10read.htm"
+      }
+    ]
+  },
+  "civil-rights": {
+    "deeper": {
+      "heading": "How long was the movement? Debates among historians",
+      "body": "The dates on this lesson, 1954 to 1968, are themselves an interpretation. Many textbooks tell a short story that begins with Brown, centers on Martin Luther King Junior, and ends with the laws of 1964 and 1965. In 2005, historian Jacquelyn Dowd Hall challenged that story in an essay called The Long Civil Rights Movement and the Political Uses of the Past. She argued that the struggle took shape in the 1930s and 1940s, reached the North and West as well as the South, and demanded jobs and economic justice along with an end to segregation. Critics answer that stretching the movement too far blurs what was distinctive about the Southern campaigns of the 1950s and 1960s. A related debate asks who made the movement. Historians such as Charles Payne, who studied Mississippi, showed that local people and patient organizers mattered as much as famous national leaders.\n\nNew evidence supports that wider view. In 2009, Congress directed the Library of Congress and the Smithsonian to record interviews with movement veterans, creating the Civil Rights History Project. The results of the movement can also be measured. In Mississippi, Black voter registration rose from under seven percent before the Voting Rights Act to nearly sixty percent by the fall of 1967. But gains can be reversed. In 2013, in Shelby County versus Holder, the Supreme Court struck down the formula that decided which places needed federal approval to change their voting rules."
+    },
+    "quiz": [
+      {
+        "q": "What is the central claim of the long civil rights movement interpretation?",
+        "choices": [
+          "The movement was directed almost entirely by officials in Washington",
+          "The movement was completed by the Brown decision in May 1954",
+          "The movement was limited to bus and lunch-counter protests in the South",
+          "The movement began earlier, reached beyond the South, and included economic demands"
+        ],
+        "answer": 3,
+        "explanation": "Hall argued that the struggle took shape in the 1930s and 1940s, was national in scope, and sought jobs and economic justice as well as desegregation."
+      },
+      {
+        "q": "Which evidence from the lesson best supports historians who stress local organizers over famous national leaders?",
+        "choices": [
+          "Thurgood Marshall became a Supreme Court justice in 1967",
+          "The Women's Political Council called the first Montgomery boycott, and students founded SNCC",
+          "About 250,000 people gathered for the March on Washington in 1963",
+          "Federal troops protected the Little Rock Nine at Central High in 1957"
+        ],
+        "answer": 1,
+        "explanation": "Local women in Montgomery and student activists guided by Ella Baker started and sustained key campaigns."
+      },
+      {
+        "q": "Taken together, what do the Mississippi registration figures and the Shelby County decision suggest?",
+        "choices": [
+          "The Voting Rights Act produced real change, but its protections could later be weakened",
+          "The Voting Rights Act had little effect on voter registration in the Deep South",
+          "The Supreme Court expanded federal oversight of state elections in 2013",
+          "Black voter registration in Mississippi was already high before 1965"
+        ],
+        "answer": 0,
+        "explanation": "Registration rose sharply after 1965, showing the law's power. The 2013 ruling removed a key part of its enforcement."
+      }
+    ],
+    "popQuiz": [
+      {
+        "statement": "Jacquelyn Dowd Hall argued that the civil rights movement began with the Montgomery Bus Boycott.",
+        "answer": false,
+        "explanation": "Hall argued that the movement took shape earlier, in the 1930s and 1940s."
+      },
+      {
+        "statement": "The Civil Rights History Project records interviews with people who took part in the movement.",
+        "answer": true,
+        "explanation": "Congress created the project in 2009 through the Library of Congress and the Smithsonian."
+      }
+    ],
+    "writing": [
+      "Does it make more sense to date the civil rights movement from 1954 or from the 1930s? Use two pieces of evidence from the lesson.",
+      "Who mattered more to the movement's success, national leaders or local organizers? Argue from evidence in the lesson."
+    ],
+    "sources": [
+      {
+        "title": "Civil Rights History Project: About this Collection",
+        "publisher": "Library of Congress",
+        "url": "https://www.loc.gov/collections/civil-rights-history-project/about-this-collection/"
+      },
+      {
+        "title": "The Long Civil Rights Movement",
+        "publisher": "JSTOR Daily",
+        "url": "https://daily.jstor.org/the-long-civil-rights-movement/"
+      },
+      {
+        "title": "Section 4 of the Voting Rights Act",
+        "publisher": "U.S. Department of Justice, Civil Rights Division",
+        "url": "https://www.justice.gov/crt/section-4-voting-rights-act"
+      },
+      {
+        "title": "Black voter registration in selected Southern states before and after the Voting Rights Act of 1965",
+        "publisher": "Economic Policy Institute (data from the U.S. Commission on Civil Rights)",
+        "url": "https://www.epi.org/chart/freedom-to-vote-figure-a-black-voter-registration-in-selected-southern-states-before-and-after-the-voting-rights-act-of-1965/"
+      }
+    ]
+  },
+  "black-power": {
+    "deeper": {
+      "heading": "Rethinking Black Power: evidence and interpretation",
+      "body": "For years, the common story set a good civil rights movement against a destructive Black Power movement that supposedly ruined it. More recently, a field that historian Peniel Joseph named Black Power Studies has questioned that story. These historians show that the two movements overlapped and grew from the same communities. Armed self-defense, for example, was not new in 1966. In Monroe, North Carolina, Robert F. Williams, president of the local NAACP chapter, organized an armed guard that defended the home of Albert Perry, a Black doctor and the chapter's vice president, from a Ku Klux Klan attack in 1957. Scholars also look past the image of guns and leather jackets to local work: breakfast programs, health screenings, legal aid, and the student strikes that created Black Studies.\n\nGovernment records changed the picture as well. In 1975 and 1976, a Senate investigation known as the Church Committee examined a secret program of the Federal Bureau of Investigation called COINTELPRO. The program worked to disrupt and discredit groups it saw as threats, and its targets included Martin Luther King Junior. The bureau's director, J. Edgar Hoover, called the Black Panther Party the greatest threat to the country's internal security. In December 1969, Chicago police killed Panther leader Fred Hampton in a raid aided by an informant for the bureau. Any judgment of the party's decline has to weigh this pressure alongside the party's own internal conflicts."
+    },
+    "quiz": [
+      {
+        "q": "How does the example of Robert F. Williams challenge the older story about Black Power?",
+        "choices": [
+          "It shows that armed self-defense was practiced within the civil rights era well before 1966",
+          "It shows that the Black Panther Party was first organized in North Carolina",
+          "It proves that every national civil rights group endorsed armed self-defense",
+          "It shows that Black Power began only after the death of Malcolm X in 1965"
+        ],
+        "answer": 0,
+        "explanation": "Williams, an NAACP chapter president, organized armed self-defense in 1957, which shows the two movements overlapped."
+      },
+      {
+        "q": "Why are the Church Committee's findings important for evaluating the decline of the Black Panther Party?",
+        "choices": [
+          "They show that the party never had any internal disagreements",
+          "They prove that the party's community programs never really existed",
+          "They show that government efforts to disrupt the party must be weighed with its internal problems",
+          "They show that Congress had created the party's breakfast programs"
+        ],
+        "answer": 2,
+        "explanation": "The investigation examined a secret FBI program aimed at disrupting and discrediting groups, so the party's decline cannot be explained by internal conflict alone."
+      },
+      {
+        "q": "Which evidence best supports historians who see lasting achievements in the Black Power era?",
+        "choices": [
+          "Malcolm X was assassinated in New York City in February 1965",
+          "Student strikes led to Black Studies, and community programs served local needs",
+          "J. Edgar Hoover described the Black Panther Party as a serious threat",
+          "Carter G. Woodson started Negro History Week in February 1926"
+        ],
+        "answer": 1,
+        "explanation": "Black Studies programs and community services such as free breakfasts are lasting results of the era's organizing."
+      }
+    ],
+    "popQuiz": [
+      {
+        "statement": "The Church Committee was a Senate investigation that examined a secret FBI program aimed at disrupting groups it considered threats.",
+        "answer": true,
+        "explanation": "The committee worked in 1975 and 1976 and examined COINTELPRO, whose targets included Martin Luther King Jr."
+      },
+      {
+        "statement": "Historians in the field of Black Power Studies argue that Black Power had nothing in common with the civil rights movement.",
+        "answer": false,
+        "explanation": "They argue the opposite: the two movements overlapped and grew from the same communities."
+      }
+    ],
+    "writing": [
+      "Was Black Power a break from the civil rights movement or a continuation of it? Use two pieces of evidence from the lesson.",
+      "How should historians weigh government surveillance when judging the successes and failures of the Black Panther Party?"
+    ],
+    "sources": [
+      {
+        "title": "Senate Select Committee to Study Governmental Operations with Respect to Intelligence Activities (Church Committee)",
+        "publisher": "U.S. Senate Historical Office",
+        "url": "https://www.senate.gov/about/powers-procedures/investigations/church-committee.htm"
+      },
+      {
+        "title": "The Black Panther Party",
+        "publisher": "National Archives",
+        "url": "https://www.archives.gov/research/african-americans/black-power/black-panthers"
+      },
+      {
+        "title": "Robert F. Williams (1925-1996)",
+        "publisher": "North Carolina Department of Natural and Cultural Resources",
+        "url": "https://www.dncr.nc.gov/blog/2024/01/17/robert-f-williams-1925-1996-l-119"
+      },
+      {
+        "title": "People: J. Edgar Hoover (A Huey P. Newton Story)",
+        "publisher": "PBS",
+        "url": "https://www.pbs.org/hueypnewton/people/people_hoover.html"
+      }
+    ]
+  }
+}

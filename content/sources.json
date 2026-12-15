@@ -1,0 +1,683 @@
+{
+  "kingdoms": [
+    {
+      "id": "kingdoms-1",
+      "kind": "manuscript",
+      "title": "Askia's Questions and al-Maghili's Answers",
+      "date": "written c. 1450–1504",
+      "creator": "Muhammad ibn Abd al-Karim al-Maghili",
+      "image": "sources/kingdoms-1.jpg",
+      "what": "This is the first page of a handwritten Arabic book kept in a family library in Timbuktu, Mali. In it, a scholar named al-Maghili answers seven questions from the ruler of the Songhai Empire about how to govern fairly. It shows that West African kings asked scholars for advice and that books were treasured in Timbuktu.",
+      "visible": [
+        "handwritten Arabic writing that runs from right to left",
+        "brown and black ink, with a few words written in red",
+        "torn and worn edges, and a missing piece near the top of the page",
+        "tan paper with darker stains",
+        "lines of writing packed closely from the top of the page to the bottom"
+      ],
+      "source": "Library of Congress (original at the Mamma Haidara Commemorative Library, Timbuktu)",
+      "url": "https://www.loc.gov/item/2021667142/",
+      "rights": "The Library of Congress is unaware of any copyright or other restrictions in the Islamic Manuscripts from Mali Collection. Absent any such restrictions, these materials are free to use and reuse. (The source library asks that anyone making other reproductions seek permission from Abdel Kader Haidara, Mamma Haidara Commemorative Library, Timbuktu.) Credit Line: Library of Congress, Mamma Haidara Commemorative Library.",
+      "facts": [
+        "The Library of Congress catalog dates the work to between 1450 and 1504 and names al-Maghili as its creator. https://www.loc.gov/item/2021667142/",
+        "The catalog describes it as a treatise about the Songhai Empire made up of answers to seven questions asked by the emperor of Songhai. https://www.loc.gov/item/2021667142/",
+        "The original manuscript has 42 pages, is written in Arabic, and is kept at the Mamma Haidara Commemorative Library in Timbuktu. https://www.loc.gov/item/2021667142/",
+        "The Library of Congress describes Timbuktu as founded around 1100 as a trading center and an important seat of Islamic learning from the 14th century onward. https://www.loc.gov/item/2021667142/"
+      ]
+    },
+    {
+      "id": "kingdoms-2",
+      "kind": "manuscript",
+      "title": "Knowledge of the Movement of the Stars",
+      "date": "date unknown (between 1200 and 1899)",
+      "creator": "Unknown",
+      "image": "sources/kingdoms-2.jpg",
+      "what": "This is a page from a handwritten Arabic book about astronomy, the study of the stars, kept in a library in Timbuktu, Mali. Scholars and scribes in Timbuktu wrote and copied books like this one by hand. It shows that people in West Africa studied science as well as religion and law.",
+      "visible": [
+        "neat handwritten Arabic writing in black ink",
+        "some words written in red ink",
+        "cream-colored paper with rounded, worn corners",
+        "a wide empty margin around the block of writing",
+        "a dark background behind the page where it was photographed"
+      ],
+      "source": "Library of Congress (original at the Mamma Haidara Commemorative Library, Timbuktu)",
+      "url": "https://www.loc.gov/item/2021667143/",
+      "rights": "The Library of Congress is unaware of any copyright or other restrictions in the Islamic Manuscripts from Mali Collection. Absent any such restrictions, these materials are free to use and reuse. (The source library asks that anyone making other reproductions seek permission from Abdel Kader Haidara, Mamma Haidara Commemorative Library, Timbuktu.) Credit Line: Library of Congress, Mamma Haidara Commemorative Library.",
+      "facts": [
+        "The Library of Congress says the date of this collection of writings is unknown; the catalog gives a range of 1200 to 1899. https://www.loc.gov/item/2021667143/",
+        "The catalog says the text draws on Greek and Roman astronomy, with discoveries added by Muslim scholars. https://www.loc.gov/item/2021667143/",
+        "The original has 14 leaves, is written in Arabic, and is kept at the Mamma Haidara Commemorative Library in Timbuktu. https://www.loc.gov/item/2021667143/",
+        "The Library of Congress calls the manuscripts written and copied by Timbuktu's scribes and scholars the city's most famous and long-lasting contribution to Islamic and world civilization. https://www.loc.gov/item/2021667143/"
+      ]
+    },
+    {
+      "id": "kingdoms-3",
+      "kind": "map",
+      "title": "Sanson's Map of the Sahara and West Africa",
+      "date": "1679",
+      "creator": "Nicolas Sanson (mapmaker), Paris",
+      "image": "sources/kingdoms-3.jpg",
+      "detail": "sources/kingdoms-3-detail.jpg",
+      "what": "This is a French map of North and West Africa printed in Paris in 1679. The mapmaker never visited these lands; he copied from older maps and travelers' reports. Even so, the map still names places from the great kingdoms, such as Tombutum (Timbuktu), Melli (Mali), Mandinga, and Gago (Gao).",
+      "visible": [
+        "a hand-colored map with regions outlined in yellow, pink, and green",
+        "the labels TOMBUTUM, MELLI, MANDINGA REGNUM, and GAGO REGNUM in West Africa",
+        "a river labeled 'Le Niger' drawn running across the map",
+        "the word DESERT spread in large letters across the upper part of the map",
+        "a decorated title box in the lower right corner with the date 1679",
+        "the word ATLANTICQUE in the sea at the bottom left"
+      ],
+      "source": "Library of Congress, Geography and Map Division",
+      "url": "https://www.loc.gov/item/2005625331/",
+      "rights": "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse. Published in Paris in 1679 (public domain).",
+      "facts": [
+        "The map was made by Nicolas Sanson, royal geographer to the French kings Louis XIII and Louis XIV, and published by his own house in Paris in 1679. https://www.loc.gov/item/2005625331/",
+        "According to the catalog, Sanson based the map on information from other maps and on the observations of Samuel Blomart. https://www.loc.gov/item/2005625331/",
+        "The catalog says the map concentrates on the Sahara and the surrounding land of West Africa, from Guinea to Nubia. https://www.loc.gov/item/2005625331/",
+        "The printed map is hand colored and measures 33 x 54 cm. https://www.loc.gov/item/2005625331/"
+      ]
+    }
+  ],
+  "middle-passage": [
+    {
+      "id": "middle-passage-1",
+      "kind": "print",
+      "title": "Stowage of the British Slave Ship “Brookes”",
+      "date": "diagram first published 1788–89; this printing undated",
+      "creator": "Unknown (British abolitionist diagram)",
+      "image": "sources/middle-passage-1.jpg",
+      "what": "This diagram shows how enslaved African people were packed into a real British ship called the Brookes. People who wanted to end the slave trade printed it so that everyone could see how cruel the crossing was. It became one of the best-known pictures used in the fight against the slave trade.",
+      "excerpt": "PLAN OF LOWER DECK WITH THE STOWAGE OF 292 SLAVES",
+      "excerptSource": "https://www.loc.gov/item/98504459/",
+      "visible": [
+        "the title 'STOWAGE OF THE BRITISH SLAVE SHIP \"BROOKES\" UNDER THE REGULATED SLAVE TRADE Act of 1788'",
+        "a side view of the ship at the top",
+        "two large plans of the lower deck filled with rows of tiny human figures lying side by side",
+        "the words WOMEN, BOYS, and MEN marking different parts of the deck",
+        "the line 'PLAN OF LOWER DECK WITH THE STOWAGE OF 292 SLAVES'",
+        "small cross-section drawings of the ship at the bottom"
+      ],
+      "source": "Library of Congress, Rare Book and Special Collections Division",
+      "url": "https://www.loc.gov/item/98504459/",
+      "rights": "No known restrictions on publication.",
+      "sensitive": true,
+      "facts": [
+        "The Library of Congress catalogs this print as 'Stowage of the British slave ship \"Brookes\" under the Regulated Slave Trade Act of 1788'. https://www.loc.gov/item/98504459/",
+        "It is part of the Library's Printed Ephemera Collection (Portfolio 282, Folder 43) and is described as an etching, 48 x 40 cm. https://www.loc.gov/item/98504459/",
+        "Library of Congress records disagree about the date of this particular printing: one gives '1788?' and another gives 'Liverpool, 1884'. https://www.loc.gov/pictures/item/98504459/",
+        "The image used here is a black-and-white film copy negative (LC-USZ62-44000). https://www.loc.gov/pictures/item/98504459/"
+      ]
+    },
+    {
+      "id": "middle-passage-2",
+      "kind": "newspaper",
+      "title": "“To Be Sold”: Newspaper Advertisement, Charleston",
+      "date": "April 26, 1760",
+      "creator": "Austin, Laurens, & Appleby (advertisers)",
+      "image": "sources/middle-passage-2.jpg",
+      "what": "This is an advertisement from a South Carolina newspaper in 1760. It announces the sale of about 250 African people who had just been brought across the ocean on a ship called the Bance Island. It is evidence that human beings were bought and sold openly, like goods, in the American colonies.",
+      "excerpt": "TO BE SOLD, on board the Ship Bance-Island, on tuesday the 6th of May next, at Ashley-Ferry; a choice cargo of about 250 fine healthy NEGROES, just arrived from the Windward & Rice Coast.",
+      "excerptSource": "https://www.loc.gov/item/98503865/",
+      "visible": [
+        "the words 'TO BE SOLD' in large letters at the top",
+        "the word 'NEGROES,' in the largest type in the advertisement",
+        "two small woodcut figures of people, one on each side of the text",
+        "the words 'Windward & Rice Coast'",
+        "the word 'SMALL-POX' in capital letters, twice",
+        "the names 'Austin, Laurens, & Appleby' at the bottom"
+      ],
+      "source": "Library of Congress, Prints and Photographs Division",
+      "url": "https://www.loc.gov/item/98503865/",
+      "rights": "No known restrictions on publication.",
+      "sensitive": true,
+      "facts": [
+        "The Library of Congress describes this as a photograph of a newspaper advertisement published 26 April 1760 for the sale of enslaved people at Ashley Ferry outside Charleston, South Carolina. https://www.loc.gov/item/98503865/",
+        "The Library's item is a photographic print of the advertisement made later, between 1940 and 1960. https://www.loc.gov/item/98503865/",
+        "The Library cites The Papers of Henry Laurens (University of South Carolina Press, 1972), vol. 3, pp. 35-36, as its source for the date. https://www.loc.gov/item/98503865/",
+        "The advertisement is signed 'Austin, Laurens, & Appleby'. https://www.loc.gov/item/98503865/"
+      ]
+    },
+    {
+      "id": "middle-passage-3",
+      "kind": "newspaper",
+      "title": "“Negroes for Sale”: Newspaper Advertisements",
+      "date": "May 19, 1784",
+      "creator": "John Mitchell (advertiser)",
+      "image": "sources/middle-passage-3.jpg",
+      "what": "These are two advertisements from a newspaper printed in 1784, the year after the American Revolution ended. The first offers for sale African men and women who had just arrived on a ship called the Two Brothers. The second offers thirty people for sale, including a family with two children.",
+      "excerpt": "A Cargo of very fine stout Men and Women, in good order and fit for immediate service, just imported from the Windward Coast of Africa, in the Ship Two Brothers.",
+      "excerptSource": "https://www.loc.gov/item/2021652218/",
+      "visible": [
+        "the heading 'Negroes for Sale.'",
+        "a small woodcut picture of four people in the top left corner",
+        "the date 'May 19, 1784.' and the name 'JOHN MITCHELL.'",
+        "a second advertisement headed 'Thirty Seasoned Negroes'",
+        "old-style printing in which the letter s often looks like an f",
+        "the last line, 'For Terms apply to the Printer.'"
+      ],
+      "source": "Library of Congress, Prints and Photographs Division",
+      "url": "https://www.loc.gov/item/2021652218/",
+      "rights": "No known restrictions on publication.",
+      "sensitive": true,
+      "facts": [
+        "The Library of Congress catalogs this item under the title '[Negroes for sale]' with the date May 1784. https://www.loc.gov/item/2021652218/",
+        "The first advertisement is dated May 19, 1784, and signed John Mitchell (read from the item). https://www.loc.gov/item/2021652218/",
+        "The digital image was made from a black-and-white film copy negative. https://www.loc.gov/item/2021652218/"
+      ]
+    }
+  ],
+  "resistance": [
+    {
+      "id": "resistance-1",
+      "kind": "newspaper",
+      "title": "The North Star, Vol. 1, No. 1 (front page)",
+      "date": "December 3, 1847",
+      "creator": "Frederick Douglass and M. R. Delany, editors",
+      "image": "sources/resistance-1.jpg",
+      "detail": "sources/resistance-1-detail.jpg",
+      "what": "This is the front page of the very first issue of The North Star, the antislavery newspaper Frederick Douglass started in Rochester, New York. Douglass had escaped from slavery, and now he ran his own newspaper. The paper was named for the star that freedom seekers followed north.",
+      "excerpt": "RIGHT IS OF NO SEX—TRUTH IS OF NO COLOR—GOD IS THE FATHER OF US ALL, AND ALL WE ARE BRETHREN.",
+      "excerptSource": "https://www.loc.gov/item/sn84026365/1847-12-03/ed-1/",
+      "visible": [
+        "the masthead 'THE NORTH STAR.' in large letters across the top",
+        "'FREDERICK DOUGLASS, M. R. DELANY, Editors.' at the upper left",
+        "'ROCHESTER, N. Y., FRIDAY, DECEMBER 3, 1847.'",
+        "'VOL. I. NO. 1.' on the left side under the masthead",
+        "the motto line beginning 'RIGHT IS OF NO SEX—TRUTH IS OF NO COLOR'",
+        "seven narrow columns of small print with no pictures"
+      ],
+      "source": "Library of Congress, Serial and Government Publications Division",
+      "url": "https://www.loc.gov/item/sn84026365/1847-12-03/ed-1/",
+      "rights": "The contents of the Frederick Douglass Newspapers collection are in the public domain and are free to use and reuse. Credit Line: Library of Congress, Serial and Government Publications Division.",
+      "facts": [
+        "This issue is dated Friday, December 3, 1847, and numbered Vol. I, No. 1. https://www.loc.gov/item/sn84026365/1847-12-03/ed-1/",
+        "The masthead names Frederick Douglass and M. R. Delany as editors, William C. Nell as publisher, and John Dick as printer. https://www.loc.gov/item/sn84026365/1847-12-03/ed-1/",
+        "The paper was published in Rochester, New York. https://www.loc.gov/item/sn84026365/1847-12-03/ed-1/",
+        "The issue has four pages and is part of the Library of Congress Frederick Douglass Newspapers collection. https://www.loc.gov/collections/frederick-douglass-newspapers/about-this-collection/"
+      ]
+    },
+    {
+      "id": "resistance-2",
+      "kind": "newspaper",
+      "title": "Masthead of The Liberator",
+      "date": "July 18, 1862",
+      "creator": "William Lloyd Garrison, editor (Boston)",
+      "image": "sources/resistance-2.jpg",
+      "what": "This is the top of the front page of The Liberator, an antislavery newspaper edited by William Lloyd Garrison in Boston. The picture in the masthead shows a slave auction on the left and a scene of freedom on the right. This issue was printed during the Civil War.",
+      "excerpt": "Our Country is the World, our Countrymen are all Mankind.",
+      "excerptSource": "https://www.loc.gov/item/2022649371/",
+      "visible": [
+        "the name 'THE LIBERATOR.' in large decorated letters",
+        "a detailed drawing above the name with a slave auction on the left side",
+        "a figure standing in a circle at the center of the drawing with one arm raised",
+        "'BOSTON, FRIDAY, JULY 18, 1862.'",
+        "'WM. LLOYD GARRISON, Editor.' under the masthead on the left",
+        "the first column headed 'Refuge of Oppression.'"
+      ],
+      "source": "Library of Congress, Prints and Photographs Division",
+      "url": "https://www.loc.gov/item/2022649371/",
+      "rights": "No known restrictions on publication.",
+      "sensitive": true,
+      "facts": [
+        "The Library of Congress catalogs this item as '[Masthead of The Liberator, July 18, 1862]'. https://www.loc.gov/item/2022649371/",
+        "The masthead gives the issue as Vol. XXXII, No. 29, Whole No. 1641, and names Wm. Lloyd Garrison as editor. https://www.loc.gov/item/2022649371/",
+        "The digital image was made from a black-and-white film copy negative. https://www.loc.gov/item/2022649371/"
+      ]
+    },
+    {
+      "id": "resistance-3",
+      "kind": "print",
+      "title": "Anthony Burns",
+      "date": "1855",
+      "creator": "John Andrew, engraver, after a drawing by Barry; R. M. Edwards, printer, Boston",
+      "image": "sources/resistance-3.jpg",
+      "what": "This print tells the story of Anthony Burns, who escaped from slavery in Virginia and was arrested in Boston in 1854 under the Fugitive Slave Act. His portrait is in the middle, and small scenes from his life are around it. His arrest and trial set off large protests in Boston.",
+      "visible": [
+        "a large oval portrait of Anthony Burns in a dark jacket and bow tie",
+        "his signature, 'Anthony Burns', under the portrait",
+        "small scenes labeled 'ARREST IN BOSTON', 'THE ESCAPE ON SHIPBOARD', and 'DEPARTURE FROM BOSTON'",
+        "a scene labeled 'THE SALE' that includes a sign reading 'AUCTION'",
+        "a scene labeled 'THE PRISON' showing a face behind bars",
+        "a scene labeled 'THE ADDRESS'"
+      ],
+      "source": "Library of Congress, Prints and Photographs Division",
+      "url": "https://www.loc.gov/item/2003689280/",
+      "rights": "No known restrictions on publication.",
+      "sensitive": true,
+      "facts": [
+        "The Library of Congress says the print shows Anthony Burns, whose arrest and trial under the Fugitive Slave Act of 1850 touched off riots and protests by abolitionists and citizens of Boston in the spring of 1854. https://www.loc.gov/item/2003689280/",
+        "The portrait was drawn by Barry from a daguerreotype by Whipple & Black and engraved by John Andrew; it was printed by R. M. Edwards, 129 Congress Street, Boston. https://www.loc.gov/item/2003689280/",
+        "The Library's impression was deposited for copyright on January 25, 1855. https://www.loc.gov/item/2003689280/",
+        "The Library notes that by 1855 Burns had been returned to his owner in Virginia, and that copyrighting prints in the name of their subject was a common abolitionist practice. https://www.loc.gov/item/2003689280/"
+      ]
+    }
+  ],
+  "reconstruction": [
+    {
+      "id": "reconstruction-1",
+      "kind": "print",
+      "title": "Proclamation of Emancipation (decorated print)",
+      "date": "c. 1864",
+      "creator": "W. Roberts, engraver; R. A. Dimmick, copyright holder; C. A. Alvord, printer",
+      "image": "sources/reconstruction-1.jpg",
+      "what": "This is a decorated poster of the Emancipation Proclamation, the order President Abraham Lincoln issued on January 1, 1863. The order declared that enslaved people in the states fighting against the United States were free. Prints like this were made so people could keep and display the words.",
+      "excerpt": "ALL PERSONS HELD AS SLAVES within said designated States and parts of States ARE, AND HENCEFORWARD SHALL BE FREE!",
+      "excerptSource": "https://www.archives.gov/exhibits/featured-documents/emancipation-proclamation/transcript.html",
+      "visible": [
+        "a banner reading 'PROCLAMATION OF EMANCIPATION' with the years 1861 and 1863",
+        "an eagle with spread wings above a round portrait of Abraham Lincoln",
+        "American flags on both sides of the portrait",
+        "the words 'By the President of the United States of America.'",
+        "small oval pictures down both sides, including a schoolroom scene on the right",
+        "the signature 'A. Lincoln' near the bottom right of the text"
+      ],
+      "source": "Library of Congress, Prints and Photographs Division",
+      "url": "https://www.loc.gov/item/96512448/",
+      "rights": "No known restrictions on publication.",
+      "sensitive": true,
+      "facts": [
+        "The Library of Congress dates this print c1864, with an engraving by W. Roberts and copyright by R. A. Dimmick. https://www.loc.gov/item/96512448/",
+        "The Library describes vignettes along the sides about slavery, escape, the education of African Americans, and the American cotton industry. https://www.loc.gov/item/96512448/",
+        "President Lincoln issued the Emancipation Proclamation on January 1, 1863. https://www.archives.gov/exhibits/featured-documents/emancipation-proclamation",
+        "Content note: one small vignette at the upper left shows an overseer with a whip, and another at the lower left shows a man being chased by dogs. https://www.loc.gov/item/96512448/"
+      ]
+    },
+    {
+      "id": "reconstruction-2",
+      "kind": "newspaper",
+      "title": "General Orders, No. 3 in the Dallas Herald",
+      "date": "July 1, 1865",
+      "creator": "Dallas Herald (Dallas, Texas); order issued by Maj. Gen. Gordon Granger",
+      "image": "sources/reconstruction-2.jpg",
+      "detail": "sources/reconstruction-2-detail.jpg",
+      "what": "This Texas newspaper printed the orders that U.S. Army General Gordon Granger issued in Galveston on June 19, 1865. General Orders, No. 3 told the people of Texas that all enslaved people were free. That day is remembered every year as Juneteenth.",
+      "excerpt": "The people are informed that, in accordance with a proclamation from the Executive of the United States, all slaves are free.",
+      "excerptSource": "https://www.loc.gov/resource/sn84022278/1865-07-01/ed-1/?sp=2",
+      "visible": [
+        "the words 'Major Gen. Gordon Granger arrived at Galveston on the 18th inst.' at the top of the left column",
+        "the line 'HEADQUARTERS, DISTRICT OF TEXAS, Galveston, Texas, June 19, 1865.'",
+        "the small italic headings 'General Orders, No. 2.' and 'General Orders, No. 3.'",
+        "the words 'all slaves are free' in the lower left",
+        "the name 'G. GRANGER' printed more than once",
+        "narrow newspaper columns of small type with no pictures"
+      ],
+      "source": "Library of Congress, Chronicling America (image provided by University of North Texas)",
+      "url": "https://www.loc.gov/resource/sn84022278/1865-07-01/ed-1/?sp=2",
+      "rights": "The Library of Congress believes that the newspapers in Chronicling America are in the public domain or have no known copyright restrictions. Newspapers published in the United States more than 95 years ago are in the public domain in their entirety.",
+      "facts": [
+        "This is page 2 of the Dallas Herald for July 1, 1865; the image shows two columns from that page. https://www.loc.gov/resource/sn84022278/1865-07-01/ed-1/?sp=2",
+        "The newspaper says the orders 'are published officially in the Houston papers', so this printing is a reprint. https://www.loc.gov/resource/sn84022278/1865-07-01/ed-1/?sp=2",
+        "The order as printed here is dated Galveston, Texas, June 19, 1865, and signed for Major General Granger by F. W. Emery. https://www.loc.gov/resource/sn84022278/1865-07-01/ed-1/?sp=2",
+        "The newspaper printing begins 'The people are informed'; the handwritten order kept by the National Archives begins 'The people of Texas are informed'. https://www.archives.gov/news/articles/juneteenth-original-document",
+        "The newspaper appeared twelve days after the order was issued. https://www.loc.gov/resource/sn84022278/1865-07-01/ed-1/?sp=2"
+      ]
+    },
+    {
+      "id": "reconstruction-3",
+      "kind": "newspaper",
+      "title": "“The First Vote,” Harper’s Weekly front page",
+      "date": "November 16, 1867",
+      "creator": "Alfred R. Waud (artist); Harper & Brothers, New York",
+      "image": "sources/reconstruction-3.jpg",
+      "what": "This is the front page of Harper's Weekly, a popular illustrated newspaper. The drawing shows Black men lining up to vote for the first time, two years after the Civil War ended. The men in line stand for different kinds of new voters: a worker, a well-dressed man, and a soldier.",
+      "visible": [
+        "the masthead 'HARPER'S WEEKLY. A JOURNAL OF CIVILIZATION.'",
+        "'NEW YORK, SATURDAY, NOVEMBER 16, 1867.'",
+        "an older man with white hair and a white beard dropping a ballot into a glass jar",
+        "a man in a soldier's uniform with stripes on his sleeve waiting in line",
+        "a large American flag hanging overhead",
+        "the caption '\"THE FIRST VOTE.\"—DRAWN BY A. R. WAUD.'"
+      ],
+      "source": "Library of Congress, Prints and Photographs Division",
+      "url": "https://www.loc.gov/item/2011648984/",
+      "rights": "No known restrictions on publication.",
+      "facts": [
+        "The illustration is from Harper's Weekly, v. 11, no. 568 (November 16, 1867), p. 721, the title page of that issue. https://www.loc.gov/item/2011648984/",
+        "It was drawn by Alfred R. Waud (1828-1891). https://www.loc.gov/item/2011648984/",
+        "The Library of Congress describes a queue of African American men: the first dressed as a laborer casting his vote, the second dressed as a businessman, the third in a Union army uniform, and a fourth who appears to be dressed as a farmer. https://www.loc.gov/item/2011648984/",
+        "The masthead gives the price as ten cents a copy. https://www.loc.gov/item/2011648984/"
+      ]
+    }
+  ],
+  "jim-crow": [
+    {
+      "id": "jim-crow-1",
+      "kind": "newspaper",
+      "title": "The Tulsa Star (front page)",
+      "date": "January 29, 1921",
+      "creator": "The Tulsa Star (Tulsa, Oklahoma)",
+      "image": "sources/jim-crow-1.jpg",
+      "detail": "sources/jim-crow-1-detail.jpg",
+      "what": "The Tulsa Star was a newspaper written by and for Black people in Tulsa, Oklahoma. This front page was printed about four months before a white mob destroyed Tulsa's Greenwood neighborhood in 1921. One headline reports that Black families in Georgia were being forced to flee their homes.",
+      "excerpt": "A Fearles Exponent of Right and justice. An Uncompromising Defender of the Colored Race. We fear only to do wrong.",
+      "excerptSource": "https://www.loc.gov/item/sn86064118/1921-01-29/ed-1/",
+      "visible": [
+        "the masthead 'THE TULSA STAR' with rays like a starburst behind the letters",
+        "the words 'Weekly Mail Edition' under the masthead",
+        "'TULSA, OKLAHOMA, January 29, 1921.'",
+        "the headline 'RACE DISTURBANCES FORCING COLORED PEOPLE TO FLEE'",
+        "a box at the top left ending 'We fear only to do wrong.'",
+        "a box at the top right that begins 'Larger Circulation than all the combined Colored Weeklies in Oklahoma.'"
+      ],
+      "source": "Library of Congress, Chronicling America (image provided by Oklahoma Historical Society)",
+      "url": "https://www.loc.gov/item/sn86064118/1921-01-29/ed-1/",
+      "rights": "The Library of Congress believes that the newspapers in Chronicling America are in the public domain or have no known copyright restrictions. Newspapers published in the United States more than 95 years ago are in the public domain in their entirety.",
+      "facts": [
+        "This is the front page of The Tulsa Star, Weekly Mail Edition, for January 29, 1921 (Volume X, Number Fifty-Two). https://www.loc.gov/item/sn86064118/1921-01-29/ed-1/",
+        "The issue has four pages. https://www.loc.gov/item/sn86064118/1921-01-29/ed-1/",
+        "The story under 'Race Disturbances Forcing Colored People to Flee' is credited to the Associated Negro Press and datelined Atlanta, Ga. https://www.loc.gov/item/sn86064118/1921-01-29/ed-1/",
+        "The paper's own masthead claims a larger circulation than all the other 'Colored Weeklies in Oklahoma' combined. https://www.loc.gov/item/sn86064118/1921-01-29/ed-1/"
+      ]
+    },
+    {
+      "id": "jim-crow-2",
+      "kind": "document",
+      "title": "Du Bois chart: Negro Teachers in Georgia Public Schools",
+      "date": "c. 1900",
+      "creator": "W. E. B. Du Bois",
+      "image": "sources/jim-crow-2.jpg",
+      "what": "W. E. B. Du Bois prepared this hand-drawn chart for a world's fair in Paris in 1900. Each colored circle shows how many Black teachers worked in Georgia's public schools in a certain year. Du Bois used charts like this to show with facts and numbers how much Black Americans had achieved since slavery ended.",
+      "excerpt": "NEGRO TEACHERS IN GEORGIA PUBLIC SCHOOLS.",
+      "excerptSource": "https://www.loc.gov/item/2013650435/",
+      "visible": [
+        "the title 'NEGRO TEACHERS IN GEORGIA PUBLIC SCHOOLS.' across the top",
+        "four circles in a column: one pale, one yellow, one red, and one dark blue",
+        "the numbers 2512, 2500, 3206, and 3316 written inside the circles",
+        "a year printed under each circle: 1886, 1889, 1893, and 1897",
+        "the circles getting larger toward the bottom of the page",
+        "worn, uneven edges on the old paper"
+      ],
+      "source": "Library of Congress, Prints and Photographs Division",
+      "url": "https://www.loc.gov/item/2013650435/",
+      "rights": "No known restrictions on publication.",
+      "facts": [
+        "The chart was prepared by Du Bois for the Negro Exhibit of the American Section at the Paris Exposition Universelle in 1900, to show the economic and social progress of African Americans since emancipation. https://www.loc.gov/item/2013650435/",
+        "It belongs to a set of charts titled 'The Georgia Negro' (LOT 11931, no. 16). https://www.loc.gov/item/2013650435/",
+        "The Library of Congress summary says the diagram shows the number of African American teachers in Georgia public schools from 1888 to 1897; the years printed on the chart itself read 1886, 1889, 1893, and 1897. https://www.loc.gov/item/2013650435/"
+      ]
+    },
+    {
+      "id": "jim-crow-3",
+      "kind": "photograph",
+      "title": "Silent Protest Parade, New York City",
+      "date": "1917",
+      "creator": "Underwood & Underwood",
+      "image": "sources/jim-crow-3.jpg",
+      "what": "In 1917 thousands of Black New Yorkers marched down Fifth Avenue without speaking or singing. They were protesting attacks on Black people, including the violence in East St. Louis, Illinois, that summer. Women and children dressed in white walked at the front.",
+      "excerpt": "THE FIRST BLOOD FOR AMERICAN INDEPENDENCE Was Shed By A Negro CRISPUS ATTUCKS",
+      "excerptSource": "https://www.loc.gov/item/95517074/",
+      "visible": [
+        "rows of women and children dressed in white walking down a wide city street",
+        "a man in a dark suit holding a sign that names Crispus Attucks",
+        "another sign farther back that begins 'PUT THE Spirit of Christ'",
+        "tall buildings with American flags hanging from them",
+        "people in straw hats watching from the sidewalk",
+        "'© Underwood & Underwood' printed in the bottom right corner"
+      ],
+      "source": "Library of Congress, Prints and Photographs Division",
+      "url": "https://www.loc.gov/item/95517074/",
+      "rights": "No known restrictions on publication. For information see \"Underwood & Underwood\" https://hdl.loc.gov/loc.pnp/res.468.unde",
+      "facts": [
+        "The Library of Congress title is 'Silent protest parade in New York [City] against the East St. Louis riots, 1917'. https://www.loc.gov/item/95517074/",
+        "The photograph was copyrighted by Underwood & Underwood, New York, in 1917. https://www.loc.gov/item/95517074/",
+        "Its call number at the Library of Congress is LOT 13099, no. 28. https://www.loc.gov/item/95517074/",
+        "The Library of Congress included it in its 2013 ebook Great Photographs from the Library of Congress. https://www.loc.gov/item/95517074/"
+      ]
+    }
+  ],
+  "harlem": [
+    {
+      "id": "harlem-1",
+      "kind": "newspaper",
+      "title": "The Monitor: “Many New Books By and About Negroes”",
+      "date": "July 22, 1927",
+      "creator": "The Monitor (Omaha, Nebraska); Rev. John Albert Williams, editor",
+      "image": "sources/harlem-1.jpg",
+      "detail": "sources/harlem-1-detail.jpg",
+      "what": "The Monitor was a Black newspaper in Omaha, Nebraska. This front page reports on new books by Countee Cullen, Claude McKay, James Weldon Johnson, Langston Hughes, and other writers. It shows that news of the Harlem Renaissance reached readers far from New York.",
+      "excerpt": "MANY NEW BOOKS BY AND ABOUT NEGROES ARE BEING PUBLISHED",
+      "excerptSource": "https://www.loc.gov/resource/00225879/1927-07-22/ed-1/?sp=1",
+      "visible": [
+        "the masthead 'THE MONITOR' in large letters",
+        "the line 'NEBRASKA'S WEEKLY NEWSPAPER DEVOTED TO THE INTERESTS OF COLORED AMERICANS'",
+        "'OMAHA, NEBRASKA, FRIDAY, JULY 22, 1927'",
+        "the headline 'MANY NEW BOOKS BY AND ABOUT NEGROES ARE BEING PUBLISHED' at the top left",
+        "a photograph of a man in a suit, captioned 'REV. WILLIAM F. BOTTS, D. D.'",
+        "the price '$2.00 a Year—5 Cents a Copy'"
+      ],
+      "source": "Library of Congress, Chronicling America (image provided by University of Nebraska-Lincoln)",
+      "url": "https://www.loc.gov/resource/00225879/1927-07-22/ed-1/?sp=1",
+      "rights": "The Library of Congress believes that the newspapers in Chronicling America are in the public domain or have no known copyright restrictions. Newspapers published in the United States more than 95 years ago are in the public domain in their entirety.",
+      "facts": [
+        "This is page 1 of The Monitor (Omaha, Neb.) for Friday, July 22, 1927, Vol. XIII, No. 4. https://www.loc.gov/resource/00225879/1927-07-22/ed-1/?sp=1",
+        "The masthead names the Rev. John Albert Williams as editor. https://www.loc.gov/resource/00225879/1927-07-22/ed-1/?sp=1",
+        "The article says Harper and Brothers would publish Countee Cullen's 'Copper Sun' and his anthology 'Caroling Dusk', and a first novel by Claude McKay called 'Home to Harlem'. https://www.loc.gov/resource/00225879/1927-07-22/ed-1/?sp=1",
+        "The article says Langston Hughes was spending the summer in Memphis, New Orleans and other Southern cities gathering material for his next book. https://www.loc.gov/resource/00225879/1927-07-22/ed-1/?sp=1",
+        "It also announces 'Plays of Negro Life', edited by Montgomery Gregory and Alain Locke. https://www.loc.gov/resource/00225879/1927-07-22/ed-1/?sp=1"
+      ]
+    },
+    {
+      "id": "harlem-2",
+      "kind": "photograph",
+      "title": "James Reese Europe’s Army Band Plays Jazz in Paris",
+      "date": "1918",
+      "creator": "United States Army Signal Corps",
+      "image": "sources/harlem-2.jpg",
+      "what": "Lieutenant James Reese Europe leads the band of the 369th Infantry Regiment, a Black regiment from New York, outside a hospital in Paris during World War I. The band is playing jazz for wounded American soldiers. After the war, jazz became the sound of the Harlem Renaissance.",
+      "visible": [
+        "a bandleader in an army uniform and glasses with his arm stretched out",
+        "soldiers in uniform playing trombones and other brass instruments",
+        "metal music stands on the sidewalk",
+        "a round hanging sign that reads 'HOTEL TUNIS'",
+        "a 'SIGNAL CORPS U.S.A.' stamp in the bottom left corner",
+        "tall city buildings with a person looking out of an upper window"
+      ],
+      "source": "Library of Congress, Prints and Photographs Division",
+      "url": "https://www.loc.gov/item/2016651602/",
+      "rights": "No known restrictions on publication. (U.S. Army Signal Corps photograph.)",
+      "facts": [
+        "The original caption reads: 'Genuine jazz for the yankee wounded. In the courtyard of a Paris hospital for the American wounded, an American negro military band, led by Lt. James R. Europe, entertains the patients with real American jazz.' https://www.loc.gov/item/2016651602/",
+        "The Library of Congress says the photograph shows African American musicians in the 369th Infantry Regiment band led by James Reese Europe. https://www.loc.gov/item/2016651602/",
+        "It was made by the United States Army Signal Corps in 1918 and comes from an album collected by General John J. Pershing. https://www.loc.gov/item/2016651602/",
+        "The photograph was exhibited in 'The Harlem Renaissance and Trans-Atlantic Modernism' at The Metropolitan Museum of Art in 2024. https://www.loc.gov/item/2016651602/"
+      ]
+    },
+    {
+      "id": "harlem-3",
+      "kind": "newspaper",
+      "title": "The Savannah Tribune: “A Negro Literary Renaissance”",
+      "date": "September 3, 1925",
+      "creator": "The Savannah Tribune (Savannah, Georgia); reprinted from the New York World",
+      "image": "sources/harlem-3.jpg",
+      "detail": "sources/harlem-3-detail.jpg",
+      "what": "This is the editorial page of The Savannah Tribune, a Black newspaper in Georgia. Near the bottom is a short article called 'A Negro Literary Renaissance' about the new writers in Harlem. It names Jessie Fauset, Jean Toomer, Claude McKay, Countee Cullen, and Langston Hughes while the movement was still new.",
+      "excerpt": "But since 1920 there has come forward a group remarkable for its vigor, originality and racial flavor.",
+      "excerptSource": "https://www.loc.gov/resource/sn84020323/1925-09-03/ed-1/?sp=4",
+      "visible": [
+        "the line 'PAGE FOUR' and 'THE SAVANNAH TRIBUNE, THURSDAY, SEPTEMBER 3, 1925' across the top",
+        "'The Savannah Tribune' printed in a small box at the top left",
+        "the headline 'IMPERIAL CLUB HOLD BIG CELEBRATION'",
+        "a puzzle made of numbers headed 'EUREKA NUMBER PUZZLE UNIQUE BUT SIMPLE'",
+        "a large bank advertisement with a drawing of a man's face and the words 'Here's One Fellow You Can't Fool'",
+        "'Wage Earners Savings Bank, SAVANNAH, GA.' at the bottom right"
+      ],
+      "source": "Library of Congress, Chronicling America (image provided by Digital Library of Georgia)",
+      "url": "https://www.loc.gov/resource/sn84020323/1925-09-03/ed-1/?sp=4",
+      "rights": "The Library of Congress believes that the newspapers in Chronicling America are in the public domain or have no known copyright restrictions. Newspapers published in the United States more than 95 years ago are in the public domain in their entirety.",
+      "facts": [
+        "This is page 4 of The Savannah Tribune for Thursday, September 3, 1925. https://www.loc.gov/resource/sn84020323/1925-09-03/ed-1/?sp=4",
+        "The article 'A Negro Literary Renaissance' is credited at its end to the New York World. https://www.loc.gov/resource/sn84020323/1925-09-03/ed-1/?sp=4",
+        "The article says seven hundred Negro writers and artists competed for the Amy Spingarn prizes, awarded at a Harlem meeting under the auspices of The Crisis. https://www.loc.gov/resource/sn84020323/1925-09-03/ed-1/?sp=4",
+        "The article says 175,000 Black residents lived in the Harlem district. https://www.loc.gov/resource/sn84020323/1925-09-03/ed-1/?sp=4",
+        "The same article was also printed on the front page of The Monitor (Omaha) on September 4, 1925. https://www.loc.gov/resource/00225879/1925-09-04/ed-1/?sp=1"
+      ]
+    }
+  ],
+  "civil-rights": [
+    {
+      "id": "civil-rights-1",
+      "kind": "photograph",
+      "title": "Marshals and Marchers at the March on Washington",
+      "date": "August 28, 1963",
+      "creator": "Warren K. Leffler, U.S. News & World Report",
+      "image": "sources/civil-rights-1.jpg",
+      "what": "This photograph was taken at the March on Washington for Jobs and Freedom on August 28, 1963. Volunteer marshals in white shirts and caps helped keep the huge crowd safe and orderly. The marchers' signs show what they were asking for.",
+      "excerpt": "WE MARCH FOR FIRST CLASS CITIZENSHIP NOW!",
+      "excerptSource": "https://www.loc.gov/item/2013648840/",
+      "visible": [
+        "a sign reading 'THE BAPTIST MINISTERS CONFERENCE OF WASHINGTON & VICINITY'",
+        "signs reading 'WE MARCH FOR FIRST CLASS CITIZENSHIP NOW!' and 'WE DEMAND EQUAL RIGHTS'",
+        "men in white shirts and white caps wearing a large letter 'M'",
+        "a low wooden slat fence between the crowd and the grass",
+        "the Washington Monument in the distance",
+        "a man on the right holding a camera up to his face"
+      ],
+      "source": "Library of Congress, Prints and Photographs Division",
+      "url": "https://www.loc.gov/item/2013648840/",
+      "rights": "No known restrictions on publication.",
+      "facts": [
+        "The photograph was taken on August 28, 1963 by Warren K. Leffler. https://www.loc.gov/item/2013648840/",
+        "It is part of the U.S. News & World Report Magazine Photograph Collection at the Library of Congress. https://www.loc.gov/item/2013648840/",
+        "The Library of Congress title identifies the men by the fence as marshals during the March on Washington. https://www.loc.gov/item/2013648840/",
+        "The original is a film negative (call number LC-U9-10361-23). https://www.loc.gov/item/2013648840/"
+      ]
+    },
+    {
+      "id": "civil-rights-2",
+      "kind": "photograph",
+      "title": "Voting Rights Demonstrators Outside the White House",
+      "date": "March 12, 1965",
+      "creator": "Warren K. Leffler, U.S. News & World Report",
+      "image": "sources/civil-rights-2.jpg",
+      "what": "Five days after police attacked voting rights marchers in Selma, Alabama, these demonstrators stood outside the White House. Their signs asked the president to protect Black citizens and their right to vote. The Voting Rights Act became law that August.",
+      "excerpt": "We Demand THE RIGHT TO VOTE EVERYWHERE",
+      "excerptSource": "https://www.loc.gov/item/2014645538/",
+      "visible": [
+        "signs reading 'We Demand THE RIGHT TO VOTE EVERYWHERE'",
+        "signs reading 'STOP BRUTALITY in ALABAMA'",
+        "signs reading 'Negroes Are Americans Too Protect Them'",
+        "police officers in white helmets, seen from behind",
+        "a man in the front taking a photograph",
+        "large stone buildings and bare trees in the background"
+      ],
+      "source": "Library of Congress, Prints and Photographs Division",
+      "url": "https://www.loc.gov/item/2014645538/",
+      "rights": "No known restrictions on publication.",
+      "facts": [
+        "The photograph was taken on March 12, 1965 by Warren K. Leffler; the contact sheet caption reads 'Demonstrators outside the White House. WKL, 3-12-65.' https://www.loc.gov/item/2014645538/",
+        "The Library of Congress title describes signs protesting police brutality against civil rights demonstrators in Selma, Alabama. https://www.loc.gov/item/2014645538/",
+        "It is part of the U.S. News & World Report Magazine Photograph Collection. https://www.loc.gov/item/2014645538/",
+        "President Johnson signed the Voting Rights Act on August 6, 1965. https://www.archives.gov/milestone-documents/voting-rights-act"
+      ]
+    },
+    {
+      "id": "civil-rights-3",
+      "kind": "document",
+      "title": "Civil Rights Act of 1964 (first printed page)",
+      "date": "July 2, 1964",
+      "creator": "United States Congress",
+      "image": "sources/civil-rights-3.jpg",
+      "what": "This is the first page of the Civil Rights Act of 1964 as printed in the official book of United States laws. The law banned segregation in public places such as restaurants and hotels and made it illegal for employers to discriminate. President Lyndon B. Johnson signed it on July 2, 1964.",
+      "excerpt": "To enforce the constitutional right to vote, to confer jurisdiction upon the district courts of the United States to provide injunctive relief against discrimination in public accommodations",
+      "excerptSource": "https://www.govinfo.gov/content/pkg/STATUTE-78/pdf/STATUTE-78-Pg241.pdf",
+      "visible": [
+        "'PUBLIC LAW 88-352—JULY 2, 1964' printed across the top",
+        "the page number 241 in the top right corner",
+        "the words 'AN ACT' centered near the top",
+        "the heading 'TITLE I—VOTING RIGHTS'",
+        "small notes in the right margin, including 'Civil Rights Act of 1964.'",
+        "a full page of black printed text with no pictures"
+      ],
+      "source": "U.S. Government Publishing Office (United States Statutes at Large, vol. 78)",
+      "url": "https://www.govinfo.gov/app/details/STATUTE-78/STATUTE-78-Pg241",
+      "rights": "U.S. federal government work (public domain in the United States, 17 U.S.C. 105).",
+      "facts": [
+        "The Civil Rights Act of 1964 is Public Law 88-352, printed at 78 Stat. 241. https://www.govinfo.gov/app/details/STATUTE-78/STATUTE-78-Pg241",
+        "The law is dated July 2, 1964, and began as the bill H.R. 7152. https://www.govinfo.gov/content/pkg/STATUTE-78/pdf/STATUTE-78-Pg241.pdf",
+        "The first title of the Act is 'Title I—Voting Rights'. https://www.govinfo.gov/content/pkg/STATUTE-78/pdf/STATUTE-78-Pg241.pdf",
+        "The National Archives lists the Act among its Milestone Documents. https://www.archives.gov/milestone-documents/civil-rights-act"
+      ]
+    }
+  ],
+  "black-power": [
+    {
+      "id": "black-power-1",
+      "kind": "photograph",
+      "title": "Thurgood Marshall Puts On His Supreme Court Robes",
+      "date": "October 2, 1967",
+      "creator": "Marion S. Trikosko, U.S. News & World Report",
+      "image": "sources/black-power-1.jpg",
+      "what": "Thurgood Marshall became the first Black justice of the United States Supreme Court in 1967. In this photograph his wife, Cecilia, helps him with his robe while their sons, Thurgood Jr. and John, watch. Years earlier, Marshall was the lawyer who won Brown v. Board of Education.",
+      "visible": [
+        "a man in a long black judge's robe standing on the right",
+        "a woman reaching up to fix the collar of his robe",
+        "two boys in jackets standing side by side",
+        "a woman in a skirt suit on the left holding gloves",
+        "a large fireplace with a clock on the mantel",
+        "a framed portrait hanging on the wood-paneled wall"
+      ],
+      "source": "Library of Congress, Prints and Photographs Division",
+      "url": "https://www.loc.gov/item/2024640695/",
+      "rights": "No known restrictions on publication. For information see \"U.S. News & World Report Magazine Collection,\" https://hdl.loc.gov/loc.pnp/res.078.usnw",
+      "facts": [
+        "The photograph was taken on October 2, 1967 by Marion S. Trikosko for U.S. News & World Report. https://www.loc.gov/item/2024640695/",
+        "The Library of Congress title identifies, left to right, sister-in-law Sally Aroba, sons Thurgood Jr. and John, and Cecilia (Suyat) Marshall helping Justice Marshall with his robes. https://www.loc.gov/item/2024640695/",
+        "The magazine's log book caption reads 'Thurgood Marshall w/ family & in robes of Supreme Court 10/02/1967'. https://www.loc.gov/item/2024640695/",
+        "Earlier in 1967 Marshall was Solicitor General of the United States. https://www.loc.gov/item/2024639941/"
+      ]
+    },
+    {
+      "id": "black-power-2",
+      "kind": "photograph",
+      "title": "Shirley Chisholm at the Democratic National Convention",
+      "date": "July 12, 1972",
+      "creator": "Thomas J. O'Halloran, U.S. News & World Report",
+      "image": "sources/black-power-2.jpg",
+      "what": "Shirley Chisholm was the first Black woman elected to the United States Congress. In 1972 she ran for president, and here she speaks to the Democratic National Convention in Miami Beach, Florida. She did not win the nomination, but her campaign opened the door for others.",
+      "visible": [
+        "a woman in glasses and a patterned blouse speaking into two microphones",
+        "a large round seal on the front of the podium reading '1972 DEMOCRATIC NATIONAL CONVENTION'",
+        "an eagle and a striped shield in the middle of the seal",
+        "men in suits and glasses standing close behind her",
+        "a wooden podium with vertical slats"
+      ],
+      "source": "Library of Congress, Prints and Photographs Division",
+      "url": "https://www.loc.gov/item/2018650324/",
+      "rights": "No known restrictions on publication.",
+      "facts": [
+        "The Library of Congress title is 'Democratic National Convention, Miami Beach, Fla., 3rd session. Shirley Chisholm thanking delegates'. https://www.loc.gov/item/2018650324/",
+        "The photograph was taken on July 12, 1972 by Thomas J. O'Halloran. https://www.loc.gov/item/2018650324/",
+        "It is part of the U.S. News & World Report Magazine Photograph Collection (LC-U9-26274, frame 20). https://www.loc.gov/item/2018650324/",
+        "Chisholm announced her candidacy for the presidential nomination on January 25, 1972. https://www.loc.gov/item/2018650321/"
+      ]
+    },
+    {
+      "id": "black-power-3",
+      "kind": "document",
+      "title": "Juneteenth National Independence Day Act",
+      "date": "June 17, 2021",
+      "creator": "United States Congress",
+      "image": "sources/black-power-3.jpg",
+      "what": "This is the law that made Juneteenth a national holiday in the United States. It adds 'Juneteenth National Independence Day, June 19' to the official list of federal holidays. The law is short enough to fit on one page.",
+      "excerpt": "This Act may be cited as the ‘‘Juneteenth National Independence Day Act’’.",
+      "excerptSource": "https://www.govinfo.gov/content/pkg/PLAW-117publ17/pdf/PLAW-117publ17.pdf",
+      "visible": [
+        "'PUBLIC LAW 117–17—JUNE 17, 2021' printed at the top",
+        "'135 STAT. 287' at the top right",
+        "the words 'An Act' centered on the page",
+        "the heading 'SEC. 2. JUNETEENTH NATIONAL INDEPENDENCE DAY AS A LEGAL PUBLIC HOLIDAY.'",
+        "the line 'Approved June 17, 2021.'",
+        "a lot of empty white space because the law is so short"
+      ],
+      "source": "U.S. Government Publishing Office (govinfo)",
+      "url": "https://www.govinfo.gov/app/details/PLAW-117publ17",
+      "rights": "U.S. federal government work (public domain in the United States, 17 U.S.C. 105).",
+      "facts": [
+        "The Juneteenth National Independence Day Act is Public Law 117-17, printed at 135 Stat. 287. https://www.govinfo.gov/app/details/PLAW-117publ17",
+        "It was approved on June 17, 2021, and began as the Senate bill S. 475. https://www.govinfo.gov/content/pkg/PLAW-117publ17/pdf/PLAW-117publ17.pdf",
+        "The Senate passed the bill on June 15, 2021, and the House passed it on June 16, 2021. https://www.govinfo.gov/content/pkg/PLAW-117publ17/pdf/PLAW-117publ17.pdf",
+        "The law places the new holiday after Memorial Day in the list of legal public holidays in title 5, section 6103(a) of the United States Code. https://www.govinfo.gov/content/pkg/PLAW-117publ17/pdf/PLAW-117publ17.pdf"
+      ]
+    }
+  ]
+}

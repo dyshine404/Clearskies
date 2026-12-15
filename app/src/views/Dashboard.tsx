@@ -1,4 +1,4 @@
-import { LESSONS, LEVEL_INFO, contentFor, posterUrl } from "../data";
+import { LESSONS, LEVEL_INFO, SOURCES, contentFor, posterUrl } from "../data";
 import { useActiveProfile } from "../profiles";
 import { levelFor, lessonComplete, useProgress, XP } from "../progress";
 
@@ -17,7 +17,7 @@ export function Dashboard() {
           <p className="eyebrow">{me.avatar} Welcome, {me.name} · {info.icon} {info.name} level</p>
           <h1>Our story, from ancient empires to today.</h1>
           <p className="lede">
-            Eight narrated video lessons, readings and quizzes matched to your level, and surprise pop quizzes
+            Eight narrated video lessons, real historic newspapers and documents to examine, readings and quizzes matched to your level, and surprise pop quizzes
             that can show up at any time. Earn XP, level up, collect badges, and graduate with a certificate.
           </p>
           <div className="hero-actions">
@@ -59,6 +59,7 @@ export function Dashboard() {
                 <div className="checks">
                   <span className={p.videoDone ? "on" : ""}>▶ Video</span>
                   <span className={p.readingDone ? "on" : ""}>📖 Reading</span>
+                  <span className={(SOURCES[l.id] ?? []).every((x) => s.sources[x.id]) ? "on" : ""}>🗞️ Archive {(SOURCES[l.id] ?? []).filter((x) => s.sources[x.id]).length}/{(SOURCES[l.id] ?? []).length}</span>
                   <span className={p.passed ? "on" : ""}>✏️ Quiz {p.best ? `${p.best.score}/${p.best.total}` : ""}</span>
                 </div>
               </div>
@@ -74,6 +75,7 @@ export function Dashboard() {
           <li><b>+{XP.reading} XP</b> for finishing a reading</li>
           <li><b>+{XP.quizCorrect} XP</b> per correct quiz answer, plus <b>+{XP.quizPerfect}</b> for a perfect score</li>
           <li><b>+{XP.popCorrect} XP</b> per surprise pop quiz, plus <b>+{XP.popFast}</b> if you answer in under 5 seconds. You never know when one is coming!</li>
+          <li><b>+{XP.sourceLook} XP</b> for examining a historic newspaper, document or photo in a lesson's archive, plus <b>+{XP.sourceCorrect}</b> for answering its question correctly</li>
           <li><b>+{XP.dailyStreak} XP</b> each day you come back. Keep your streak alive!</li>
           <li>Finish a lesson's video, reading, and quiz ({sample.pass}/{sample.quiz.length} or better) to earn its <b>Era Seal</b>.</li>
         </ul>

@@ -1,9 +1,62 @@
 import { useState } from "react";
 import { LEVEL_INFO, levelForAge } from "../data";
 import { AVATARS, Profile, checkPin, createProfile, signIn, useProfiles } from "../profiles";
+import { cloudEnabled, learnerSignIn } from "../cloud";
+
+/** The sign-in screen: family-account sign-in when it is set up, otherwise profiles saved on this device. */
+export function ProfileGate() {
+  const [local, setLocal] = useState(false);
+  if (!cloudEnabled || local) return <LocalGate onBack={cloudEnabled ? () => setLocal(false) : undefined} />;
+  return <CloudGate onLocal={() => setLocal(true)} />;
+}
+
+function CloudGate({ onLocal }: { onLocal: () => void }) {
+  const [username, setUsername] = useState("");
+  const [password, setPassword] = useState("");
+  const [show, setShow] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+  const submit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setBusy(true);
+    setError("");
+    const err = await learnerSignIn(username, password);
+    setBusy(false);
+    if (err) setError(err);
+  };
+  return (
+    <div className="gate">
+      <div className="gate-card">
+        <div className="kente" />
+        <p className="eyebrow">Roots Rising · African American Studies</p>
+        <form onSubmit={submit}>
+          <h1>Welcome! Sign in to learn</h1>
+          <label className="field">Username
+            <input autoFocus autoComplete="username" autoCapitalize="none" spellCheck={false} value={username} onChange={(e) => setUsername(e.target.value)} />
+          </label>
+          <label className="field">Password
+            <span className="pw-row">
+              <input type={show ? "text" : "password"} autoComplete="current-password" value={password} onChange={(e) => setPassword(e.target.value)} />
+              <button type="button" className="link-btn" onClick={() => setShow(!show)}>{show ? "Hide" : "Show"}</button>
+            </span>
+          </label>
+          {error && <p className="form-error" role="alert">{error}</p>}
+          <div className="gate-actions">
+            <button className="btn primary big" disabled={busy || !username.trim() || !password}>{busy ? "Signing in…" : "Sign in"}</button>
+          </div>
+          <p className="muted small">No account yet? A parent or teacher creates one for you in the family account.</p>
+        </form>
+        <div className="gate-links">
+          <a href="#parents">👪 Parents &amp; teachers: sign in or create a family account</a>
+          <button className="link-btn" onClick={onLocal}>Use without an account (saved on this device only)</button>
+        </div>
+      </div>
+    </div>
+  );
+}
 
 /** "Who's learning today?" Each learner picks their profile (and enters their secret code if they set one). */
-export function ProfileGate() {
+function LocalGate({ onBack }: { onBack?: () => void }) {
   const { profiles } = useProfiles();
   const [mode, setMode] = useState<"pick" | "new">(profiles.length ? "pick" : "new");
   const [unlock, setUnlock] = useState<Profile | null>(null);
@@ -60,7 +113,12 @@ export function ProfileGate() {
         ) : (
           <NewProfile onCancel={profiles.length ? () => setMode("pick") : undefined} />
         )}
-        {!unlock && <p className="gate-parent"><a href="#parents">👪 Parents &amp; teachers: see progress and time</a></p>}
+        {!unlock && (
+          <p className="gate-parent">
+            <a href={cloudEnabled ? "#parents-device" : "#parents"}>👪 Parents &amp; teachers: see progress and time</a>
+            {onBack && <> · <button className="link-btn" onClick={onBack}>Sign in with an account instead</button></>}
+          </p>
+        )}
       </div>
     </div>
   );

@@ -1,5 +1,6 @@
 # Builds the Roots Rising web app and publishes it to GitHub Pages (free hosting).
 # One-time setup: repository Settings → Pages → Source: "GitHub Actions".
+# Family accounts: see supabase/README.md.
 name: Deploy website
 
 on:
@@ -30,6 +31,11 @@ jobs:
         working-directory: app
       - run: npm run build
         working-directory: app
+        env:
+          # Family accounts (optional). Set these in Settings → Secrets and variables → Actions → Variables.
+          # Both values are public by design; never put the Supabase service_role key here.
+          VITE_SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+          VITE_SUPABASE_ANON_KEY: ${{ vars.SUPABASE_ANON_KEY }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: app/dist

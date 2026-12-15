@@ -1,5 +1,5 @@
 import { useSyncExternalStore } from "react";
-import { LESSONS, LevelId, contentFor, lessonById } from "./data";
+import { ALL_SOURCES, LESSONS, LevelId, contentFor, lessonById } from "./data";
 import { getActiveProfile, onProfileChange } from "./profiles";
 
 /* ------------------------------------------------------------------ *
@@ -13,6 +13,9 @@ export const XP = {
   popCorrect: 15, // per pop-quiz statement, first time correct
   popFast: 5, // bonus for answering a pop quiz correctly within 5 seconds
   dailyStreak: 10, // first visit of each day
+  sourceLook: 10, // examine a primary source and answer its question (once per source)
+  sourceCorrect: 10, // answer a source question correctly (once per source)
+  writing: 20, // save a written response of 25 words or more (once per prompt)
 };
 
 export const LEVELS = [
@@ -52,6 +55,12 @@ export type State = {
   lastActive?: string; // ISO time of the last activity
   quizLog: QuizRecord[];
   popLog: { t: string; lessonId: string; statement: string; correct: boolean; timedOut?: boolean }[];
+  /** Primary sources examined: source id -> result of the learner's first answer. */
+  sources: Record<string, { t: string; correct: boolean; gotIt?: boolean }>;
+  /** Written responses (Historian level): "<lessonId>:<prompt index>" -> text. */
+  journal: Record<string, { t: string; prompt: string; text: string; rewarded?: boolean }>;
+  /** When this progress last changed (used to keep devices in sync for family accounts). */
+  updatedAt?: string;
 };
 
 export type QuizRecord = { t: string; lessonId: string; level: LevelId; score: number; total: number; missed: string[] };
@@ -60,7 +69,7 @@ const LEGACY_KEY = "roots-rising-progress-v1"; // single-learner progress from b
 const keyFor = (profileId: string) => `roots-rising-progress-v1:${profileId}`;
 const fresh = (): State => ({
   xp: 0, lessons: {}, popCorrect: [], popAnswered: 0, popRight: 0, fastPops: 0, badges: {}, streak: 0, log: [],
-  days: {}, quizLog: [], popLog: [],
+  days: {}, quizLog: [], popLog: [], sources: {}, journal: {},
 });
 
 let state: State = load();
@@ -96,7 +105,7 @@ function load(): State {
     if (raw) return migrate(JSON.parse(raw));
     // The first learner created on this device inherits any earlier single-learner progress.
     const legacy = localStorage.getItem(LEGACY_KEY);
-    if (legacy) {
+    if (legacy && !profile.cloud) {
       localStorage.removeItem(LEGACY_KEY);
       return migrate(JSON.parse(legacy));
     }
@@ -117,8 +126,35 @@ export function readProgressFor(profileId: string): State {
   return fresh();
 }
 
+/** Called after every change; the family-account module uses it to save progress online. */
+const commitHooks = new Set<(profileId: string, s: State) => void>();
+export const onCommit = (cb: (profileId: string, s: State) => void) => (commitHooks.add(cb), () => commitHooks.delete(cb));
+
+/** Turn saved progress (from this device or the family account) into a full State. */
+export const parseProgress = (raw: unknown): State => migrate((raw && typeof raw === "object" ? raw : {}) as Record<string, unknown>);
+
+/**
+ * Use progress from the family account if it is newer than the copy on this device.
+ * Returns true if it was adopted.
+ */
+export function adoptProgress(profileId: string, raw: unknown): boolean {
+  const incoming = parseProgress(raw);
+  const local = getActiveProfile()?.id === profileId ? state : readProgressFor(profileId);
+  if ((local.updatedAt ?? "") >= (incoming.updatedAt ?? "") && local.updatedAt) return false;
+  try {
+    localStorage.setItem(keyFor(profileId), JSON.stringify(incoming));
+  } catch {
+    /* ignore */
+  }
+  if (getActiveProfile()?.id === profileId) {
+    state = incoming;
+    listeners.forEach((l) => l());
+  }
+  return true;
+}
+
 function commit(next: State) {
-  state = next;
+  state = { ...next, updatedAt: new Date().toISOString() };
   const profile = getActiveProfile();
   if (profile) {
     try {
@@ -126,6 +162,7 @@ function commit(next: State) {
     } catch {
       /* storage may be unavailable (private mode) */
     }
+    commitHooks.forEach((h) => h(profile.id, state));
   }
   listeners.forEach((l) => l());
 }
@@ -192,6 +229,8 @@ export const BADGES: Badge[] = [
   { id: "pop-15", name: "Quick Thinker", icon: "🧠", desc: "Answer 15 pop quizzes correctly.", test: (s) => s.popRight >= 15 },
   { id: "lightning", name: "Lightning Round", icon: "🌩️", desc: "Answer a pop quiz correctly in under 5 seconds.", test: (s) => s.fastPops >= 1 },
   { id: "myth-buster", name: "Myth Buster", icon: "🔍", desc: "Spot a myth about the Underground Railroad in a pop quiz.", test: (s) => s.popCorrect.includes("resistance:1") || s.popCorrect.includes("x:resistance:0") },
+  { id: "archivist", name: "Archivist", icon: "🗞️", desc: "Examine 8 primary sources.", test: (s) => Object.keys(s.sources).length >= 8 },
+  { id: "detective", name: "History Detective", icon: "🕵🏾", desc: "Examine every primary source in the archive.", test: (s) => ALL_SOURCES.every((x) => s.sources[x.id]) },
   { id: "streak-3", name: "On a Roll", icon: "🔥", desc: "Study 3 days in a row.", test: (s) => s.streak >= 3 },
   { id: "streak-7", name: "Dedicated", icon: "🏅", desc: "Study 7 days in a row.", test: (s) => s.streak >= 7 },
   { id: "halfway", name: "Halfway There", icon: "🧭", desc: "Complete 4 full lessons.", test: (s) => LESSONS.filter((l) => lessonComplete(s, l.id)).length >= 4 },
@@ -310,6 +349,30 @@ export function answerPop(popId: string, correct: boolean, seconds: number, info
       next = award(next, XP.popFast, "Lightning-fast answer");
     }
     return next;
+  });
+}
+
+/** Record the learner's answer to a primary-source question. XP is given once per source. */
+export function answerSource(sourceId: string, title: string, correct: boolean) {
+  update((s) => {
+    const prev = s.sources[sourceId];
+    let next: State = { ...s, sources: { ...s.sources, [sourceId]: { t: prev?.t ?? new Date().toISOString(), correct: prev?.correct ?? correct, gotIt: prev?.gotIt || correct } } };
+    if (!prev) next = award(next, XP.sourceLook, `Examined a source: ${title}`);
+    if (correct && !prev?.gotIt) next = award(next, XP.sourceCorrect, "Source question correct");
+    return next;
+  });
+}
+
+const words = (t: string) => t.trim().split(/\s+/).filter(Boolean).length;
+export const WRITING_MIN_WORDS = 25;
+
+/** Save a written response. XP is given the first time a response reaches the minimum length. */
+export function saveWriting(key: string, prompt: string, text: string) {
+  update((s) => {
+    const prev = s.journal[key];
+    const earn = !prev?.rewarded && words(text) >= WRITING_MIN_WORDS;
+    const next: State = { ...s, journal: { ...s.journal, [key]: { t: new Date().toISOString(), prompt, text, rewarded: prev?.rewarded || earn } } };
+    return earn ? award(next, XP.writing, "Written response saved") : next;
   });
 }
 

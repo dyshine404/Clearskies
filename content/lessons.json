@@ -1,0 +1,1459 @@
+[
+  {
+    "id": "kingdoms",
+    "number": 1,
+    "title": "Great Kingdoms of West Africa",
+    "era": "c. 300 – 1591",
+    "color": "#C8892B",
+    "summary": "African American history does not begin with slavery. It begins in Africa, home to wealthy empires, great cities, and centers of learning.",
+    "reading": [
+      {
+        "heading": "Gold, salt, and the Ghana Empire",
+        "body": "The Ghana Empire (also called Wagadu) rose in the western Sahel, in parts of present-day Mauritania and Mali. It is not the same place as the modern country of Ghana, which took the name in 1957 to honor the old empire. Ghana grew rich by controlling the trans-Saharan trade, where gold from the south was exchanged for salt and other goods carried by camel caravans across the desert."
+      },
+      {
+        "heading": "Sundiata and the Mali Empire",
+        "body": "Around 1235, Sundiata Keita united Mande peoples and founded the Mali Empire. His story is still told today in the Epic of Sundiata, passed down for centuries by griots, the West African historians, storytellers, and musicians who preserve history through spoken word and song."
+      },
+      {
+        "heading": "Mansa Musa's journey",
+        "body": "Mansa Musa ruled Mali in the early 1300s. In 1324 he made the pilgrimage (hajj) to Mecca with a huge caravan. About twelve years later, the scholar al-Umari, drawing on people in Cairo who had met Musa, wrote that Musa spent and gave away so much gold that its value in Cairo was still lower years afterward. Musa returned with scholars and architects and is traditionally credited with building the Djinguereber Mosque in Timbuktu (completed about 1327)."
+      },
+      {
+        "heading": "Timbuktu and Songhai",
+        "body": "Timbuktu became a famous center of Islamic scholarship, with mosques, teachers, and private libraries holding thousands of handwritten manuscripts on law, astronomy, medicine, and mathematics. In the 1400s and 1500s the Songhai Empire, under rulers such as Sonni Ali and Askia Muhammad, became one of the largest empires in African history. A Moroccan army defeated Songhai at the Battle of Tondibi in 1591."
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "Trans-Saharan trade",
+        "definition": "Trade routes across the Sahara linking West Africa with North Africa and the Mediterranean world."
+      },
+      {
+        "term": "Griot",
+        "definition": "A West African historian, storyteller, and musician who preserves history through oral tradition."
+      },
+      {
+        "term": "Mansa",
+        "definition": "A Mande title meaning king or emperor, used by the rulers of Mali."
+      },
+      {
+        "term": "Hajj",
+        "definition": "The Muslim pilgrimage to Mecca."
+      }
+    ],
+    "video": {
+      "scenes": [
+        {
+          "kind": "title",
+          "heading": "Great Kingdoms of West Africa",
+          "narration": "African American history does not begin with slavery. It begins in Africa, with powerful kingdoms, busy trade cities, and great centers of learning."
+        },
+        {
+          "kind": "image",
+          "heading": "The Ghana Empire",
+          "image": "sahara",
+          "narration": "More than a thousand years ago, the Ghana Empire grew rich by controlling trade across the Sahara Desert. Camel caravans carried salt south, and gold from West Africa flowed north."
+        },
+        {
+          "kind": "image",
+          "heading": "Sundiata Keita",
+          "image": "griot",
+          "narration": "Around 1235, Sundiata Keita founded the Mali Empire. His story survives in the Epic of Sundiata, passed down for centuries by griots, the keepers of West African history."
+        },
+        {
+          "kind": "image",
+          "heading": "Mansa Musa, 1324",
+          "image": "catalan_atlas",
+          "narration": "Mali's most famous ruler, Mansa Musa, made a pilgrimage to Mecca in 1324. Writers in Cairo later reported that he spent and gave away so much gold that its value there fell for years."
+        },
+        {
+          "kind": "image",
+          "heading": "Timbuktu",
+          "image": "timbuktu",
+          "narration": "Timbuktu became a center of scholarship. Its mosques and libraries held thousands of manuscripts on law, astronomy, medicine, and mathematics."
+        },
+        {
+          "kind": "fact",
+          "heading": "Remember",
+          "fact": "Ghana  •  Mali  •  Songhai",
+          "narration": "Ghana, Mali, and Songhai. These empires remind us that the story of African Americans begins with a rich and proud African past."
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "What two goods were at the heart of the trans-Saharan trade that made Ghana and Mali rich?",
+        "choices": [
+          "Silk and spices",
+          "Gold and salt",
+          "Cotton and tobacco",
+          "Tea and porcelain"
+        ],
+        "answer": 1,
+        "explanation": "West African gold was traded for salt and other goods carried across the Sahara by camel caravans."
+      },
+      {
+        "q": "Who founded the Mali Empire around 1235?",
+        "choices": [
+          "Mansa Musa",
+          "Askia Muhammad",
+          "Sundiata Keita",
+          "Sonni Ali"
+        ],
+        "answer": 2,
+        "explanation": "Sundiata Keita founded Mali; his story is preserved in the Epic of Sundiata."
+      },
+      {
+        "q": "In what year did Mansa Musa make his famous pilgrimage to Mecca?",
+        "choices": [
+          "1066",
+          "1324",
+          "1492",
+          "1619"
+        ],
+        "answer": 1,
+        "explanation": "Mansa Musa's hajj took place in 1324; he passed through Cairo with a large caravan."
+      },
+      {
+        "q": "What is a griot?",
+        "choices": [
+          "A type of camel saddle",
+          "A West African historian and storyteller",
+          "A gold coin from Mali",
+          "A mosque in Timbuktu"
+        ],
+        "answer": 1,
+        "explanation": "Griots preserve history, genealogy, and tradition through spoken word and music."
+      },
+      {
+        "q": "The ancient Ghana Empire was located in what is now…",
+        "choices": [
+          "Modern Ghana",
+          "Parts of Mauritania and Mali",
+          "Egypt",
+          "South Africa"
+        ],
+        "answer": 1,
+        "explanation": "Ancient Ghana was in the western Sahel. Modern Ghana borrowed the name in 1957 to honor it."
+      }
+    ],
+    "popQuiz": [
+      {
+        "statement": "Timbuktu was a center of scholarship with libraries of handwritten manuscripts.",
+        "answer": true,
+        "explanation": "Timbuktu's scholars and family libraries preserved thousands of manuscripts."
+      },
+      {
+        "statement": "The ancient Ghana Empire was in the same place as the modern country of Ghana.",
+        "answer": false,
+        "explanation": "Ancient Ghana lay to the northwest, in parts of present-day Mauritania and Mali."
+      },
+      {
+        "statement": "Songhai was defeated by a Moroccan army at the Battle of Tondibi in 1591.",
+        "answer": true,
+        "explanation": "The Moroccan victory at Tondibi in 1591 led to the collapse of the Songhai Empire."
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Empires of the Western Sudan: Mali Empire",
+        "publisher": "The Metropolitan Museum of Art, Heilbrunn Timeline of Art History",
+        "url": "https://www.metmuseum.org/essays/the-empires-of-the-western-sudan-mali-empire"
+      },
+      {
+        "title": "Mali (historical empire)",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/place/Mali-historical-empire-Africa"
+      },
+      {
+        "title": "Timbuktu",
+        "publisher": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/119/"
+      },
+      {
+        "title": "Songhai Empire",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/place/Songhai-empire"
+      }
+    ]
+  },
+  {
+    "id": "middle-passage",
+    "number": 2,
+    "title": "1619 and the Middle Passage",
+    "era": "1500s – 1860",
+    "color": "#7A4E2D",
+    "summary": "The transatlantic slave trade forcibly carried millions of Africans to the Americas. In 1619, the first recorded Africans arrived in English Virginia.",
+    "reading": [
+      {
+        "heading": "The transatlantic slave trade",
+        "body": "From the 1500s to the 1860s, European, Brazilian, and North American traders, buying captives from African merchants and rulers, forced about 12.5 million Africans onto ships bound for the Americas. Roughly 10.7 million survived the voyage, known as the Middle Passage. Most were taken to Brazil and the Caribbean; about 388,000 were carried directly from Africa to mainland North America. These estimates come from the Trans-Atlantic Slave Trade Database (SlaveVoyages.org), built by historians from ship records."
+      },
+      {
+        "heading": "1619: Point Comfort, Virginia",
+        "body": "In late August 1619, an English privateer ship sailing under Dutch authority, the White Lion, arrived at Point Comfort, near present-day Hampton, Virginia. Colonist John Rolfe recorded that it brought \"20. and odd Negroes\" (he called the ship \"a Dutch man of Warr\"). These Africans had been captured in Angola and taken from a Portuguese slave ship, the São João Bautista (also called the San Juan Bautista), which had sailed from Luanda in present-day Angola. They are the first recorded Africans in English Virginia. Africans had already been in other parts of North America, including Spanish Florida, in the 1500s."
+      },
+      {
+        "heading": "Slavery becomes law",
+        "body": "Over the 1600s, colonial laws turned slavery into a permanent, inherited, race-based system. A 1662 Virginia law declared that a child's status followed the mother's, so children of enslaved women were born enslaved."
+      },
+      {
+        "heading": "The trade ends, slavery grows",
+        "body": "Congress banned the importation of enslaved people starting January 1, 1808. But slavery inside the United States kept growing, and the 1860 census counted nearly 4 million enslaved people. Illegal voyages continued: the Clotilda, the last known slave ship to reach the U.S., landed near Mobile, Alabama, in 1860. Its survivors founded Africatown, and the ship's wreck was identified in 2019."
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "Middle Passage",
+        "definition": "The forced voyage of enslaved Africans across the Atlantic Ocean to the Americas."
+      },
+      {
+        "term": "Chattel slavery",
+        "definition": "A system in which enslaved people are treated as property that can be bought, sold, and inherited."
+      },
+      {
+        "term": "Privateer",
+        "definition": "A privately owned armed ship authorized to attack enemy ships."
+      },
+      {
+        "term": "Africatown",
+        "definition": "A community near Mobile, Alabama, founded by survivors of the Clotilda."
+      }
+    ],
+    "video": {
+      "scenes": [
+        {
+          "kind": "title",
+          "heading": "1619 and the Middle Passage",
+          "narration": "For more than three centuries, the transatlantic slave trade tore millions of people away from their homes in Africa."
+        },
+        {
+          "kind": "image",
+          "heading": "The Middle Passage",
+          "image": "slave_ship",
+          "narration": "About twelve and a half million Africans were forced onto ships bound for the Americas. Roughly ten point seven million survived the brutal voyage known as the Middle Passage."
+        },
+        {
+          "kind": "image",
+          "heading": "Point Comfort, 1619",
+          "image": "jamestown",
+          "narration": "In late August 1619, the ship White Lion arrived at Point Comfort, Virginia, carrying about twenty Africans captured in Angola. They were the first recorded Africans in English Virginia."
+        },
+        {
+          "kind": "image",
+          "heading": "Slavery Becomes Law",
+          "image": "slave_auction",
+          "narration": "Colonial laws soon made slavery permanent and inherited. A 1662 Virginia law declared that children of enslaved mothers were born enslaved."
+        },
+        {
+          "kind": "fact",
+          "heading": "1860 Census",
+          "fact": "Nearly 4,000,000 enslaved people",
+          "narration": "Congress banned the importation of enslaved people in 1808, but slavery kept growing. By 1860, nearly four million people were enslaved in the United States."
+        },
+        {
+          "kind": "image",
+          "heading": "Africatown",
+          "image": "cudjo",
+          "narration": "The Clotilda, the last known slave ship to reach the United States, landed in Alabama in 1860. Its survivors built a community called Africatown, which still remembers them today."
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "About how many Africans were forced onto slave ships bound for the Americas?",
+        "choices": [
+          "About 1 million",
+          "About 4 million",
+          "About 12.5 million",
+          "About 50 million"
+        ],
+        "answer": 2,
+        "explanation": "SlaveVoyages.org estimates about 12.5 million embarked and about 10.7 million survived the voyage."
+      },
+      {
+        "q": "Where did the first recorded Africans in English Virginia arrive in 1619?",
+        "choices": [
+          "Plymouth Rock",
+          "Point Comfort",
+          "New Amsterdam",
+          "St. Augustine"
+        ],
+        "answer": 1,
+        "explanation": "The White Lion arrived at Point Comfort, near present-day Hampton, Virginia, in late August 1619."
+      },
+      {
+        "q": "What did Virginia's 1662 law declare?",
+        "choices": [
+          "All enslaved people were free",
+          "A child's status followed the mother's",
+          "Africans could vote",
+          "The slave trade was illegal"
+        ],
+        "answer": 1,
+        "explanation": "The law meant children born to enslaved women were enslaved for life."
+      },
+      {
+        "q": "When did the U.S. ban on importing enslaved people take effect?",
+        "choices": [
+          "1776",
+          "1808",
+          "1850",
+          "1865"
+        ],
+        "answer": 1,
+        "explanation": "The Act Prohibiting Importation of Slaves took effect January 1, 1808."
+      },
+      {
+        "q": "What was the Clotilda?",
+        "choices": [
+          "The first slave ship to reach Virginia",
+          "The last known slave ship to reach the United States",
+          "A Union warship",
+          "An abolitionist newspaper"
+        ],
+        "answer": 1,
+        "explanation": "The Clotilda illegally landed near Mobile, Alabama, in 1860. Its wreck was identified in 2019."
+      }
+    ],
+    "popQuiz": [
+      {
+        "statement": "Most enslaved Africans brought to the Americas were taken to mainland North America.",
+        "answer": false,
+        "explanation": "About 388,000 came directly to mainland North America; most went to Brazil and the Caribbean."
+      },
+      {
+        "statement": "The 1860 census counted nearly 4 million enslaved people in the U.S.",
+        "answer": true,
+        "explanation": "The 1860 census recorded about 3.95 million enslaved people."
+      },
+      {
+        "statement": "The Africans who arrived in Virginia in 1619 had been captured in Angola.",
+        "answer": true,
+        "explanation": "They were taken from the Portuguese ship São João Bautista, which had sailed from Angola."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Trans-Atlantic Slave Trade – Estimates",
+        "publisher": "SlaveVoyages.org",
+        "url": "https://www.slavevoyages.org/assessment/estimates"
+      },
+      {
+        "title": "Arrival of the First Africans in 1619",
+        "publisher": "National Park Service, Fort Monroe National Monument",
+        "url": "https://www.nps.gov/articles/000/arrival-of-the-first-africans-in-1619.htm"
+      },
+      {
+        "title": "The Clotilda Has Been Found",
+        "publisher": "Smithsonian National Museum of African American History and Culture",
+        "url": "https://nmaahc.si.edu/explore/stories/clotilda-has-been-found"
+      },
+      {
+        "title": "Act to Prohibit the Importation of Slaves (1807)",
+        "publisher": "National Archives, DocsTeach",
+        "url": "https://docsteach.org/documents/document/act-prohibit-importation-slaves"
+      }
+    ]
+  },
+  {
+    "id": "resistance",
+    "number": 3,
+    "title": "Resistance and the Road to Freedom",
+    "era": "1739 – 1861",
+    "color": "#3F6E5A",
+    "summary": "Enslaved people resisted in every way they could: through revolt, escape, writing, faith, and community. Black abolitionists led the fight against slavery.",
+    "reading": [
+      {
+        "heading": "Everyday resistance and revolt",
+        "body": "Enslaved people resisted by working slowly, breaking tools, learning to read in secret, keeping African traditions alive, and running away. Some organized armed revolts. The Stono Rebellion in South Carolina in September 1739 was the largest slave revolt in the British mainland colonies. In August 1831, Nat Turner led a revolt in Southampton County, Virginia; afterward, Virginia and other Southern states passed even harsher laws restricting Black people's gatherings, preaching, and education. Some states made it a crime to teach enslaved people to read or write."
+      },
+      {
+        "heading": "Voices in print",
+        "body": "In 1773, Phillis Wheatley, a young enslaved woman in Boston, became the first African American to publish a book of poetry, Poems on Various Subjects, Religious and Moral (printed in London). Frederick Douglass escaped slavery in 1838, published his Narrative in 1845, and founded the antislavery newspaper The North Star in 1847. Sojourner Truth, who freed herself in 1826, became a powerful speaker for abolition and women's rights."
+      },
+      {
+        "heading": "The Underground Railroad",
+        "body": "The Underground Railroad was not a real railroad. It was a secret network of people, routes, and safe houses that helped freedom seekers escape. Harriet Tubman escaped from Maryland in 1849 and returned about 13 times, guiding about 70 people to freedom and giving instructions to many more. (A popular claim that she made 19 trips and rescued 300 people is not supported by historians.) During the Civil War, she helped lead the Combahee River Raid in 1863, which freed more than 700 people (some estimates say over 750)."
+      },
+      {
+        "heading": "A nation divided",
+        "body": "The Fugitive Slave Act of 1850 forced people in free states to help capture freedom seekers. In Dred Scott v. Sandford (1857), the Supreme Court ruled that Black Americans could not be U.S. citizens and that Congress could not ban slavery in the territories. The decision is now considered one of the Court's worst. These events pushed the country toward civil war."
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "Abolitionist",
+        "definition": "A person who worked to end slavery."
+      },
+      {
+        "term": "Underground Railroad",
+        "definition": "A secret network of people and places that helped enslaved people escape to freedom."
+      },
+      {
+        "term": "Freedom seeker",
+        "definition": "A person who escaped, or tried to escape, from slavery."
+      },
+      {
+        "term": "Fugitive Slave Act of 1850",
+        "definition": "A federal law requiring the return of escaped enslaved people, even from free states."
+      }
+    ],
+    "video": {
+      "scenes": [
+        {
+          "kind": "title",
+          "heading": "Resistance and the Road to Freedom",
+          "narration": "Enslaved people resisted slavery. They fought back in every way they could, through revolt, escape, faith, writing, and community."
+        },
+        {
+          "kind": "image",
+          "heading": "Stono, 1739",
+          "image": "plantation",
+          "narration": "In 1739, the Stono Rebellion in South Carolina became the largest slave revolt in the British mainland colonies. In 1831, Nat Turner led a revolt in Virginia."
+        },
+        {
+          "kind": "image",
+          "heading": "Frederick Douglass",
+          "image": "douglass",
+          "narration": "Frederick Douglass escaped slavery in 1838. His autobiography and his newspaper, The North Star, made him one of the most powerful voices against slavery."
+        },
+        {
+          "kind": "image",
+          "heading": "Harriet Tubman",
+          "image": "tubman",
+          "narration": "Harriet Tubman escaped in 1849, then returned about thirteen times to guide roughly seventy people to freedom on the Underground Railroad."
+        },
+        {
+          "kind": "image",
+          "heading": "Combahee River Raid, 1863",
+          "image": "tubman_raid",
+          "narration": "During the Civil War, Tubman helped lead the Combahee River Raid, which freed more than seven hundred people in a single raid."
+        },
+        {
+          "kind": "image",
+          "heading": "Sojourner Truth",
+          "image": "sojourner",
+          "narration": "Sojourner Truth spoke out for abolition and women's rights. Together, these freedom fighters helped push the nation toward the end of slavery."
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "What was the largest slave revolt in the British mainland colonies?",
+        "choices": [
+          "The Stono Rebellion",
+          "Shays' Rebellion",
+          "The Whiskey Rebellion",
+          "Bacon's Rebellion"
+        ],
+        "answer": 0,
+        "explanation": "The Stono Rebellion took place in South Carolina in September 1739."
+      },
+      {
+        "q": "What was the name of Frederick Douglass's antislavery newspaper?",
+        "choices": [
+          "The Liberator",
+          "The North Star",
+          "The Crisis",
+          "Freedom's Journal"
+        ],
+        "answer": 1,
+        "explanation": "Douglass founded The North Star in 1847. (The Liberator was William Lloyd Garrison's paper.)"
+      },
+      {
+        "q": "According to historians, about how many people did Harriet Tubman personally guide to freedom?",
+        "choices": [
+          "About 7",
+          "About 70",
+          "About 300",
+          "About 3,000"
+        ],
+        "answer": 1,
+        "explanation": "Historians estimate about 70 people on roughly 13 trips. The '300 people' claim is a myth."
+      },
+      {
+        "q": "The Underground Railroad was…",
+        "choices": [
+          "A real train line under the ground",
+          "A secret network of people and safe houses",
+          "A Union army supply route",
+          "A canal in New York"
+        ],
+        "answer": 1,
+        "explanation": "It was a network of people, routes, and safe places, not an actual railroad."
+      },
+      {
+        "q": "What did the Supreme Court rule in Dred Scott v. Sandford (1857)?",
+        "choices": [
+          "Slavery was unconstitutional",
+          "Black Americans could not be U.S. citizens",
+          "Schools must be integrated",
+          "Women could vote"
+        ],
+        "answer": 1,
+        "explanation": "The ruling denied citizenship to Black Americans; the 14th Amendment later overturned it."
+      }
+    ],
+    "popQuiz": [
+      {
+        "statement": "Phillis Wheatley was the first African American to publish a book of poetry.",
+        "answer": true,
+        "explanation": "Her Poems on Various Subjects, Religious and Moral was published in 1773."
+      },
+      {
+        "statement": "Harriet Tubman made 19 trips and rescued 300 people.",
+        "answer": false,
+        "explanation": "This is a popular myth. Historians count about 13 trips and about 70 people."
+      },
+      {
+        "statement": "The Fugitive Slave Act of 1850 required people in free states to help return freedom seekers.",
+        "answer": true,
+        "explanation": "It sharply increased penalties for helping freedom seekers, could require ordinary citizens to assist in captures, and denied accused people a jury trial."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Harriet Tubman",
+        "publisher": "National Park Service, Harriet Tubman Underground Railroad NHP",
+        "url": "https://www.nps.gov/hatu/learn/historyculture/htubman.htm"
+      },
+      {
+        "title": "Myths & Facts About Harriet Tubman (based on research by Kate Clifford Larson)",
+        "publisher": "National Park Service",
+        "url": "https://www.nps.gov/hatu/planyourvisit/upload/MD_TubmanFactSheet_MythsFacts_2.pdf"
+      },
+      {
+        "title": "Frederick Douglass Papers",
+        "publisher": "Library of Congress",
+        "url": "https://www.loc.gov/collections/frederick-douglass-papers/"
+      },
+      {
+        "title": "Stono Rebellion",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/event/Stono-rebellion"
+      },
+      {
+        "title": "Dred Scott v. Sandford (1857)",
+        "publisher": "National Archives",
+        "url": "https://www.archives.gov/milestone-documents/dred-scott-v-sandford"
+      }
+    ]
+  },
+  {
+    "id": "reconstruction",
+    "number": 4,
+    "title": "Emancipation and Reconstruction",
+    "era": "1861 – 1877",
+    "color": "#2F4C7A",
+    "summary": "Black Americans fought for their freedom in the Civil War, and after it they built schools, churches, and a new democracy, until Reconstruction was overthrown.",
+    "reading": [
+      {
+        "heading": "The Emancipation Proclamation",
+        "body": "President Abraham Lincoln's Emancipation Proclamation took effect on January 1, 1863. It declared enslaved people in Confederate-held areas free. It did not apply to the border states that stayed in the Union, but it made ending slavery a goal of the war and announced that Black men would be \"received into the armed service,\" opening the way for large-scale recruitment of Black soldiers. (The Navy had already accepted Black sailors since 1861.)"
+      },
+      {
+        "heading": "Fighting for freedom",
+        "body": "About 180,000 Black men served in the U.S. Army, about one in ten Union soldiers, and about 19,000 served in the Navy. The 54th Massachusetts Infantry became famous for its assault on Fort Wagner in July 1863. Sergeant William Carney's bravery there later earned him the Medal of Honor."
+      },
+      {
+        "heading": "Juneteenth and the Reconstruction Amendments",
+        "body": "On June 19, 1865, Union General Gordon Granger arrived in Galveston, Texas, and issued General Order No. 3, announcing that all enslaved people in Texas were free. That day is celebrated as Juneteenth, a federal holiday since 2021. The 13th Amendment (1865) abolished slavery except as punishment for a crime; the 14th (1868) guaranteed citizenship and equal protection; the 15th (1870) banned denying the vote because of race."
+      },
+      {
+        "heading": "Building a new South, and the backlash",
+        "body": "Freed people reunited families, founded churches, and opened schools, with help from the Freedmen's Bureau (1865). Colleges such as Fisk (1866) and Howard (1867) were founded. Black men won election to office across the South: in 1870, Hiram Revels of Mississippi became the first Black U.S. senator and Joseph Rainey of South Carolina the first Black member seated in the House. But white supremacist violence, including the Ku Klux Klan, attacked these gains. In 1877, as part of a political deal known as the Compromise of 1877, President Hayes withdrew the last federal troops protecting Reconstruction governments in South Carolina and Louisiana, and Reconstruction ended."
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "Emancipation",
+        "definition": "The act of being freed from slavery."
+      },
+      {
+        "term": "Juneteenth",
+        "definition": "June 19, 1865, when freedom was announced in Galveston, Texas; now a federal holiday."
+      },
+      {
+        "term": "Reconstruction",
+        "definition": "The period from 1865 to 1877 when the nation rebuilt after the Civil War and tried to secure the rights of freed people."
+      },
+      {
+        "term": "Freedmen's Bureau",
+        "definition": "A federal agency created in 1865 to help formerly enslaved people with food, schools, legal help, and labor contracts."
+      }
+    ],
+    "video": {
+      "scenes": [
+        {
+          "kind": "title",
+          "heading": "Emancipation and Reconstruction",
+          "narration": "The Civil War became a war for freedom, and Black Americans fought to make that freedom real."
+        },
+        {
+          "kind": "image",
+          "heading": "January 1, 1863",
+          "image": "emancipation",
+          "narration": "On January first, 1863, the Emancipation Proclamation declared enslaved people in Confederate-held areas free, and opened the way for tens of thousands of Black men to join the Union Army."
+        },
+        {
+          "kind": "image",
+          "heading": "United States Colored Troops",
+          "image": "usct",
+          "narration": "About one hundred eighty thousand Black men served in the Union Army, about one in every ten soldiers, and thousands more served in the Navy."
+        },
+        {
+          "kind": "fact",
+          "heading": "Juneteenth",
+          "fact": "June 19, 1865 — Galveston, Texas",
+          "narration": "On June nineteenth, 1865, General Gordon Granger announced in Galveston, Texas, that all enslaved people there were free. We celebrate that day as Juneteenth."
+        },
+        {
+          "kind": "image",
+          "heading": "The First Black Legislators",
+          "image": "first_legislators",
+          "narration": "The thirteenth, fourteenth, and fifteenth Amendments ended slavery, guaranteed citizenship, and protected the vote. In 1870, Hiram Revels became the first Black United States senator."
+        },
+        {
+          "kind": "image",
+          "heading": "The End of Reconstruction",
+          "image": "freedmen_school",
+          "narration": "Freed people built schools, churches, and colleges. But violent backlash grew, and in 1877, the last federal troops protecting Reconstruction governments were withdrawn, and Reconstruction came to an end."
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "When did the Emancipation Proclamation take effect?",
+        "choices": [
+          "July 4, 1776",
+          "January 1, 1863",
+          "June 19, 1865",
+          "April 9, 1865"
+        ],
+        "answer": 1,
+        "explanation": "Lincoln's Emancipation Proclamation took effect January 1, 1863."
+      },
+      {
+        "q": "What happened on June 19, 1865, the day remembered as Juneteenth?",
+        "choices": [
+          "The Civil War began",
+          "Freedom was announced to enslaved people in Galveston, Texas",
+          "Lincoln was elected",
+          "The 15th Amendment was ratified"
+        ],
+        "answer": 1,
+        "explanation": "General Gordon Granger issued General Order No. 3 in Galveston, Texas."
+      },
+      {
+        "q": "Which amendment abolished slavery?",
+        "choices": [
+          "13th",
+          "14th",
+          "15th",
+          "19th"
+        ],
+        "answer": 0,
+        "explanation": "The 13th Amendment, ratified in 1865, abolished slavery except as punishment for a crime."
+      },
+      {
+        "q": "Who became the first Black U.S. senator in 1870?",
+        "choices": [
+          "Frederick Douglass",
+          "Hiram Revels",
+          "Blanche K. Bruce",
+          "Joseph Rainey"
+        ],
+        "answer": 1,
+        "explanation": "Hiram Revels represented Mississippi. Joseph Rainey was the first Black member seated in the House."
+      },
+      {
+        "q": "About what share of Union soldiers were Black men?",
+        "choices": [
+          "About 1 in 100",
+          "About 1 in 10",
+          "About 1 in 3",
+          "About half"
+        ],
+        "answer": 1,
+        "explanation": "About 180,000 Black men served, roughly 10% of the Union Army."
+      }
+    ],
+    "popQuiz": [
+      {
+        "statement": "The Emancipation Proclamation freed enslaved people in the border states that stayed loyal to the Union.",
+        "answer": false,
+        "explanation": "It applied only to Confederate-held areas. The 13th Amendment ended slavery nationwide."
+      },
+      {
+        "statement": "Juneteenth became a federal holiday in 2021.",
+        "answer": true,
+        "explanation": "President Biden signed the Juneteenth National Independence Day Act in June 2021."
+      },
+      {
+        "statement": "The 15th Amendment banned denying the right to vote because of race.",
+        "answer": true,
+        "explanation": "Ratified in 1870, though many states later used poll taxes, literacy tests, and violence to get around it."
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Emancipation Proclamation",
+        "publisher": "National Archives",
+        "url": "https://www.archives.gov/exhibits/featured-documents/emancipation-proclamation"
+      },
+      {
+        "title": "Black Soldiers in the U.S. Military During the Civil War",
+        "publisher": "National Archives",
+        "url": "https://www.archives.gov/education/lessons/blacks-civil-war"
+      },
+      {
+        "title": "General Order No. 3 and Juneteenth",
+        "publisher": "National Archives",
+        "url": "https://www.archives.gov/news/articles/juneteenth-original-document"
+      },
+      {
+        "title": "Hiram Revels: First African American Senator",
+        "publisher": "United States Senate",
+        "url": "https://www.senate.gov/artandhistory/senate-stories/First-African-American-Senator.htm"
+      },
+      {
+        "title": "Make Good the Promises: Reconstruction and Its Legacies",
+        "publisher": "Smithsonian NMAAHC",
+        "url": "https://nmaahc.si.edu/explore/exhibitions/make-good-promises"
+      }
+    ]
+  },
+  {
+    "id": "jim-crow",
+    "number": 5,
+    "title": "Jim Crow and the Great Migration",
+    "era": "1877 – 1940",
+    "color": "#8A3B3B",
+    "summary": "Segregation laws and racial terror spread across the South. Black Americans fought back through journalism, organizing, institution building, and migration.",
+    "reading": [
+      {
+        "heading": "Jim Crow and \"separate but equal\"",
+        "body": "After Reconstruction, Southern states passed \"Jim Crow\" laws that segregated schools, trains, restaurants, and more, and used poll taxes, literacy tests, and violence to keep Black men from voting. In Plessy v. Ferguson (1896), the Supreme Court approved segregation under the idea of \"separate but equal.\" In reality, facilities for Black Americans were almost never equal."
+      },
+      {
+        "heading": "Ida B. Wells and the fight against lynching",
+        "body": "Journalist Ida B. Wells investigated lynchings, the murders of Black people by white mobs. Her 1892 pamphlet Southern Horrors showed that these killings were acts of terror, not justice. In 2020 she received a posthumous Pulitzer Prize special citation."
+      },
+      {
+        "heading": "Leaders and organizations",
+        "body": "Booker T. Washington led the Tuskegee Institute in Alabama, founded in 1881, and urged economic self-help. W. E. B. Du Bois, the first African American to earn a Ph.D. from Harvard (1895), demanded full civil rights now; his 1903 book The Souls of Black Folk is a classic. In 1909, Du Bois joined Black and white activists, including Mary White Ovington, to found the NAACP, which fought segregation in the courts for decades."
+      },
+      {
+        "heading": "The Great Migration",
+        "body": "Between about 1910 and 1970, some 6 million Black Southerners moved to cities in the North, Midwest, and West, seeking jobs and escaping Jim Crow. They transformed cities like Chicago, Detroit, New York, and Los Angeles. Black communities built thriving business districts, but they also faced violence: in 1921, a white mob destroyed the Greenwood district of Tulsa, Oklahoma, known as \"Black Wall Street,\" killing an estimated 50 to 300 people and destroying more than 1,000 homes and businesses."
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "Jim Crow",
+        "definition": "Laws and customs that enforced racial segregation and discrimination, especially in the South, from the late 1800s to the 1960s."
+      },
+      {
+        "term": "Segregation",
+        "definition": "The forced separation of people by race."
+      },
+      {
+        "term": "NAACP",
+        "definition": "The National Association for the Advancement of Colored People, founded in 1909."
+      },
+      {
+        "term": "Great Migration",
+        "definition": "The movement of about 6 million Black Southerners to the North, Midwest, and West from about 1910 to 1970."
+      }
+    ],
+    "video": {
+      "scenes": [
+        {
+          "kind": "title",
+          "heading": "Jim Crow and the Great Migration",
+          "narration": "After Reconstruction, a new system of segregation and terror, called Jim Crow, spread across the South."
+        },
+        {
+          "kind": "image",
+          "heading": "Separate but Equal?",
+          "image": "colored_sign",
+          "narration": "In 1896, in Plessy versus Ferguson, the Supreme Court approved segregation as separate but equal. In reality, it was never equal."
+        },
+        {
+          "kind": "image",
+          "heading": "Ida B. Wells",
+          "image": "wells",
+          "narration": "Journalist Ida B. Wells risked her life to expose lynching as racial terror. Her investigations shocked readers across the nation and abroad."
+        },
+        {
+          "kind": "image",
+          "heading": "W. E. B. Du Bois",
+          "image": "dubois",
+          "narration": "Scholar W. E. B. Du Bois demanded full equality. In 1909, he helped found the NAACP, which would fight segregation in the courts for decades."
+        },
+        {
+          "kind": "image",
+          "heading": "The Great Migration",
+          "image": "migration",
+          "narration": "From about 1910 to 1970, some six million Black Southerners moved north and west, seeking jobs and freedom, and reshaped American cities."
+        },
+        {
+          "kind": "image",
+          "heading": "Greenwood, Tulsa, 1921",
+          "image": "tulsa",
+          "narration": "Black communities built thriving districts, like Greenwood in Tulsa. In 1921, a white mob destroyed it, a tragedy long left out of history books."
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "Which Supreme Court case approved segregation under 'separate but equal'?",
+        "choices": [
+          "Brown v. Board of Education",
+          "Plessy v. Ferguson",
+          "Dred Scott v. Sandford",
+          "Marbury v. Madison"
+        ],
+        "answer": 1,
+        "explanation": "Plessy v. Ferguson (1896) upheld segregation until Brown overturned it for schools in 1954."
+      },
+      {
+        "q": "Ida B. Wells is best known for…",
+        "choices": [
+          "Founding Tuskegee Institute",
+          "Investigating and exposing lynching",
+          "Leading the Montgomery Bus Boycott",
+          "Writing The Souls of Black Folk"
+        ],
+        "answer": 1,
+        "explanation": "Her investigative journalism, including Southern Horrors (1892), exposed lynching as terror."
+      },
+      {
+        "q": "In what year was the NAACP founded?",
+        "choices": [
+          "1865",
+          "1896",
+          "1909",
+          "1954"
+        ],
+        "answer": 2,
+        "explanation": "The NAACP was founded in 1909; W. E. B. Du Bois edited its magazine, The Crisis."
+      },
+      {
+        "q": "About how many Black Southerners moved during the Great Migration?",
+        "choices": [
+          "About 600,000",
+          "About 6 million",
+          "About 16 million",
+          "About 60 million"
+        ],
+        "answer": 1,
+        "explanation": "About 6 million people moved between roughly 1910 and 1970."
+      },
+      {
+        "q": "The Greenwood district destroyed in 1921 was in which city?",
+        "choices": [
+          "Chicago",
+          "Atlanta",
+          "Tulsa",
+          "Detroit"
+        ],
+        "answer": 2,
+        "explanation": "The Tulsa Race Massacre destroyed Greenwood, known as 'Black Wall Street.'"
+      }
+    ],
+    "popQuiz": [
+      {
+        "statement": "W. E. B. Du Bois was the first African American to earn a Ph.D. from Harvard.",
+        "answer": true,
+        "explanation": "He earned his Harvard Ph.D. in history in 1895."
+      },
+      {
+        "statement": "Booker T. Washington founded the NAACP.",
+        "answer": false,
+        "explanation": "Washington led Tuskegee Institute. Du Bois was among the NAACP's founders."
+      },
+      {
+        "statement": "Jim Crow laws used poll taxes and literacy tests to block Black voting.",
+        "answer": true,
+        "explanation": "These tools, plus violence, kept most Black Southerners from voting until the 1960s."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Plessy v. Ferguson (1896)",
+        "publisher": "National Archives",
+        "url": "https://www.archives.gov/milestone-documents/plessy-v-ferguson"
+      },
+      {
+        "title": "Ida B. Wells",
+        "publisher": "The Pulitzer Prizes",
+        "url": "https://www.pulitzer.org/winners/ida-b-wells"
+      },
+      {
+        "title": "The Great Migration (1910–1970)",
+        "publisher": "National Archives",
+        "url": "https://www.archives.gov/research/african-americans/migrations/great-migration"
+      },
+      {
+        "title": "Tulsa Race Massacre",
+        "publisher": "Oklahoma Historical Society",
+        "url": "https://www.okhistory.org/publications/enc/entry?entry=TU013"
+      },
+      {
+        "title": "NAACP: A Century in the Fight for Freedom",
+        "publisher": "Library of Congress",
+        "url": "https://www.loc.gov/exhibits/naacp/"
+      }
+    ]
+  },
+  {
+    "id": "harlem",
+    "number": 6,
+    "title": "The Harlem Renaissance",
+    "era": "c. 1918 – 1937",
+    "color": "#6B3FA0",
+    "summary": "In the 1920s and 1930s, Harlem became the capital of a flowering of Black literature, music, art, and pride known as the Harlem Renaissance.",
+    "reading": [
+      {
+        "heading": "The New Negro",
+        "body": "The Great Migration brought Black Southerners to Harlem, in New York City, where they joined immigrants from the Caribbean. There, writers, musicians, artists, and thinkers created a cultural movement celebrating Black life and identity. Philosopher Alain Locke's 1925 anthology The New Negro became a manifesto of the movement."
+      },
+      {
+        "heading": "Writers",
+        "body": "Langston Hughes published \"The Negro Speaks of Rivers\" in 1921 in The Crisis and became one of the era's most famous poets, writing in the rhythms of jazz and blues. Claude McKay, Countee Cullen, Jessie Redmon Fauset, and Nella Larsen were also major voices. Zora Neale Hurston, a writer and anthropologist who collected Black folklore, later published Their Eyes Were Watching God (1937)."
+      },
+      {
+        "heading": "Music",
+        "body": "Jazz and blues were at the heart of the era. Louis Armstrong transformed jazz with his trumpet and singing. Duke Ellington led his orchestra at Harlem's Cotton Club from late 1927 to 1931. Singers like Bessie Smith, the \"Empress of the Blues,\" became stars."
+      },
+      {
+        "heading": "Art and ideas",
+        "body": "Painter Aaron Douglas combined African-inspired designs with modern art. Sculptor Augusta Savage created art and taught young artists. Marcus Garvey's Universal Negro Improvement Association promoted Black pride and Pan-African unity. The Great Depression of the 1930s brought the era to a close, but its influence lasts to this day."
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "Harlem Renaissance",
+        "definition": "A flowering of Black literature, music, art, and thought centered in Harlem in the 1920s and early 1930s."
+      },
+      {
+        "term": "The New Negro",
+        "definition": "A 1925 anthology edited by Alain Locke, and the idea of a proud, self-confident Black identity."
+      },
+      {
+        "term": "Pan-Africanism",
+        "definition": "The idea that people of African descent around the world share common interests and should unite."
+      },
+      {
+        "term": "Jazz",
+        "definition": "An American music created by Black musicians, built on improvisation, blues, and swing rhythms."
+      }
+    ],
+    "video": {
+      "scenes": [
+        {
+          "kind": "title",
+          "heading": "The Harlem Renaissance",
+          "narration": "In the 1920s, a neighborhood in New York City became the capital of a cultural revolution."
+        },
+        {
+          "kind": "image",
+          "heading": "Harlem",
+          "image": "harlem_street",
+          "narration": "Black Americans arriving from the South and the Caribbean made Harlem a center of Black life, where writers, musicians, and artists celebrated Black identity."
+        },
+        {
+          "kind": "image",
+          "heading": "Langston Hughes",
+          "image": "hughes",
+          "narration": "Langston Hughes wrote poems in the rhythms of jazz and blues. In 1921, he published The Negro Speaks of Rivers, which became one of his most famous works."
+        },
+        {
+          "kind": "image",
+          "heading": "Zora Neale Hurston",
+          "image": "hurston",
+          "narration": "Zora Neale Hurston, a writer and anthropologist, collected Black folklore and later wrote the novel Their Eyes Were Watching God."
+        },
+        {
+          "kind": "image",
+          "heading": "Jazz Age",
+          "image": "ellington",
+          "narration": "Jazz filled the clubs. Louis Armstrong reinvented the trumpet solo, and Duke Ellington led his orchestra at the Cotton Club."
+        },
+        {
+          "kind": "fact",
+          "heading": "Legacy",
+          "fact": "\"The New Negro\" — Alain Locke, 1925",
+          "narration": "Alain Locke called it the age of the New Negro: proud, creative, and unafraid. Its art still shapes American culture today."
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "Which New York City neighborhood was the center of the Harlem Renaissance?",
+        "choices": [
+          "Brooklyn",
+          "Harlem",
+          "Greenwich Village",
+          "The Bronx"
+        ],
+        "answer": 1,
+        "explanation": "Harlem, in upper Manhattan, gave the movement its name."
+      },
+      {
+        "q": "Who wrote \"The Negro Speaks of Rivers\"?",
+        "choices": [
+          "Countee Cullen",
+          "Claude McKay",
+          "Langston Hughes",
+          "Alain Locke"
+        ],
+        "answer": 2,
+        "explanation": "Hughes published it in 1921 in the NAACP's magazine, The Crisis."
+      },
+      {
+        "q": "Zora Neale Hurston wrote which novel?",
+        "choices": [
+          "Invisible Man",
+          "Their Eyes Were Watching God",
+          "Native Son",
+          "Beloved"
+        ],
+        "answer": 1,
+        "explanation": "Their Eyes Were Watching God was published in 1937."
+      },
+      {
+        "q": "Who edited the 1925 anthology The New Negro?",
+        "choices": [
+          "Alain Locke",
+          "Marcus Garvey",
+          "W. E. B. Du Bois",
+          "Duke Ellington"
+        ],
+        "answer": 0,
+        "explanation": "Philosopher Alain Locke, the first African American Rhodes Scholar (1907), edited it."
+      },
+      {
+        "q": "Which bandleader led his orchestra at Harlem's Cotton Club from 1927 to 1931?",
+        "choices": [
+          "Duke Ellington",
+          "Miles Davis",
+          "Count Basie",
+          "John Coltrane"
+        ],
+        "answer": 0,
+        "explanation": "Duke Ellington's Cotton Club years helped make him nationally famous."
+      }
+    ],
+    "popQuiz": [
+      {
+        "statement": "Bessie Smith was known as the \"Empress of the Blues.\"",
+        "answer": true,
+        "explanation": "She was one of the best-selling Black recording artists of the 1920s."
+      },
+      {
+        "statement": "The Harlem Renaissance took place mainly in the 1960s.",
+        "answer": false,
+        "explanation": "It flourished mainly in the 1920s and early 1930s."
+      },
+      {
+        "statement": "Marcus Garvey promoted Black pride and Pan-African unity.",
+        "answer": true,
+        "explanation": "His Universal Negro Improvement Association had a large following in the 1920s."
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Harlem Renaissance",
+        "publisher": "Library of Congress",
+        "url": "https://www.loc.gov/classroom-materials/harlem-renaissance/"
+      },
+      {
+        "title": "Langston Hughes",
+        "publisher": "Poetry Foundation",
+        "url": "https://www.poetryfoundation.org/poets/langston-hughes"
+      },
+      {
+        "title": "Zora Neale Hurston",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Zora-Neale-Hurston"
+      },
+      {
+        "title": "A New African American Identity: The Harlem Renaissance",
+        "publisher": "Smithsonian NMAAHC",
+        "url": "https://nmaahc.si.edu/explore/stories/new-african-american-identity-harlem-renaissance"
+      }
+    ]
+  },
+  {
+    "id": "civil-rights",
+    "number": 7,
+    "title": "The Civil Rights Movement",
+    "era": "1954 – 1968",
+    "color": "#B5462F",
+    "summary": "Through courts, boycotts, sit-ins, marches, and voter registration, ordinary people organized to bring down legal segregation.",
+    "reading": [
+      {
+        "heading": "Brown v. Board of Education",
+        "body": "On May 17, 1954, the Supreme Court ruled unanimously in Brown v. Board of Education that segregated public schools were unconstitutional. NAACP lawyer Thurgood Marshall argued the case; in 1967 he became the first Black Supreme Court justice. In 1957, nine Black students known as the Little Rock Nine needed federal troops to protect them as they integrated Central High School in Arkansas."
+      },
+      {
+        "heading": "Montgomery",
+        "body": "On December 1, 1955, Rosa Parks was arrested in Montgomery, Alabama, for refusing to give up her bus seat. (Earlier that year, 15-year-old Claudette Colvin had also been arrested for refusing.) The Montgomery Bus Boycott lasted 381 days, led by the Montgomery Improvement Association and a young minister, Martin Luther King Jr. The Women's Political Council, led by Jo Ann Robinson, called the first one-day boycott. It ended in December 1956, after the Supreme Court upheld a federal court ruling in Browder v. Gayle (a case in which Claudette Colvin was a plaintiff) that bus segregation was unconstitutional."
+      },
+      {
+        "heading": "Students take the lead",
+        "body": "On February 1, 1960, four students from North Carolina A&T sat down at a whites-only Woolworth's lunch counter in Greensboro. Sit-ins spread across the South, and with the guidance of Ella Baker, students founded the Student Nonviolent Coordinating Committee (SNCC). In 1961, Freedom Riders rode buses through the South to challenge segregated bus terminals."
+      },
+      {
+        "heading": "Marches and new laws",
+        "body": "On August 28, 1963, about 250,000 people joined the March on Washington, where King gave his \"I Have a Dream\" speech. The Civil Rights Act of 1964 banned segregation in public places and job discrimination. On March 7, 1965, \"Bloody Sunday,\" Alabama state troopers and a sheriff's posse attacked marchers, including John Lewis, on the Edmund Pettus Bridge in Selma, Alabama. Months later, the Voting Rights Act of 1965 outlawed discriminatory voting practices. Activists like Fannie Lou Hamer risked everything to register voters in Mississippi."
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "Civil rights",
+        "definition": "The rights of citizens to political and social freedom and equal treatment under the law."
+      },
+      {
+        "term": "Boycott",
+        "definition": "Refusing to buy or use something as a form of protest."
+      },
+      {
+        "term": "Sit-in",
+        "definition": "A protest in which people occupy a place, such as a segregated lunch counter, and refuse to leave."
+      },
+      {
+        "term": "Nonviolent direct action",
+        "definition": "A strategy of peaceful protest designed to expose injustice and force change."
+      }
+    ],
+    "video": {
+      "scenes": [
+        {
+          "kind": "title",
+          "heading": "The Civil Rights Movement",
+          "narration": "In the 1950s and 1960s, ordinary people organized an extraordinary movement to bring down legal segregation."
+        },
+        {
+          "kind": "image",
+          "heading": "Brown v. Board, 1954",
+          "image": "brown",
+          "narration": "In 1954, in Brown versus Board of Education, the Supreme Court ruled that segregated public schools were unconstitutional. Thurgood Marshall argued the case."
+        },
+        {
+          "kind": "image",
+          "heading": "Montgomery, 1955",
+          "image": "parks",
+          "narration": "In 1955, Rosa Parks was arrested for refusing to give up her bus seat. The Montgomery Bus Boycott that followed lasted three hundred eighty-one days."
+        },
+        {
+          "kind": "image",
+          "heading": "Greensboro, 1960",
+          "image": "sitin",
+          "narration": "In 1960, four college students sat down at a whites-only lunch counter in Greensboro, North Carolina. Sit-ins quickly spread across the South."
+        },
+        {
+          "kind": "image",
+          "heading": "March on Washington, 1963",
+          "image": "march",
+          "narration": "In 1963, about two hundred fifty thousand people joined the March on Washington, where Martin Luther King Junior shared his dream of equality."
+        },
+        {
+          "kind": "image",
+          "heading": "Selma, 1965",
+          "image": "selma",
+          "narration": "After marchers were beaten on the Edmund Pettus Bridge in Selma, Congress passed the Voting Rights Act of 1965, protecting the right to vote."
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "What did Brown v. Board of Education (1954) decide?",
+        "choices": [
+          "Segregated public schools were unconstitutional",
+          "Buses must be segregated",
+          "Women could serve on juries",
+          "The voting age was lowered to 18"
+        ],
+        "answer": 0,
+        "explanation": "The unanimous decision overturned 'separate but equal' in public education."
+      },
+      {
+        "q": "How long did the Montgomery Bus Boycott last?",
+        "choices": [
+          "1 week",
+          "38 days",
+          "381 days",
+          "3 years"
+        ],
+        "answer": 2,
+        "explanation": "The boycott lasted 381 days, from December 5, 1955, to December 20, 1956."
+      },
+      {
+        "q": "Where did the famous February 1, 1960, lunch-counter sit-in take place?",
+        "choices": [
+          "Birmingham, Alabama",
+          "Greensboro, North Carolina",
+          "Memphis, Tennessee",
+          "Atlanta, Georgia"
+        ],
+        "answer": 1,
+        "explanation": "Four North Carolina A&T students sat in at the Greensboro Woolworth's."
+      },
+      {
+        "q": "What happened on the Edmund Pettus Bridge on March 7, 1965?",
+        "choices": [
+          "The March on Washington",
+          "Bloody Sunday, when troopers attacked voting rights marchers",
+          "The signing of the Civil Rights Act",
+          "The first Freedom Ride"
+        ],
+        "answer": 1,
+        "explanation": "The televised violence in Selma built support for the Voting Rights Act."
+      },
+      {
+        "q": "Who became the first Black Supreme Court justice in 1967?",
+        "choices": [
+          "Thurgood Marshall",
+          "Clarence Thomas",
+          "John Lewis",
+          "Medgar Evers"
+        ],
+        "answer": 0,
+        "explanation": "Marshall had earlier argued Brown v. Board for the NAACP."
+      }
+    ],
+    "popQuiz": [
+      {
+        "statement": "Claudette Colvin refused to give up her bus seat before Rosa Parks did.",
+        "answer": true,
+        "explanation": "Colvin, then 15, was arrested in Montgomery in March 1955."
+      },
+      {
+        "statement": "The Civil Rights Act of 1964 banned segregation in public places.",
+        "answer": true,
+        "explanation": "It also banned employment discrimination based on race, color, religion, sex, or national origin."
+      },
+      {
+        "statement": "SNCC was founded by a group of lawyers in 1940.",
+        "answer": false,
+        "explanation": "SNCC was founded by students in 1960, with guidance from Ella Baker."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Brown v. Board of Education (1954)",
+        "publisher": "National Archives",
+        "url": "https://www.archives.gov/milestone-documents/brown-v-board-of-education"
+      },
+      {
+        "title": "Montgomery Bus Boycott",
+        "publisher": "The Martin Luther King, Jr. Research and Education Institute, Stanford University",
+        "url": "https://kinginstitute.stanford.edu/montgomery-bus-boycott"
+      },
+      {
+        "title": "Greensboro Sit-In",
+        "publisher": "Smithsonian National Museum of American History",
+        "url": "https://www.si.edu/object/greensboro-lunch-counter:nmah_1159229"
+      },
+      {
+        "title": "Civil Rights Act (1964)",
+        "publisher": "National Archives",
+        "url": "https://www.archives.gov/milestone-documents/civil-rights-act"
+      },
+      {
+        "title": "Voting Rights Act (1965)",
+        "publisher": "National Archives",
+        "url": "https://www.archives.gov/milestone-documents/voting-rights-act"
+      }
+    ]
+  },
+  {
+    "id": "black-power",
+    "number": 8,
+    "title": "Black Power, Black Studies, and Beyond",
+    "era": "1965 – today",
+    "color": "#1F6F78",
+    "summary": "The Black Power movement, Black Studies, and new generations of artists and leaders have continued the struggle and reshaped American life.",
+    "reading": [
+      {
+        "heading": "Malcolm X and Black Power",
+        "body": "Malcolm X called for Black self-determination and self-defense. He was assassinated in New York on February 21, 1965. In June 1966, during a march in Mississippi, SNCC leader Stokely Carmichael popularized the call for \"Black Power.\" In October 1966, Huey P. Newton and Bobby Seale founded the Black Panther Party in Oakland, California. Founded as the Black Panther Party for Self-Defense, the group carried out armed patrols to monitor police and, starting in 1969, ran community programs such as free breakfasts for children."
+      },
+      {
+        "heading": "The birth of Black Studies",
+        "body": "Historian Carter G. Woodson started Negro History Week in February 1926; it expanded into Black History Month in 1976, the year President Gerald Ford became the first president to recognize it. In the late 1960s, students demanded that colleges teach Black history and culture. After a student strike at San Francisco State in 1968–1969, the school created the nation's first College of Ethnic Studies, and the nation's first Black Studies department was established there. Today, African American Studies is taught at colleges across the country."
+      },
+      {
+        "heading": "Breaking barriers",
+        "body": "In 1968, Shirley Chisholm became the first Black woman elected to Congress, and in 1972 she ran for the Democratic presidential nomination. In 1993, Toni Morrison became the first Black woman to win the Nobel Prize in Literature. In 2008, Barack Obama was elected the first African American president. Kamala Harris became the first Black woman vice president in 2021, and Ketanji Brown Jackson became the first Black woman Supreme Court justice in 2022."
+      },
+      {
+        "heading": "Culture that changed the world",
+        "body": "Hip-hop was born in the Bronx in the 1970s; DJ Kool Herc's party on August 11, 1973, is often called its birthday. From spirituals and blues to jazz, gospel, soul, and hip-hop, African American culture has shaped music, language, art, and fashion around the world."
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "Black Power",
+        "definition": "A movement emphasizing racial pride, self-determination, and political and economic power for Black communities."
+      },
+      {
+        "term": "Black History Month",
+        "definition": "February's annual celebration of Black history, which grew from Carter G. Woodson's 1926 Negro History Week."
+      },
+      {
+        "term": "Ethnic Studies",
+        "definition": "The study of the history, culture, and experiences of racial and ethnic groups."
+      },
+      {
+        "term": "Self-determination",
+        "definition": "The right of a people to make decisions about their own future."
+      }
+    ],
+    "video": {
+      "scenes": [
+        {
+          "kind": "title",
+          "heading": "Black Power, Black Studies, and Beyond",
+          "narration": "As the civil rights era continued, a new generation called for Black pride, power, and self-determination."
+        },
+        {
+          "kind": "image",
+          "heading": "Malcolm X",
+          "image": "malcolm",
+          "narration": "Malcolm X urged Black Americans to define their own future. After his death in 1965, his autobiography inspired millions."
+        },
+        {
+          "kind": "image",
+          "heading": "Black Power, 1966",
+          "image": "carmichael",
+          "narration": "In 1966, Stokely Carmichael popularized the call for Black Power. That same year, the Black Panther Party was founded in Oakland, California."
+        },
+        {
+          "kind": "image",
+          "heading": "Carter G. Woodson",
+          "image": "woodson",
+          "narration": "Black Studies has deep roots. In 1926, historian Carter G. Woodson created Negro History Week, which grew into Black History Month."
+        },
+        {
+          "kind": "image",
+          "heading": "Shirley Chisholm",
+          "image": "chisholm",
+          "narration": "In 1968, Shirley Chisholm became the first Black woman elected to Congress. Four years later, she ran for the Democratic presidential nomination."
+        },
+        {
+          "kind": "image",
+          "heading": "A Living History",
+          "image": "obama",
+          "narration": "In 2008, Barack Obama was elected the first African American president. African American history is still being written, and you are part of it."
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "q": "Who popularized the call for 'Black Power' in 1966?",
+        "choices": [
+          "Malcolm X",
+          "Stokely Carmichael",
+          "Thurgood Marshall",
+          "Jesse Jackson"
+        ],
+        "answer": 1,
+        "explanation": "Carmichael used the phrase during the 1966 March Against Fear in Mississippi."
+      },
+      {
+        "q": "Where was the Black Panther Party founded in 1966?",
+        "choices": [
+          "Chicago, Illinois",
+          "Oakland, California",
+          "Harlem, New York",
+          "Detroit, Michigan"
+        ],
+        "answer": 1,
+        "explanation": "Huey P. Newton and Bobby Seale founded it in Oakland."
+      },
+      {
+        "q": "Black History Month grew out of what earlier observance?",
+        "choices": [
+          "Juneteenth",
+          "Negro History Week",
+          "Kwanzaa",
+          "Emancipation Day"
+        ],
+        "answer": 1,
+        "explanation": "Carter G. Woodson launched Negro History Week in February 1926."
+      },
+      {
+        "q": "Who was the first Black woman elected to Congress?",
+        "choices": [
+          "Barbara Jordan",
+          "Shirley Chisholm",
+          "Fannie Lou Hamer",
+          "Maxine Waters"
+        ],
+        "answer": 1,
+        "explanation": "Chisholm was elected from New York in 1968."
+      },
+      {
+        "q": "Who was the first Black woman to win the Nobel Prize in Literature?",
+        "choices": [
+          "Maya Angelou",
+          "Alice Walker",
+          "Toni Morrison",
+          "Zora Neale Hurston"
+        ],
+        "answer": 2,
+        "explanation": "Toni Morrison won the Nobel Prize in Literature in 1993."
+      }
+    ],
+    "popQuiz": [
+      {
+        "statement": "Ketanji Brown Jackson became the first Black woman on the U.S. Supreme Court in 2022.",
+        "answer": true,
+        "explanation": "She was confirmed in April 2022 and sworn in that June."
+      },
+      {
+        "statement": "The first College of Ethnic Studies was created at San Francisco State after student strikes.",
+        "answer": true,
+        "explanation": "The 1968–69 strike led to the College of Ethnic Studies in 1969."
+      },
+      {
+        "statement": "Hip-hop began in Los Angeles in the 1990s.",
+        "answer": false,
+        "explanation": "Hip-hop was born in the Bronx, New York, in the 1970s."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Black Power",
+        "publisher": "National Archives",
+        "url": "https://www.archives.gov/research/african-americans/black-power"
+      },
+      {
+        "title": "The Origins of Black History Month",
+        "publisher": "Association for the Study of African American Life and History (ASALH)",
+        "url": "https://asalh.org/about-us/origins-of-black-history-month/"
+      },
+      {
+        "title": "Shirley Anita Chisholm",
+        "publisher": "U.S. House of Representatives: History, Art & Archives",
+        "url": "https://history.house.gov/People/Listing/C/CHISHOLM,-Shirley-Anita-(C000371)/"
+      },
+      {
+        "title": "Toni Morrison – Facts",
+        "publisher": "NobelPrize.org",
+        "url": "https://www.nobelprize.org/prizes/literature/1993/morrison/facts/"
+      },
+      {
+        "title": "The 1968 Student Strike and Africana Studies History",
+        "publisher": "San Francisco State University",
+        "url": "https://africana.sfsu.edu/history"
+      }
+    ]
+  }
+]

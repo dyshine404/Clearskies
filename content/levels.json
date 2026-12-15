@@ -1,0 +1,874 @@
+{
+  "kingdoms": {
+    "explorer": {
+      "reading": [
+        {
+          "heading": "Long ago in Africa",
+          "body": "The story of African Americans starts in Africa. Long ago, West Africa had big, rich kingdoms. Three of them were called Ghana, Mali, and Songhai."
+        },
+        {
+          "heading": "Gold and salt",
+          "body": "People traded gold for salt. Camels carried the goods across the huge Sahara Desert. This trade made the kingdoms rich."
+        },
+        {
+          "heading": "A king named Mansa Musa",
+          "body": "Mansa Musa was a famous king of Mali. In 1324, he took a long trip to the city of Mecca. He brought lots of gold with him and gave much of it away."
+        },
+        {
+          "heading": "Storytellers and books",
+          "body": "Griots were storytellers and musicians. They remembered history and shared it with songs and stories. The city of Timbuktu was full of teachers and handwritten books."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What did camels carry across the desert to trade for gold?",
+          "choices": [
+            "Snow",
+            "Toys",
+            "Salt"
+          ],
+          "answer": 2,
+          "explanation": "Gold was traded for salt. Camels carried the goods across the Sahara Desert."
+        },
+        {
+          "q": "Who was a famous king of Mali?",
+          "choices": [
+            "Mansa Musa",
+            "Abraham Lincoln",
+            "George Washington"
+          ],
+          "answer": 0,
+          "explanation": "Mansa Musa was a famous king of Mali. He took a long trip to Mecca in 1324."
+        },
+        {
+          "q": "What does a griot do?",
+          "choices": [
+            "Grows cotton",
+            "Tells stories and history",
+            "Builds ships"
+          ],
+          "answer": 1,
+          "explanation": "Griots are storytellers and musicians who remember and share history."
+        }
+      ],
+      "popQuiz": [
+        {
+          "statement": "Mali was a kingdom in Africa.",
+          "answer": true,
+          "explanation": "Mali was a big, rich kingdom in West Africa."
+        },
+        {
+          "statement": "A griot is a kind of camel.",
+          "answer": false,
+          "explanation": "A griot is a storyteller and musician who shares history."
+        }
+      ]
+    },
+    "trailblazer": {
+      "reading": [
+        {
+          "heading": "Kingdoms of gold",
+          "body": "More than a thousand years ago, the Ghana Empire grew rich in West Africa. It was in parts of today's Mauritania and Mali, not where the country of Ghana is now. Ghana controlled trade across the Sahara Desert. Gold from the south was traded for salt, and camel caravans carried the goods."
+        },
+        {
+          "heading": "Sundiata and Mali",
+          "body": "Around 1235, Sundiata Keita founded the Mali Empire. Griots still tell his story, called the Epic of Sundiata. Griots are West African historians, storytellers, and musicians who keep history alive with spoken words and songs."
+        },
+        {
+          "heading": "Mansa Musa",
+          "body": "Mansa Musa ruled Mali in the early 1300s. In 1324, he traveled to Mecca with a huge caravan. Writers in Cairo later reported that he spent and gave away so much gold that its value there fell."
+        },
+        {
+          "heading": "Timbuktu and Songhai",
+          "body": "Timbuktu became a center of learning, with mosques, teachers, and libraries of handwritten books called manuscripts. Later, the Songhai Empire became one of the largest empires in African history. A Moroccan army defeated Songhai at the Battle of Tondibi in 1591."
+        }
+      ]
+    },
+    "scholarQuiz": [
+      {
+        "q": "Why should historians be careful with the story that Mansa Musa's gold lowered prices in Cairo?",
+        "choices": [
+          "The main account, by al-Umari, was written about twelve years later from what others told him",
+          "Mansa Musa never traveled to Cairo",
+          "Gold had no value in Egypt",
+          "The story was invented in the 1900s"
+        ],
+        "answer": 0,
+        "explanation": "Al-Umari was not an eyewitness. He wrote about twelve years later, drawing on people in Cairo who had met Musa."
+      },
+      {
+        "q": "What event led to the collapse of the Songhai Empire?",
+        "choices": [
+          "Mansa Musa's pilgrimage to Mecca",
+          "A Moroccan army's victory at the Battle of Tondibi in 1591",
+          "The founding of the Mali Empire",
+          "The naming of modern Ghana in 1957"
+        ],
+        "answer": 1,
+        "explanation": "A Moroccan army defeated Songhai at the Battle of Tondibi in 1591."
+      }
+    ]
+  },
+  "middle-passage": {
+    "explorer": {
+      "reading": [
+        {
+          "heading": "Taken from home",
+          "body": "A long time ago, millions of people in Africa were taken from their homes. They were forced onto ships and carried across the ocean. This was wrong and very sad."
+        },
+        {
+          "heading": "What slavery was",
+          "body": "The people were enslaved. That means they were forced to work without pay, and they were not free to leave. Slavery was unfair and cruel."
+        },
+        {
+          "heading": "The year 1619",
+          "body": "In 1619, a ship brought about 20 Africans to Virginia. They are the first Africans written about in the records of English Virginia."
+        },
+        {
+          "heading": "Africatown",
+          "body": "The last known slave ship to reach the United States was called the Clotilda. It came in 1860. Later, the people from that ship built their own town in Alabama. It is called Africatown."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Where were the people taken from?",
+          "choices": [
+            "Africa",
+            "Antarctica",
+            "Australia"
+          ],
+          "answer": 0,
+          "explanation": "Millions of people were taken from their homes in Africa."
+        },
+        {
+          "q": "What does \"enslaved\" mean?",
+          "choices": [
+            "Going on a vacation",
+            "Forced to work without pay and not free to leave",
+            "Going to school"
+          ],
+          "answer": 1,
+          "explanation": "Enslaved people were forced to work without pay and were not free."
+        },
+        {
+          "q": "What town did the people from the Clotilda build?",
+          "choices": [
+            "Jamestown",
+            "Harlem",
+            "Africatown"
+          ],
+          "answer": 2,
+          "explanation": "They built Africatown, in Alabama."
+        }
+      ],
+      "popQuiz": [
+        {
+          "statement": "Enslaved people were free to leave whenever they wanted.",
+          "answer": false,
+          "explanation": "Enslaved people were not free. That is why slavery was so wrong."
+        },
+        {
+          "statement": "The first recorded Africans in English Virginia arrived in 1619.",
+          "answer": true,
+          "explanation": "A ship brought about 20 Africans to Virginia in 1619."
+        }
+      ]
+    },
+    "trailblazer": {
+      "reading": [
+        {
+          "heading": "The transatlantic slave trade",
+          "body": "From the 1500s to the 1860s, about 12.5 million Africans were forced onto ships headed to the Americas. About 10.7 million survived the voyage, which is called the Middle Passage. Most were taken to Brazil and the Caribbean."
+        },
+        {
+          "heading": "1619 in Virginia",
+          "body": "In late August 1619, a ship called the White Lion arrived at Point Comfort, Virginia. It carried about 20 Africans who had been captured in Angola. They are the first recorded Africans in English Virginia. Africans had already been in other parts of North America, such as Spanish Florida."
+        },
+        {
+          "heading": "Slavery becomes law",
+          "body": "Over time, laws made slavery permanent. A Virginia law in 1662 said that the children of enslaved mothers were enslaved too. Slavery was now passed down from mother to child."
+        },
+        {
+          "heading": "The trade ends, but slavery grows",
+          "body": "Congress banned bringing enslaved people into the country starting in 1808. But slavery inside the United States kept growing. By 1860, nearly 4 million people were enslaved. That same year the Clotilda, the last known slave ship to reach the United States, landed in Alabama. Its survivors built a community called Africatown."
+        }
+      ]
+    },
+    "scholarQuiz": [
+      {
+        "q": "How did Virginia's 1662 law help turn slavery into a permanent, inherited system?",
+        "choices": [
+          "It banned the slave trade",
+          "It freed enslaved people after seven years",
+          "It made a child's status follow the mother's, so children of enslaved women were born enslaved",
+          "It gave enslaved people the right to vote"
+        ],
+        "answer": 2,
+        "explanation": "Because status followed the mother, slavery passed from one generation to the next."
+      },
+      {
+        "q": "Why do historians call the 1619 arrivals the first recorded Africans in English Virginia, and not the first Africans in North America?",
+        "choices": [
+          "Africans had already been in other parts of North America, including Spanish Florida, in the 1500s",
+          "No Africans reached North America until 1700",
+          "The 1619 ship actually landed in Florida",
+          "All records from 1619 were lost"
+        ],
+        "answer": 0,
+        "explanation": "Africans were in Spanish Florida and other places in the 1500s, well before 1619."
+      }
+    ]
+  },
+  "resistance": {
+    "explorer": {
+      "reading": [
+        {
+          "heading": "People fought for freedom",
+          "body": "Enslaved people wanted to be free. They found many ways to resist, which means to fight back. Some learned to read in secret. Some ran away to freedom."
+        },
+        {
+          "heading": "Harriet Tubman",
+          "body": "Harriet Tubman escaped from slavery in 1849. Then she went back about 13 times to help about 70 other people escape. She was very brave."
+        },
+        {
+          "heading": "The Underground Railroad",
+          "body": "The Underground Railroad was not a real train! It was a secret group of people and safe houses. They helped people escape to freedom."
+        },
+        {
+          "heading": "Frederick Douglass",
+          "body": "Frederick Douglass escaped from slavery too. He wrote a book about his life and started a newspaper called The North Star. He spoke out against slavery."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What was the Underground Railroad?",
+          "choices": [
+            "A real train under the ground",
+            "Secret helpers and safe houses",
+            "A subway in New York City"
+          ],
+          "answer": 1,
+          "explanation": "It was a secret group of people and safe houses that helped people escape."
+        },
+        {
+          "q": "Who went back about 13 times to help people escape?",
+          "choices": [
+            "Harriet Tubman",
+            "Betsy Ross",
+            "Rosa Parks"
+          ],
+          "answer": 0,
+          "explanation": "Harriet Tubman helped about 70 people escape to freedom."
+        },
+        {
+          "q": "What was Frederick Douglass's newspaper called?",
+          "choices": [
+            "The Daily Moon",
+            "The Sun Times",
+            "The North Star"
+          ],
+          "answer": 2,
+          "explanation": "Frederick Douglass started a newspaper called The North Star."
+        }
+      ],
+      "popQuiz": [
+        {
+          "statement": "The Underground Railroad was a real train.",
+          "answer": false,
+          "explanation": "It was a secret group of people and safe houses, not a train."
+        },
+        {
+          "statement": "Frederick Douglass escaped from slavery.",
+          "answer": true,
+          "explanation": "He escaped, wrote a book about his life, and spoke out against slavery."
+        }
+      ]
+    },
+    "trailblazer": {
+      "reading": [
+        {
+          "heading": "Many ways to resist",
+          "body": "Enslaved people resisted in many ways. They worked slowly, learned to read in secret, kept African traditions alive, and ran away. Some organized revolts. The Stono Rebellion in South Carolina in 1739 was the largest slave revolt in the British mainland colonies. In 1831, Nat Turner led a revolt in Virginia."
+        },
+        {
+          "heading": "Powerful voices",
+          "body": "In 1773, Phillis Wheatley became the first African American to publish a book of poetry. Frederick Douglass escaped slavery in 1838, published the story of his life in 1845, and started a newspaper called The North Star in 1847. Sojourner Truth freed herself in 1826 and spoke out against slavery and for women's rights."
+        },
+        {
+          "heading": "The Underground Railroad",
+          "body": "The Underground Railroad was not a real railroad. It was a secret network of people, routes, and safe houses. Harriet Tubman escaped in 1849. She returned about 13 times and guided about 70 people to freedom. The story that she rescued 300 people is a myth. During the Civil War, she helped lead the Combahee River Raid, which freed more than 700 people."
+        },
+        {
+          "heading": "A divided nation",
+          "body": "The Fugitive Slave Act of 1850 forced people in free states to help capture freedom seekers. In 1857, in the Dred Scott case, the Supreme Court ruled that Black Americans could not be citizens. Events like these pushed the country toward civil war."
+        }
+      ]
+    },
+    "scholarQuiz": [
+      {
+        "q": "After Nat Turner's 1831 revolt, how did Virginia and other Southern states respond?",
+        "choices": [
+          "They abolished slavery",
+          "They passed harsher laws restricting Black people's gatherings, preaching, and education",
+          "They granted citizenship to free Black people",
+          "They closed all slave markets"
+        ],
+        "answer": 1,
+        "explanation": "Southern states tightened their laws, and some made it a crime to teach enslaved people to read or write."
+      },
+      {
+        "q": "Besides denying citizenship to Black Americans, what else did the Dred Scott decision declare?",
+        "choices": [
+          "The slave trade from Africa could resume",
+          "Enslaved people could sue in any federal court",
+          "The Fugitive Slave Act was unconstitutional",
+          "Congress could not ban slavery in the territories"
+        ],
+        "answer": 3,
+        "explanation": "The Court ruled that Congress could not ban slavery in the territories. The decision is now considered one of the Court's worst."
+      }
+    ]
+  },
+  "reconstruction": {
+    "explorer": {
+      "reading": [
+        {
+          "heading": "A war about freedom",
+          "body": "The Civil War was a big war in the United States. In 1863, President Abraham Lincoln signed an important paper. It was called the Emancipation Proclamation. It said that enslaved people in the Confederate states were free. Those were the states fighting against the United States."
+        },
+        {
+          "heading": "Black soldiers",
+          "body": "About 180,000 Black men served as soldiers in the Union Army, the army of the United States. They fought for freedom."
+        },
+        {
+          "heading": "Juneteenth",
+          "body": "On June 19, 1865, a general came to Galveston, Texas. He announced that all enslaved people in Texas were free. We celebrate that day as a holiday called Juneteenth."
+        },
+        {
+          "heading": "Building new lives",
+          "body": "After the war, slavery was ended. Freed people built schools and churches. Families found each other again. In 1870, Hiram Revels became the first Black United States senator. A senator helps make the laws for the whole country."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What do we celebrate on Juneteenth?",
+          "choices": [
+            "The first airplane",
+            "Freedom being announced in Texas",
+            "The first trip to the moon"
+          ],
+          "answer": 1,
+          "explanation": "On June 19, 1865, freedom was announced to enslaved people in Galveston, Texas."
+        },
+        {
+          "q": "Which president made the Emancipation Proclamation?",
+          "choices": [
+            "Abraham Lincoln",
+            "George Washington",
+            "Barack Obama"
+          ],
+          "answer": 0,
+          "explanation": "President Abraham Lincoln's Emancipation Proclamation took effect on January 1, 1863."
+        },
+        {
+          "q": "What did freed people build after the war?",
+          "choices": [
+            "Pyramids",
+            "Castles",
+            "Schools and churches"
+          ],
+          "answer": 2,
+          "explanation": "Freed people built schools and churches and brought their families back together."
+        }
+      ],
+      "popQuiz": [
+        {
+          "statement": "No Black soldiers served in the Civil War.",
+          "answer": false,
+          "explanation": "About 180,000 Black men served in the Union Army."
+        },
+        {
+          "statement": "Juneteenth is on June 19.",
+          "answer": true,
+          "explanation": "Juneteenth remembers June 19, 1865."
+        }
+      ]
+    },
+    "trailblazer": {
+      "reading": [
+        {
+          "heading": "The Emancipation Proclamation",
+          "body": "President Abraham Lincoln's Emancipation Proclamation took effect on January 1, 1863. It declared enslaved people in Confederate-held areas free. It did not apply to the border states that stayed in the Union. It made ending slavery a goal of the war."
+        },
+        {
+          "heading": "Fighting for freedom",
+          "body": "About 180,000 Black men served in the Union Army. That was about one of every ten soldiers. About 19,000 more served in the Navy. The 54th Massachusetts Infantry became famous for its attack on Fort Wagner in 1863."
+        },
+        {
+          "heading": "Juneteenth and three amendments",
+          "body": "On June 19, 1865, General Gordon Granger announced in Galveston, Texas, that all enslaved people in Texas were free. We celebrate that day as Juneteenth. It became a national (federal) holiday in 2021. Three changes to the Constitution followed. The 13th Amendment ended slavery, except as punishment for a crime. The 14th guaranteed citizenship and equal protection. The 15th said the right to vote could not be denied because of race."
+        },
+        {
+          "heading": "Reconstruction",
+          "body": "Freed people built schools and churches, with help from the Freedmen's Bureau. Colleges such as Fisk and Howard were founded. In 1870, Hiram Revels became the first Black United States senator. But violent groups such as the Ku Klux Klan attacked these gains. In 1877, the last federal troops protecting Reconstruction governments were withdrawn, and Reconstruction ended."
+        }
+      ]
+    },
+    "scholarQuiz": [
+      {
+        "q": "Why didn't the Emancipation Proclamation free enslaved people in the border states?",
+        "choices": [
+          "The border states had no enslaved people",
+          "It applied only to Confederate-held areas, and the border states had stayed in the Union",
+          "Lincoln never signed it",
+          "Congress voted to block it"
+        ],
+        "answer": 1,
+        "explanation": "The Proclamation covered Confederate-held areas only. The 13th Amendment later ended slavery nationwide."
+      },
+      {
+        "q": "Which amendment guaranteed citizenship and equal protection of the laws?",
+        "choices": [
+          "The 13th Amendment",
+          "The 15th Amendment",
+          "The 14th Amendment",
+          "The 19th Amendment"
+        ],
+        "answer": 2,
+        "explanation": "The 14th Amendment (1868) guaranteed citizenship and equal protection."
+      }
+    ]
+  },
+  "jim-crow": {
+    "explorer": {
+      "reading": [
+        {
+          "heading": "Unfair rules",
+          "body": "After slavery ended, some states made unfair rules called Jim Crow laws. These laws kept Black people and white people apart. This is called segregation. Black people had to use separate schools and trains, and they were not treated equally."
+        },
+        {
+          "heading": "Brave voices",
+          "body": "Ida B. Wells was a newspaper writer. She told the truth about violence against Black people, even when it was dangerous. W. E. B. Du Bois was a teacher and writer who said Black people should have equal rights. In 1909, he helped start a group called the NAACP. It works for fair treatment for Black people."
+        },
+        {
+          "heading": "The Great Migration",
+          "body": "About six million Black people moved away from the South. They moved to cities in the North and West. They wanted better jobs and a fairer life. This big move is called the Great Migration."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What does segregation mean?",
+          "choices": [
+            "Keeping people apart because of race",
+            "Sharing everything",
+            "A kind of music"
+          ],
+          "answer": 0,
+          "explanation": "Segregation means keeping people apart because of their race. It was unfair."
+        },
+        {
+          "q": "Who was a brave newspaper writer who told the truth?",
+          "choices": [
+            "Betsy Ross",
+            "Amelia Earhart",
+            "Ida B. Wells"
+          ],
+          "answer": 2,
+          "explanation": "Ida B. Wells told the truth in her writing, even when it was dangerous."
+        },
+        {
+          "q": "Why did many Black families move to the North and West?",
+          "choices": [
+            "To look for gold",
+            "For better jobs and a fairer life",
+            "To find colder weather"
+          ],
+          "answer": 1,
+          "explanation": "About six million people moved for better jobs and a fairer life."
+        }
+      ],
+      "popQuiz": [
+        {
+          "statement": "Jim Crow laws were fair to everyone.",
+          "answer": false,
+          "explanation": "Jim Crow laws were unfair. They kept people apart and did not treat Black people equally."
+        },
+        {
+          "statement": "The NAACP was started in 1909.",
+          "answer": true,
+          "explanation": "W. E. B. Du Bois helped start the NAACP in 1909."
+        }
+      ]
+    },
+    "trailblazer": {
+      "reading": [
+        {
+          "heading": "Jim Crow",
+          "body": "After Reconstruction, Southern states passed Jim Crow laws. These laws segregated schools, trains, restaurants, and more. Poll taxes, literacy tests, and violence kept Black men from voting. In 1896, in Plessy v. Ferguson, the Supreme Court allowed segregation if things were \"separate but equal.\" In real life, they were almost never equal."
+        },
+        {
+          "heading": "Ida B. Wells",
+          "body": "Ida B. Wells was a journalist. She investigated lynchings, the murders of Black people by white mobs. Her 1892 pamphlet Southern Horrors showed that these killings were acts of terror, not justice."
+        },
+        {
+          "heading": "Leaders with different ideas",
+          "body": "Booker T. Washington led the Tuskegee Institute in Alabama, founded in 1881. He urged economic self-help. W. E. B. Du Bois was the first African American to earn a Ph.D. from Harvard, in 1895. He demanded full civil rights right away. In 1909, he helped found the NAACP, which fought segregation in the courts for decades."
+        },
+        {
+          "heading": "The Great Migration",
+          "body": "From about 1910 to 1970, some 6 million Black Southerners moved to cities in the North, Midwest, and West, such as Chicago, Detroit, New York, and Los Angeles. They wanted jobs and wanted to escape Jim Crow. Black communities built thriving business districts. But in 1921, a white mob destroyed the Greenwood district of Tulsa, Oklahoma, known as \"Black Wall Street.\""
+        }
+      ]
+    },
+    "scholarQuiz": [
+      {
+        "q": "How did the ideas of Booker T. Washington and W. E. B. Du Bois differ?",
+        "choices": [
+          "Washington urged economic self-help, while Du Bois demanded full civil rights right away",
+          "Du Bois urged economic self-help, while Washington demanded full civil rights right away",
+          "Both opposed education for Black Americans",
+          "Both led the NAACP together"
+        ],
+        "answer": 0,
+        "explanation": "Washington, who led Tuskegee, stressed economic self-help. Du Bois demanded full civil rights now."
+      },
+      {
+        "q": "What did Ida B. Wells's pamphlet Southern Horrors (1892) show about lynchings?",
+        "choices": [
+          "They were rare accidents",
+          "They happened only in the North",
+          "They were legal trials",
+          "They were acts of terror, not justice"
+        ],
+        "answer": 3,
+        "explanation": "Wells's investigations showed that lynchings were acts of racial terror."
+      }
+    ]
+  },
+  "harlem": {
+    "explorer": {
+      "reading": [
+        {
+          "heading": "A special neighborhood",
+          "body": "Harlem is a neighborhood in New York City. In the 1920s, many Black writers, musicians, and artists lived there. They made wonderful art about Black life. We call this time the Harlem Renaissance. Renaissance is a big word for a time of exciting new art and ideas."
+        },
+        {
+          "heading": "Poems and stories",
+          "body": "Langston Hughes wrote poems that sounded like jazz and blues music. Zora Neale Hurston collected old stories called folklore, and she wrote books too."
+        },
+        {
+          "heading": "Jazz music",
+          "body": "Jazz music filled the clubs. Louis Armstrong played the trumpet and sang. Duke Ellington led his band at a place called the Cotton Club."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Where is Harlem?",
+          "choices": [
+            "Paris",
+            "New York City",
+            "Texas"
+          ],
+          "answer": 1,
+          "explanation": "Harlem is a neighborhood in New York City."
+        },
+        {
+          "q": "Who wrote poems that sounded like jazz and blues?",
+          "choices": [
+            "Langston Hughes",
+            "Mansa Musa",
+            "Abraham Lincoln"
+          ],
+          "answer": 0,
+          "explanation": "Langston Hughes wrote poems in the rhythms of jazz and blues."
+        },
+        {
+          "q": "What instrument did Louis Armstrong play?",
+          "choices": [
+            "Harp",
+            "Drums",
+            "Trumpet"
+          ],
+          "answer": 2,
+          "explanation": "Louis Armstrong played the trumpet and sang."
+        }
+      ],
+      "popQuiz": [
+        {
+          "statement": "Harlem is in California.",
+          "answer": false,
+          "explanation": "Harlem is a neighborhood in New York City."
+        },
+        {
+          "statement": "Louis Armstrong played the trumpet.",
+          "answer": true,
+          "explanation": "Louis Armstrong was a famous jazz trumpet player and singer."
+        }
+      ]
+    },
+    "trailblazer": {
+      "reading": [
+        {
+          "heading": "The New Negro",
+          "body": "The Great Migration brought Black Southerners to Harlem, in New York City, where they joined immigrants from the Caribbean. In the 1920s and early 1930s, writers, musicians, and artists there created a movement that celebrated Black life. It is called the Harlem Renaissance. Alain Locke's 1925 book The New Negro shared the movement's ideas."
+        },
+        {
+          "heading": "Writers",
+          "body": "Langston Hughes published his poem \"The Negro Speaks of Rivers\" in 1921. He wrote in the rhythms of jazz and blues. Zora Neale Hurston collected Black folklore and later wrote the novel Their Eyes Were Watching God. Claude McKay and Countee Cullen were important poets too."
+        },
+        {
+          "heading": "Music",
+          "body": "Jazz and blues were at the heart of the era. Louis Armstrong changed jazz with his trumpet and his singing. Duke Ellington led his orchestra at Harlem's Cotton Club from 1927 to 1931. Bessie Smith was called the \"Empress of the Blues.\""
+        },
+        {
+          "heading": "Art and ideas",
+          "body": "Painter Aaron Douglas mixed African-inspired designs with modern art. Sculptor Augusta Savage made art and taught young artists. Marcus Garvey promoted Black pride and Pan-African unity, the idea that people of African descent everywhere should stand together. The Great Depression of the 1930s brought the era to a close, but its influence lasts to this day."
+        }
+      ]
+    },
+    "scholarQuiz": [
+      {
+        "q": "What brought the Harlem Renaissance to a close?",
+        "choices": [
+          "World War I",
+          "The Great Depression of the 1930s",
+          "The Civil War",
+          "The Montgomery Bus Boycott"
+        ],
+        "answer": 1,
+        "explanation": "The Great Depression of the 1930s brought the era to a close, though its influence lasted."
+      },
+      {
+        "q": "Alain Locke's 1925 anthology The New Negro became a manifesto of the Harlem Renaissance. What did the movement celebrate?",
+        "choices": [
+          "A plan to move to Africa",
+          "A new political party",
+          "Black life and identity",
+          "The end of the Great Migration"
+        ],
+        "answer": 2,
+        "explanation": "Writers, musicians, and artists created a movement celebrating Black life and identity. Locke's anthology became its manifesto."
+      }
+    ]
+  },
+  "civil-rights": {
+    "explorer": {
+      "reading": [
+        {
+          "heading": "Working together for fairness",
+          "body": "In the 1950s and 1960s, many people worked together to end segregation. Segregation means keeping people apart because of their race. This work is called the Civil Rights Movement."
+        },
+        {
+          "heading": "Schools for everyone",
+          "body": "The Supreme Court is the highest court in the country. In 1954, it said schools could not keep Black children and white children apart."
+        },
+        {
+          "heading": "Rosa Parks",
+          "body": "In 1955, in Montgomery, Alabama, Rosa Parks would not give up her seat on a bus. She was arrested. Then Black people in Montgomery stopped riding the buses for 381 days. This was called a boycott. In the end, the unfair bus rule was ended."
+        },
+        {
+          "heading": "Dr. King's dream",
+          "body": "In 1963, about 250,000 people marched in Washington. Dr. Martin Luther King Jr. gave a famous speech called \"I Have a Dream.\""
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What did Rosa Parks refuse to do?",
+          "choices": [
+            "Give up her bus seat",
+            "Go to school",
+            "Sing a song"
+          ],
+          "answer": 0,
+          "explanation": "Rosa Parks would not give up her seat on a bus in Montgomery, Alabama."
+        },
+        {
+          "q": "Who gave the \"I Have a Dream\" speech?",
+          "choices": [
+            "Abraham Lincoln",
+            "Langston Hughes",
+            "Dr. Martin Luther King Jr."
+          ],
+          "answer": 2,
+          "explanation": "Dr. King gave the speech at the March on Washington in 1963."
+        },
+        {
+          "q": "What is a boycott?",
+          "choices": [
+            "A kind of bus",
+            "Refusing to use something as a protest",
+            "A school for boys"
+          ],
+          "answer": 1,
+          "explanation": "In a boycott, people refuse to buy or use something to protest."
+        }
+      ],
+      "popQuiz": [
+        {
+          "statement": "Dr. King gave his \"I Have a Dream\" speech in 1963.",
+          "answer": true,
+          "explanation": "He gave it at the March on Washington in 1963."
+        },
+        {
+          "statement": "The Montgomery Bus Boycott lasted only one day.",
+          "answer": false,
+          "explanation": "It lasted 381 days. That is more than a year!"
+        }
+      ]
+    },
+    "trailblazer": {
+      "reading": [
+        {
+          "heading": "Brown v. Board of Education",
+          "body": "On May 17, 1954, the Supreme Court ruled that segregated public schools were unconstitutional, meaning they broke the rules of the Constitution. Every justice agreed. Lawyer Thurgood Marshall argued the case. In 1967, he became the first Black Supreme Court justice. In 1957, nine Black students called the Little Rock Nine needed federal troops to protect them as they became the first Black students at a high school in Arkansas."
+        },
+        {
+          "heading": "Montgomery",
+          "body": "On December 1, 1955, Rosa Parks was arrested in Montgomery, Alabama, for refusing to give up her bus seat. Earlier that year, 15-year-old Claudette Colvin had been arrested for the same thing. The Montgomery Bus Boycott lasted 381 days. A young minister named Martin Luther King Jr. helped lead it. It ended after the Supreme Court upheld a ruling that bus segregation was unconstitutional."
+        },
+        {
+          "heading": "Students take the lead",
+          "body": "On February 1, 1960, four college students sat down at a whites-only lunch counter in Greensboro, North Carolina. Sit-ins spread across the South. With guidance from Ella Baker, students founded the Student Nonviolent Coordinating Committee (SNCC). In 1961, Freedom Riders rode buses through the South to challenge segregated bus terminals."
+        },
+        {
+          "heading": "Marches and new laws",
+          "body": "On August 28, 1963, about 250,000 people joined the March on Washington, where King gave his \"I Have a Dream\" speech. The Civil Rights Act of 1964 banned segregation in public places and job discrimination. On March 7, 1965, state troopers attacked people marching for voting rights, including John Lewis, on the Edmund Pettus Bridge in Selma, Alabama. The day became known as \"Bloody Sunday.\" Months later, the Voting Rights Act of 1965 outlawed unfair voting practices."
+        }
+      ]
+    },
+    "scholarQuiz": [
+      {
+        "q": "Which court case ended bus segregation in Montgomery?",
+        "choices": [
+          "Plessy v. Ferguson",
+          "Dred Scott v. Sandford",
+          "Brown v. Board of Education",
+          "Browder v. Gayle"
+        ],
+        "answer": 3,
+        "explanation": "The Supreme Court upheld the federal court ruling in Browder v. Gayle. Claudette Colvin was one of the plaintiffs."
+      },
+      {
+        "q": "Which law was passed months after Bloody Sunday in Selma?",
+        "choices": [
+          "The Voting Rights Act of 1965",
+          "The Civil Rights Act of 1964",
+          "The 15th Amendment",
+          "The Fugitive Slave Act"
+        ],
+        "answer": 0,
+        "explanation": "The attack on the marchers built support for the Voting Rights Act, which outlawed discriminatory voting practices."
+      }
+    ]
+  },
+  "black-power": {
+    "explorer": {
+      "reading": [
+        {
+          "heading": "Proud and strong",
+          "body": "In the 1960s, many Black Americans talked about Black pride and Black Power. That means being proud of who you are and making choices for your own community."
+        },
+        {
+          "heading": "Black History Month",
+          "body": "A historian named Carter G. Woodson started Negro History Week in 1926. It grew into Black History Month. We celebrate it every February."
+        },
+        {
+          "heading": "Famous firsts",
+          "body": "In 1968, Shirley Chisholm became the first Black woman elected to Congress, the group that makes the country's laws. In 2008, Barack Obama was elected the first African American president."
+        },
+        {
+          "heading": "New music",
+          "body": "Hip-hop music started in the Bronx, in New York City, in the 1970s. Today people all over the world listen to it."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Who started Negro History Week?",
+          "choices": [
+            "Abraham Lincoln",
+            "Carter G. Woodson",
+            "Duke Ellington"
+          ],
+          "answer": 1,
+          "explanation": "Carter G. Woodson started it in 1926. It grew into Black History Month."
+        },
+        {
+          "q": "When do we celebrate Black History Month?",
+          "choices": [
+            "October",
+            "July",
+            "February"
+          ],
+          "answer": 2,
+          "explanation": "Black History Month is celebrated every February."
+        },
+        {
+          "q": "Who was the first African American president?",
+          "choices": [
+            "Barack Obama",
+            "Frederick Douglass",
+            "Dr. Martin Luther King Jr."
+          ],
+          "answer": 0,
+          "explanation": "Barack Obama was elected president in 2008."
+        }
+      ],
+      "popQuiz": [
+        {
+          "statement": "Barack Obama was elected president in 1908.",
+          "answer": false,
+          "explanation": "He was elected in 2008."
+        },
+        {
+          "statement": "Black History Month is in February.",
+          "answer": true,
+          "explanation": "We celebrate Black History Month every February."
+        }
+      ]
+    },
+    "trailblazer": {
+      "reading": [
+        {
+          "heading": "Malcolm X and Black Power",
+          "body": "Malcolm X called for Black self-determination, which means a people making decisions about their own future. He was assassinated (killed) in 1965. In 1966, Stokely Carmichael made the call for \"Black Power\" popular. That same year, Huey P. Newton and Bobby Seale founded the Black Panther Party in Oakland, California. The party patrolled neighborhoods to watch how police treated Black residents, and it ran community programs such as free breakfasts for children."
+        },
+        {
+          "heading": "The birth of Black Studies",
+          "body": "Historian Carter G. Woodson started Negro History Week in 1926. In 1976, it expanded into Black History Month. In the late 1960s, students demanded that colleges teach Black history and culture. After a student strike at San Francisco State in 1968 and 1969, the school created the nation's first College of Ethnic Studies."
+        },
+        {
+          "heading": "Breaking barriers",
+          "body": "In 1968, Shirley Chisholm became the first Black woman elected to Congress. In 1972, she ran for the Democratic presidential nomination. In 1993, Toni Morrison became the first Black woman to win the Nobel Prize in Literature. In 2008, Barack Obama was elected the first African American president. Kamala Harris became the first Black woman vice president in 2021, and Ketanji Brown Jackson became the first Black woman Supreme Court justice in 2022."
+        },
+        {
+          "heading": "Culture that changed the world",
+          "body": "Hip-hop was born in the Bronx in the 1970s. From spirituals and blues to jazz, gospel, soul, and hip-hop, African American culture has shaped music, language, art, and fashion around the world."
+        }
+      ]
+    },
+    "scholarQuiz": [
+      {
+        "q": "What led San Francisco State to create the nation's first College of Ethnic Studies?",
+        "choices": [
+          "A Supreme Court order",
+          "A student strike in 1968–1969",
+          "A presidential proclamation",
+          "The March on Washington"
+        ],
+        "answer": 1,
+        "explanation": "Students struck in 1968–1969, demanding that the college teach Black history and culture."
+      },
+      {
+        "q": "Besides armed patrols to monitor police, what did the Black Panther Party run starting in 1969?",
+        "choices": [
+          "A national television network",
+          "The Freedom Rides",
+          "Community programs such as free breakfasts for children",
+          "The Cotton Club"
+        ],
+        "answer": 2,
+        "explanation": "The party ran community programs, including free breakfasts for children, starting in 1969."
+      }
+    ]
+  }
+}

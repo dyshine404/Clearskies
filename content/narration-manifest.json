@@ -1,0 +1,234 @@
+{
+  "kingdoms": {
+    "voice": "af_heart",
+    "scenes": [
+      {
+        "file": "audio/kingdoms/0.wav",
+        "seconds": 9.387
+      },
+      {
+        "file": "audio/kingdoms/1.wav",
+        "seconds": 11.755
+      },
+      {
+        "file": "audio/kingdoms/2.wav",
+        "seconds": 13.099
+      },
+      {
+        "file": "audio/kingdoms/3.wav",
+        "seconds": 14.272
+      },
+      {
+        "file": "audio/kingdoms/4.wav",
+        "seconds": 9.813
+      },
+      {
+        "file": "audio/kingdoms/5.wav",
+        "seconds": 9.088
+      }
+    ]
+  },
+  "middle-passage": {
+    "voice": "am_michael",
+    "scenes": [
+      {
+        "file": "audio/middle-passage/0.wav",
+        "seconds": 7.445
+      },
+      {
+        "file": "audio/middle-passage/1.wav",
+        "seconds": 12.117
+      },
+      {
+        "file": "audio/middle-passage/2.wav",
+        "seconds": 15.488
+      },
+      {
+        "file": "audio/middle-passage/3.wav",
+        "seconds": 12.075
+      },
+      {
+        "file": "audio/middle-passage/4.wav",
+        "seconds": 14.677
+      },
+      {
+        "file": "audio/middle-passage/5.wav",
+        "seconds": 15.04
+      }
+    ]
+  },
+  "resistance": {
+    "voice": "af_heart",
+    "scenes": [
+      {
+        "file": "audio/resistance/0.wav",
+        "seconds": 8.149
+      },
+      {
+        "file": "audio/resistance/1.wav",
+        "seconds": 13.952
+      },
+      {
+        "file": "audio/resistance/2.wav",
+        "seconds": 11.499
+      },
+      {
+        "file": "audio/resistance/3.wav",
+        "seconds": 10.411
+      },
+      {
+        "file": "audio/resistance/4.wav",
+        "seconds": 7.168
+      },
+      {
+        "file": "audio/resistance/5.wav",
+        "seconds": 8.683
+      }
+    ]
+  },
+  "reconstruction": {
+    "voice": "am_michael",
+    "scenes": [
+      {
+        "file": "audio/reconstruction/0.wav",
+        "seconds": 5.952
+      },
+      {
+        "file": "audio/reconstruction/1.wav",
+        "seconds": 16.213
+      },
+      {
+        "file": "audio/reconstruction/2.wav",
+        "seconds": 10.112
+      },
+      {
+        "file": "audio/reconstruction/3.wav",
+        "seconds": 13.995
+      },
+      {
+        "file": "audio/reconstruction/4.wav",
+        "seconds": 14.592
+      },
+      {
+        "file": "audio/reconstruction/5.wav",
+        "seconds": 16.064
+      }
+    ]
+  },
+  "jim-crow": {
+    "voice": "af_heart",
+    "scenes": [
+      {
+        "file": "audio/jim-crow/0.wav",
+        "seconds": 6.528
+      },
+      {
+        "file": "audio/jim-crow/1.wav",
+        "seconds": 10.453
+      },
+      {
+        "file": "audio/jim-crow/2.wav",
+        "seconds": 9.557
+      },
+      {
+        "file": "audio/jim-crow/3.wav",
+        "seconds": 11.392
+      },
+      {
+        "file": "audio/jim-crow/4.wav",
+        "seconds": 10.304
+      },
+      {
+        "file": "audio/jim-crow/5.wav",
+        "seconds": 10.603
+      }
+    ]
+  },
+  "harlem": {
+    "voice": "am_michael",
+    "scenes": [
+      {
+        "file": "audio/harlem/0.wav",
+        "seconds": 7.232
+      },
+      {
+        "file": "audio/harlem/1.wav",
+        "seconds": 11.307
+      },
+      {
+        "file": "audio/harlem/2.wav",
+        "seconds": 12.075
+      },
+      {
+        "file": "audio/harlem/3.wav",
+        "seconds": 9.259
+      },
+      {
+        "file": "audio/harlem/4.wav",
+        "seconds": 8.619
+      },
+      {
+        "file": "audio/harlem/5.wav",
+        "seconds": 8.917
+      }
+    ]
+  },
+  "civil-rights": {
+    "voice": "af_heart",
+    "scenes": [
+      {
+        "file": "audio/civil-rights/0.wav",
+        "seconds": 9.152
+      },
+      {
+        "file": "audio/civil-rights/1.wav",
+        "seconds": 11.819
+      },
+      {
+        "file": "audio/civil-rights/2.wav",
+        "seconds": 10.923
+      },
+      {
+        "file": "audio/civil-rights/3.wav",
+        "seconds": 10.24
+      },
+      {
+        "file": "audio/civil-rights/4.wav",
+        "seconds": 9.771
+      },
+      {
+        "file": "audio/civil-rights/5.wav",
+        "seconds": 9.579
+      }
+    ]
+  },
+  "black-power": {
+    "voice": "am_michael",
+    "scenes": [
+      {
+        "file": "audio/black-power/0.wav",
+        "seconds": 7.552
+      },
+      {
+        "file": "audio/black-power/1.wav",
+        "seconds": 10.88
+      },
+      {
+        "file": "audio/black-power/2.wav",
+        "seconds": 11.861
+      },
+      {
+        "file": "audio/black-power/3.wav",
+        "seconds": 11.072
+      },
+      {
+        "file": "audio/black-power/4.wav",
+        "seconds": 11.371
+      },
+      {
+        "file": "audio/black-power/5.wav",
+        "seconds": 11.115
+      }
+    ]
+  }
+}

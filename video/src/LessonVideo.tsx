@@ -65,7 +65,8 @@ const Heading: React.FC<{ text: string; color: string }> = ({ text, color }) => 
       display: "flex", alignItems: "stretch",
     }}>
       <div style={{ width: 8, background: color }} />
-      <div style={{ background: "rgba(246,235,217,0.95)", color: INK, fontFamily: serif, fontWeight: 700, fontSize: 40, padding: "10px 22px" }}>
+      {/* maxWidth keeps long titles clear of the image credit in the top-right corner */}
+      <div style={{ background: "rgba(246,235,217,0.95)", color: INK, fontFamily: serif, fontWeight: 700, fontSize: 40, lineHeight: 1.15, padding: "10px 22px", maxWidth: 720 }}>
         {text}
       </div>
     </div>

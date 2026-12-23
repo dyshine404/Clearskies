@@ -5,7 +5,7 @@ import { fx } from '../lib/fx';
 import { Question } from '../components/Question';
 import { VisualView } from '../components/Visuals';
 import { Icon, tagIcon } from '../components/Icons';
-import { Confetti, Rich, Ring, go } from '../components/ui';
+import { CloseButton, Confetti, Rich, Ring, go } from '../components/ui';
 
 interface Step { index: number; retry: boolean }
 
@@ -86,7 +86,7 @@ export function LessonScreen({ id }: { id: string }) {
   return (
     <div className="screen lesson-run" style={accent}>
       <div className="run-top">
-        <button className="icon-btn" onClick={() => { if (confirm('Leave this lesson? Progress in it will be lost.')) go('/learn'); }} aria-label="Close"><Icon name="x" /></button>
+        <CloseButton onClose={() => go('/learn')} />
         <div className="bar"><div style={{ width: `${(pos / queue.length) * 100}%` }} /></div>
         <span className="run-count">{pos + 1}/{queue.length}</span>
       </div>

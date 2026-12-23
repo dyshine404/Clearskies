@@ -7,7 +7,7 @@ import { fx } from '../lib/fx';
 import { Gauge } from '../components/Gauge';
 import { Question } from '../components/Question';
 import { Icon } from '../components/Icons';
-import { Confetti, Ring, TopBar, go } from '../components/ui';
+import { CloseButton, Confetti, Ring, TopBar, go } from '../components/ui';
 
 export function PracticeHub() {
   const s = useStore();
@@ -252,7 +252,7 @@ export function Exam() {
   };
   return (
     <div className="screen lesson-run">
-      <div className="run-top"><button className="icon-btn" onClick={() => { if (confirm('End this session?')) setRun(null); }} aria-label="Close">✕</button>
+      <div className="run-top"><CloseButton onClose={() => setRun(null)} />
         <div className="bar"><div style={{ width: `${(pos / n) * 100}%` }} /></div><span className="run-count">{pos + 1}/{n}</span></div>
       <div className="slide" key={pos}><div className="eyebrow">{run.full ? 'Exam conditions · answers at the end' : 'Drill'}</div>
         <Question card={{ ...q, type: 'mcq' }} silent={run.full} onDone={done} /></div>

@@ -8,6 +8,7 @@ export function Me() {
   const s = useStore();
   const [tab, setTab] = useState<'stats' | 'library' | 'method'>('stats');
   const [tag, setTag] = useState('all');
+  const [armed, setArmed] = useState(false);
   const lvl = levelOf(s.xp), d0 = today();
   const week = Array.from({ length: 7 }, (_, i) => ({ day: d0 - 6 + i, xp: s.days[d0 - 6 + i] || 0 }));
   const max = Math.max(s.goal, ...week.map((w) => w.xp));
@@ -48,7 +49,9 @@ export function Me() {
           <div className="card"><div className="eyebrow">Settings</div>
             <div className="row between set"><span>Daily goal</span><div className="seg small">{[30, 50, 100].map((g) => <button key={g} className={s.goal === g ? 'on' : ''} onClick={() => update((x) => { x.goal = g; })}>{g} XP</button>)}</div></div>
             <div className="row between set"><span>Sound effects</span><div className="seg small"><button className={s.sound ? 'on' : ''} onClick={() => update((x) => { x.sound = true; })}>On</button><button className={!s.sound ? 'on' : ''} onClick={() => update((x) => { x.sound = false; })}>Off</button></div></div>
-            <button className="link danger" onClick={() => { if (confirm('Erase all progress on this device? This cannot be undone.')) resetAll(); }}>Reset all progress</button>
+            {armed
+              ? <div className="row gap"><button className="btn small ghost" onClick={() => setArmed(false)}>Keep my progress</button><button className="btn small danger" onClick={resetAll}>Erase everything</button></div>
+              : <button className="link danger" onClick={() => setArmed(true)}>Reset all progress</button>}
           </div>
         </>
       )}

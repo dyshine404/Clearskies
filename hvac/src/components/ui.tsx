@@ -1,8 +1,17 @@
-import { useEffect, useRef, type ReactNode } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { Icon } from './Icons';
 
 export const go = (path: string) => { location.hash = path; };
 export const back = (fallback = '/') => { if (history.length > 1) history.back(); else go(fallback); };
+
+/** Close button that asks for a second tap before leaving, so progress is not lost by accident. Works where browser dialogs are blocked. */
+export function CloseButton({ onClose }: { onClose: () => void }) {
+  const [armed, setArmed] = useState(false);
+  useEffect(() => { if (!armed) return; const t = setTimeout(() => setArmed(false), 3000); return () => clearTimeout(t); }, [armed]);
+  return armed
+    ? <button className="icon-btn leave" onClick={onClose}>Leave?</button>
+    : <button className="icon-btn" onClick={() => setArmed(true)} aria-label="Close"><Icon name="x" /></button>;
+}
 
 export function Ring({ value, size = 64, stroke = 7, colors = ['#38d6ff', '#4f7cff'], children }: {
   value: number; size?: number; stroke?: number; colors?: string[]; children?: ReactNode;

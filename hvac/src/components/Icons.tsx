@@ -47,6 +47,6 @@ const TAG_ICON: Record<string, string> = {
   safety: 'shield', heat: 'flame', pressure: 'gauge', cycle: 'repeat', tools: 'tools', 'superheat-subcool': 'thermo', electrical: 'bolt',
   components: 'layers', airflow: 'wind', refrigerants: 'drop', epa608: 'award', charging: 'gauge', evacuation: 'drop', brazing: 'flame',
   controls: 'bolt', 'heat-pumps': 'repeat', 'gas-heat': 'flame', diagnostics: 'search', psychrometrics: 'drop', motors: 'fan', ducts: 'wind',
-  'commercial-refrigeration': 'snow', defrost: 'snow', a2l: 'drop', co2: 'drop', vrf: 'layers', commissioning: 'check', 'load-calc': 'calc', chillers: 'snow',
+  'commercial-refrigeration': 'snow', defrost: 'snow', a2l: 'drop', co2: 'drop', vrf: 'layers', commissioning: 'check', 'load-calc': 'calc', chillers: 'snow', compressors: 'repeat', rack: 'layers', rtu: 'wind', 'walk-ins': 'snow',
 };
 export const tagIcon = (tags: string[]) => TAG_ICON[tags[0]] || 'book';

@@ -4,10 +4,10 @@ A mobile-first learning app that takes someone from their first day in the trade
 
 ## What's inside
 
-- **31 lessons in 6 tiers**: Foundations, Apprentice, Technician, Diagnostics, Commercial refrigeration, Expert. Each is 5–9 minutes of short teaching cards with questions woven in (multiple choice, true/false, numeric with a keypad, put-in-order, matching).
-- **Animated diagrams**: an interactive refrigeration cycle (cooling and heat pump), heat flow, saturation, Ohm's law, thermostat wiring and a micron gauge.
+- **55 lessons**: six tiers (Foundations, Apprentice, Technician, Diagnostics, Commercial refrigeration, Expert) plus four deep-dive tracks on the equipment itself: Compressors, Racks and walk-ins, Rooftop units, and Components up close. Each lesson is 5–9 minutes of short teaching cards with questions woven in (multiple choice, true/false, numeric with a keypad, put-in-order, matching).
+- **Animated diagrams**: an interactive refrigeration cycle (cooling and heat pump), a running piston compressor, a scroll compressor, a supermarket rack, a rooftop unit with a working economizer, a TXV with its three forces, plus heat flow, saturation, Ohm's law, thermostat wiring and a micron gauge.
 - **Spaced review**: flashcards and missed questions come back at 1, 3, 7, 16, 35 and 90 days, mixed across topics.
-- **Fault Finder**: 12 simulated service calls. Choose which tests to run, read the results, commit to a diagnosis.
+- **Fault Finder**: 17 simulated service calls, from residential splits to rooftops, racks and walk-in freezers. Choose which tests to run, read the results, commit to a diagnosis.
 - **Gauge Reader**: analog manifold gauges with random readings. Work out superheat and subcooling and judge the charge.
 - **Speed Match** and **EPA 608 practice** (100 original questions: Core, Type I, II, III; drills or full 25-question sections).
 - **Field tools**: PT chart for 8 refrigerants, superheat/subcooling, target superheat, airflow/capacity and Ohm's law calculators.

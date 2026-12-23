@@ -1,4 +1,4 @@
-import { LESSONS, TIERS, tierOf } from '../lib/content';
+import { LESSONS, TIERS, tierLabel, tierOf } from '../lib/content';
 import { dueItems, levelOf, liveStreak, nextLesson, useStore, xpToday } from '../lib/store';
 import { Icon, tagIcon } from '../components/Icons';
 import { Ring, go } from '../components/ui';
@@ -38,7 +38,7 @@ export function Home() {
       {next && t ? (
         <button className="card next" style={{ '--a1': t.color, '--a2': t.color2 } as React.CSSProperties} onClick={() => go(`/lesson/${next.id}`)}>
           <div className="next-art"><Icon name={tagIcon(next.tags)} size={96} stroke={1} /></div>
-          <div className="eyebrow">{done ? 'Up next' : 'Start here'} · Tier {next.tier}</div>
+          <div className="eyebrow">{done ? 'Up next' : 'Start here'} · {tierLabel(next.tier)}</div>
           <h2>{next.title}</h2>
           <p>{next.summary}</p>
           <span className="btn primary small">{done ? 'Continue' : 'Begin'} · {next.minutes} min</span>
@@ -59,7 +59,7 @@ export function Home() {
           const ls = LESSONS.filter((l) => l.tier === tr.n), d = ls.filter((l) => s.lessons[l.id]).length;
           return (
             <div key={tr.n} className="path-row">
-              <span className="tier-dot" style={{ background: `linear-gradient(135deg, ${tr.color}, ${tr.color2})` }}>{tr.n}</span>
+              <span className="tier-dot" style={{ background: `linear-gradient(135deg, ${tr.color}, ${tr.color2})` }}>{tr.deep ? <Icon name="search" size={15} stroke={2.6} /> : tr.n}</span>
               <div className="grow"><b>{tr.name}</b><div className="bar thin"><div style={{ width: `${(d / ls.length) * 100}%`, background: `linear-gradient(90deg, ${tr.color}, ${tr.color2})` }} /></div></div>
               <span className="muted">{d}/{ls.length}</span>
             </div>

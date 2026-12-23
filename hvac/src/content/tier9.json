@@ -1,0 +1,703 @@
+[
+  {
+    "id": "t9-rtu-anatomy",
+    "tier": 9,
+    "title": "RTU anatomy",
+    "summary": "Walk through a packaged rooftop unit section by section and read what its nameplate tells you.",
+    "minutes": 8,
+    "tags": ["rtu", "components", "safety"],
+    "why": "Light commercial work is mostly rooftop units. Knowing what is behind each panel before you open it saves time on every call and keeps you safe on the roof.",
+    "objectives": [
+      "Name the sections of a packaged rooftop unit and follow the air path through them",
+      "Tell downflow from horizontal units and gas-electric from heat pump and cooling-only units",
+      "Read tonnage, voltage, phase, MCA and MOCP from the nameplate",
+      "Apply basic roof and electrical safety before opening a unit"
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "Everything in one cabinet",
+        "body": "A **rooftop unit (RTU)** is a **packaged unit**: the evaporator, blower, compressor, condenser and heat section all share one cabinet. There is no line set to run. The refrigerant circuit is built, charged and tested at the factory.\n\nThe unit sits on a **roof curb**, a raised frame flashed into the roof. The curb supports the unit, keeps water out and usually holds the supply and return duct openings.",
+        "tip": "The curb gasket matters. A unit set on a curb with a missing or crushed gasket leaks conditioned air and can let rain into the building.",
+        "visual": "rtu"
+      },
+      {
+        "type": "mcq",
+        "prompt": "What makes a packaged rooftop unit different from a split system?",
+        "choices": [
+          "It always uses a heat pump for heating",
+          "The whole refrigerant circuit and the blower are in one factory-built cabinet",
+          "It has no condensate drain",
+          "It cannot bring in outdoor air"
+        ],
+        "answer": 1,
+        "explain": "A packaged unit holds the complete refrigerant circuit, blower and heat in one cabinet. There is no field-installed line set between an indoor and an outdoor section."
+      },
+      {
+        "type": "concept",
+        "title": "Sections along the air path",
+        "body": "Air enters at the **return** opening, where it mixes with **outdoor air** from the economizer or fresh air hood. The mix passes through the **filters**, then the **evaporator coil**, which sits over a **condensate pan** with a trapped drain.\n\nOn most light commercial units the **supply blower** comes next, pulling air through the coil. The air then crosses the **heat section**, either a gas heat exchanger or electric elements, and leaves through the supply opening. The **compressor and condenser section** is a separate compartment open to outdoor air.",
+        "tip": "Layouts vary. Some units put the blower ahead of the coil. Look at the manufacturer's diagram on the panel before assuming."
+      },
+      {
+        "type": "order",
+        "prompt": "Put the air path through a typical draw-through gas-electric rooftop unit in order.",
+        "items": [
+          "Return air mixes with outdoor air",
+          "Filters",
+          "Evaporator coil",
+          "Supply blower",
+          "Gas heat exchanger",
+          "Supply duct"
+        ],
+        "explain": "Return and outdoor air mix, are filtered, cross the evaporator, pass through the blower, cross the heat section and leave to the supply duct. Filters come first to protect the coil."
+      },
+      {
+        "type": "concept",
+        "title": "Downflow and horizontal",
+        "body": "A **downflow** unit sends supply air down through the curb and takes return air up through it. The ducts are inside the building, below the roof.\n\nA **horizontal** unit connects ducts to the side of the cabinet. You see this on units set on a slab or where ducts run across the roof. Many units convert between the two by moving panels, so check which openings are actually in use."
+      },
+      {
+        "type": "tf",
+        "prompt": "On a downflow rooftop unit, both the supply and the return ducts connect through the roof curb under the unit.",
+        "answer": true,
+        "explain": "Downflow units discharge supply air down through the curb and draw return air up through it. Horizontal units use openings on the side of the cabinet instead."
+      },
+      {
+        "type": "concept",
+        "title": "Reading the nameplate",
+        "body": "The nameplate gives the model and serial number, refrigerant type and factory charge, and the electrical data. **Voltage and phase** tell you what supply the unit needs, such as 208/230 V three-phase or 460 V three-phase.\n\n**MCA**, minimum circuit ampacity, is the figure used to size the supply wire. **MOCP**, maximum overcurrent protection, is the largest fuse or breaker allowed. Capacity is usually coded in the model number in thousands of BTU/h. One **ton** is 12,000 BTU/h.",
+        "tip": "A breaker larger than the MOCP is a code violation and a fire risk, even if the unit runs fine on it."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each nameplate item to what it is used for.",
+        "pairs": [
+          ["MCA", "Sizing the supply wire"],
+          ["MOCP", "Largest fuse or breaker allowed"],
+          ["Voltage and phase", "Supply the unit must be fed with"],
+          ["Factory charge", "Refrigerant type and weight"]
+        ],
+        "explain": "Minimum circuit ampacity sizes the conductors. Maximum overcurrent protection caps the fuse or breaker. Voltage and phase describe the required supply, and the charge data gives refrigerant type and weight."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A rooftop unit's model number shows a cooling capacity of 120,000 BTU/h. How many tons is that?",
+        "answer": 10,
+        "tolerance": 0,
+        "unit": "tons",
+        "explain": "One ton is 12,000 BTU/h. 120,000 ÷ 12,000 = 10 tons."
+      },
+      {
+        "type": "concept",
+        "title": "Three common types",
+        "body": "A **gas-electric** unit cools with a refrigerant circuit and heats with a gas heat exchanger. It needs a gas line and a flue outlet on the cabinet.\n\nA **heat pump** RTU has a reversing valve and heats with the refrigerant circuit, often with electric backup heat. A **cooling-only** unit has no heat, or has electric heat added as a kit. The model number and the gas connection tell you which one you are standing at."
+      },
+      {
+        "type": "mcq",
+        "prompt": "You open the heat section of a rooftop unit and find a burner assembly, an inducer motor and a gas valve. What type of unit is it?",
+        "choices": [
+          "Cooling-only",
+          "Heat pump with electric backup",
+          "Gas-electric",
+          "Air-source heat pump without backup"
+        ],
+        "answer": 2,
+        "explain": "Burners, an inducer and a gas valve mean gas heat. A unit that cools with refrigerant and heats with gas is a gas-electric unit."
+      },
+      {
+        "type": "concept",
+        "title": "Roof and electrical safety",
+        "body": "Getting to the unit is part of the job. Use the proper roof access, stay back from unprotected edges, watch for skylights and plan how tools and refrigerant get up and down. Follow your employer's and the site's fall protection rules.\n\nEvery unit needs a **disconnect within sight** of it. Turn it off, **lock it out** and **verify with a meter** before touching wiring or reaching into a blower or fan section. On three-phase units check all three legs.",
+        "tip": "Capacitors, and VFDs on newer units, can hold a charge after power is off. Wait and measure before you touch."
+      },
+      {
+        "type": "mcq",
+        "prompt": "You need to replace a blower belt on a rooftop unit. The thermostat is set to off. What is the right step before reaching into the blower section?",
+        "choices": [
+          "Nothing more, the thermostat is off",
+          "Open the unit disconnect, lock it out and verify zero voltage with a meter",
+          "Pull the thermostat wire off the G terminal",
+          "Turn off the gas valve"
+        ],
+        "answer": 1,
+        "explain": "A thermostat or building control can start the blower at any time. Only an open, locked disconnect that you have verified with a meter makes the blower section safe."
+      }
+    ],
+    "flashcards": [
+      { "q": "What is a packaged unit?", "a": "Evaporator, blower, compressor, condenser and heat in one factory-built cabinet." },
+      { "q": "What does MCA size?", "a": "The supply wire. It is the minimum circuit ampacity." },
+      { "q": "What does MOCP limit?", "a": "The largest fuse or breaker allowed on the unit's circuit." },
+      { "q": "How many BTU/h in one ton?", "a": "12,000 BTU/h." },
+      { "q": "Downflow or horizontal: which ducts through the curb?", "a": "Downflow. Horizontal units use side openings." },
+      { "q": "Before reaching into a blower section?", "a": "Disconnect off, locked out, and verified dead with a meter on every leg." }
+    ]
+  },
+  {
+    "id": "t9-economizers",
+    "tier": 9,
+    "title": "Economizers and ventilation",
+    "summary": "How a rooftop unit uses outdoor air for free cooling and ventilation, and how to check the damper with a thermometer.",
+    "minutes": 9,
+    "tags": ["rtu", "airflow", "controls"],
+    "why": "A failed economizer rarely stops a unit, so it goes unnoticed for years while it wastes energy or drags humidity into the building. Technicians who can test one stand out.",
+    "objectives": [
+      "Explain free cooling and name the parts of an economizer",
+      "Compare dry bulb, enthalpy and differential changeover",
+      "Explain minimum outdoor air position and demand control ventilation",
+      "Calculate mixed air temperature and percent outdoor air"
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "Free cooling",
+        "body": "Stores, offices and restaurants often need cooling when it is cool outside, because people, lights and equipment add heat all day. An **economizer** opens a damper and uses that cool outdoor air to cool the space. This is called **free cooling**.\n\nThe outdoor air is used **instead of the compressor, or before it**. If outdoor air alone cannot hold the setpoint, an integrated economizer keeps the damper open and adds compressor cooling on top."
+      },
+      {
+        "type": "mcq",
+        "prompt": "It is 55°F and dry outside and a store's rooftop unit gets a call for cooling. What should a working economizer do?",
+        "choices": [
+          "Close the outdoor damper fully and start the compressor",
+          "Open the outdoor damper and cool with outdoor air before using the compressor",
+          "Shut off the supply blower",
+          "Start the heat to temper the outdoor air"
+        ],
+        "answer": 1,
+        "explain": "When outdoor air is cool and dry enough, the economizer opens the outdoor damper and uses that air as the first stage of cooling. The compressor runs only if more cooling is needed."
+      },
+      {
+        "type": "concept",
+        "title": "Dampers, actuator and sensors",
+        "body": "The **outdoor air damper** and the **return air damper** are linked so that as one opens the other closes. A **damper actuator**, usually a 24 V motor taking a modulating signal, moves them.\n\nExtra outdoor air has to leave the building somewhere. A **barometric relief damper** swings open on building pressure, or a **power exhaust** fan pushes the air out. A **mixed air** or supply air sensor lets the control modulate the damper so the air reaching the coil does not get too cold, commonly holding somewhere in the low to mid 50s °F.",
+        "tip": "If the doors of a building whistle or stand open when the unit economizes, look at the relief damper or power exhaust."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each economizer part to its job.",
+        "pairs": [
+          ["Outdoor air damper", "Lets outdoor air into the unit"],
+          ["Relief damper", "Lets excess building air out"],
+          ["Actuator", "Motor that positions the dampers"],
+          ["Mixed air sensor", "Keeps mixed air from getting too cold"]
+        ],
+        "explain": "The outdoor damper admits air, relief lets building air escape, the actuator moves the blades and the mixed air sensor limits how cold the mix gets."
+      },
+      {
+        "type": "concept",
+        "title": "Changeover strategies",
+        "body": "**Changeover** is the decision that outdoor air is good enough to cool with. **Dry bulb** changeover looks only at outdoor temperature against a setpoint. It is simple, but it cannot see humidity.\n\n**Enthalpy** changeover measures temperature and humidity together, so it rejects cool but damp air. **Differential** changeover compares outdoor air with return air and uses whichever is the better source. The right setpoint depends on climate and local energy code."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Why can an enthalpy changeover control be a better choice than dry bulb in a humid climate?",
+        "choices": [
+          "It measures humidity as well as temperature, so it rejects cool but damp air",
+          "It needs no sensor at all",
+          "It opens the damper faster",
+          "It lets the compressor run with the damper fully open in any weather"
+        ],
+        "answer": 0,
+        "explain": "Enthalpy is the total heat in the air, including moisture. A dry bulb sensor would accept 62°F air that is nearly saturated. An enthalpy control sees the moisture and keeps the damper at minimum."
+      },
+      {
+        "type": "concept",
+        "title": "Minimum position and demand control",
+        "body": "Occupied buildings need **ventilation** air even when there is no free cooling. During occupied hours the outdoor damper stays at a **minimum position** set to deliver the design ventilation airflow. When unoccupied, it normally closes.\n\n**Demand control ventilation (DCV)** uses a **CO2 sensor** as a stand-in for how many people are present. With few people the damper sits at a lower position. As CO2 rises it opens further, up to the design ventilation rate.",
+        "tip": "Damper position is not airflow. A damper 20% open does not mean 20% outdoor air. Measure with temperatures."
+      },
+      {
+        "type": "tf",
+        "prompt": "During occupied hours with no call for cooling, the outdoor air damper of a commercial rooftop unit should normally be fully closed.",
+        "answer": false,
+        "explain": "During occupied hours the damper stays at its minimum position to supply ventilation air. It normally closes fully only when the building is unoccupied."
+      },
+      {
+        "type": "concept",
+        "title": "Mixed air temperature",
+        "body": "Mixed air temperature is a weighted average of the two air streams:\n\n**MAT = (%OA × OAT) + (%RA × RAT)**\n\nwith the percentages written as decimals that add up to 1. Turn the formula around and three temperature readings give you the outdoor air fraction:\n\n**% outdoor air = (RAT − MAT) ÷ (RAT − OAT) × 100**",
+        "tip": "The percent outdoor air method needs a good spread between outdoor and return air, about 10°F or more. Average several mixed air readings, because the two streams do not blend evenly."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A unit brings in 20% outdoor air at 95°F. The return air is 75°F. What is the mixed air temperature?",
+        "answer": 79,
+        "tolerance": 0.5,
+        "unit": "°F",
+        "explain": "MAT = (0.20 × 95) + (0.80 × 75) = 19 + 60 = 79°F."
+      },
+      {
+        "type": "numeric",
+        "prompt": "Return air is 74°F, outdoor air is 50°F and you measure 68°F mixed air. What percent of the air is outdoor air?",
+        "answer": 25,
+        "tolerance": 1,
+        "unit": "%",
+        "explain": "% OA = (RAT − MAT) ÷ (RAT − OAT) × 100 = (74 − 68) ÷ (74 − 50) × 100 = 6 ÷ 24 × 100 = 25%."
+      },
+      {
+        "type": "concept",
+        "title": "How economizers fail",
+        "body": "A damper **stuck open** floods the unit with outdoor air. In summer that means high humidity, a space that will not pull down and high bills. In winter it means cold complaints and long heating run times.\n\nA damper **stuck closed** gives no free cooling and no ventilation, so the compressor runs on cool days and the space feels stuffy. Common causes are a **failed actuator**, seized or disconnected linkage, a **bad sensor** or a control that was unplugged years ago. Some energy codes now require economizer controls that detect and report these faults."
+      },
+      {
+        "type": "mcq",
+        "prompt": "On a 95°F humid afternoon a store is sticky and the unit runs constantly. Return air is 76°F and mixed air is 88°F. What do you suspect first?",
+        "choices": [
+          "A low refrigerant charge",
+          "The outdoor air damper is stuck well open",
+          "The thermostat is set too high",
+          "The relief damper is stuck closed"
+        ],
+        "answer": 1,
+        "explain": "% OA = (76 − 88) ÷ (76 − 95) × 100 = 63%. That is far more than a normal minimum position. The unit is trying to cool and dry a large flow of hot, humid outdoor air."
+      },
+      {
+        "type": "mcq",
+        "prompt": "It is 50°F outside. A unit with an economizer is cooling with its compressor and the outdoor damper is closed. Which check tells you the most?",
+        "choices": [
+          "Weigh in the refrigerant charge",
+          "Replace the thermostat",
+          "Check for the control's signal at the actuator and whether the actuator and linkage move",
+          "Raise the changeover setpoint to its maximum and leave"
+        ],
+        "answer": 2,
+        "explain": "Split the problem. If the control is sending an open signal and the damper does not move, the actuator or linkage has failed. If there is no signal, look at the sensors and the economizer control."
+      }
+    ],
+    "flashcards": [
+      { "q": "What is free cooling?", "a": "Using cool, dry outdoor air through the economizer instead of or before the compressor." },
+      { "q": "Mixed air temperature formula?", "a": "MAT = (%OA × OAT) + (%RA × RAT)" },
+      { "q": "Percent outdoor air formula?", "a": "(RAT − MAT) ÷ (RAT − OAT) × 100" },
+      { "q": "Dry bulb vs enthalpy changeover?", "a": "Dry bulb reads temperature only. Enthalpy reads temperature and humidity together." },
+      { "q": "What does minimum position provide?", "a": "Ventilation air for occupants whenever the building is occupied." },
+      { "q": "Damper stuck open in summer causes?", "a": "High humidity, poor pull-down, long run times and high bills." }
+    ]
+  },
+  {
+    "id": "t9-three-phase-drives",
+    "tier": 9,
+    "title": "Three-phase power, belts and blowers",
+    "summary": "Check three-phase voltage and rotation, set up a belt drive and predict what a speed change does to airflow and motor load.",
+    "minutes": 9,
+    "tags": ["rtu", "electrical", "motors"],
+    "why": "Most rooftop units run on three-phase power and many still use belt-driven blowers. Voltage imbalance, reversed rotation and bad belt setup destroy motors and compressors that had nothing wrong with them.",
+    "objectives": [
+      "Measure three-phase voltage and calculate voltage imbalance",
+      "Recognise phase loss and reversed rotation and correct rotation safely",
+      "Set belt tension and alignment and explain how an adjustable sheave changes blower speed",
+      "Use the fan laws to predict airflow and horsepower after a speed change"
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "Three-phase supplies",
+        "body": "Three-phase power arrives on three hot legs: **L1, L2 and L3**. Common rooftop supplies are **208/230 V** and **460 V** three-phase. Motors rated 460 V run on a nominal 480 V service.\n\nMeasure **leg to leg**, all three pairs: L1 to L2, L2 to L3 and L1 to L3. The three readings should be close to each other and within the range on the nameplate. Measure at the unit with it running, because a weak connection shows up under load.",
+        "tip": "Many control transformers have separate 208 V and 230 V primary taps. On a 208 V supply a transformer left on the 230 V tap gives low control voltage and chattering contactors."
+      },
+      {
+        "type": "mcq",
+        "prompt": "How do you check the supply to a three-phase rooftop unit?",
+        "choices": [
+          "Measure one leg to ground and multiply by three",
+          "Measure L1 to L2 only",
+          "Measure all three leg-to-leg pairs and compare them with each other and the nameplate",
+          "Measure across the contactor coil"
+        ],
+        "answer": 2,
+        "explain": "Three-phase voltage is checked leg to leg on all three pairs. One good pair tells you nothing about the third leg."
+      },
+      {
+        "type": "concept",
+        "title": "Voltage imbalance",
+        "body": "When the three leg-to-leg voltages differ, the motor windings do not share the load evenly. The current imbalance that results is several times larger than the voltage imbalance, and the extra heat shortens winding life.\n\n**% imbalance = largest deviation from the average ÷ average × 100**\n\nA commonly cited limit is **2%**. Example: 455, 460 and 465 V average 460 V. The largest deviation is 5 V. 5 ÷ 460 × 100 = 1.1%.",
+        "tip": "Imbalance above the limit is a supply problem: a loose lug, a burned disconnect, a failing fuse clip or the utility. Find it before blaming the compressor."
+      },
+      {
+        "type": "numeric",
+        "prompt": "You measure 462 V, 468 V and 450 V leg to leg. What is the voltage imbalance in percent?",
+        "answer": 2.2,
+        "tolerance": 0.1,
+        "unit": "%",
+        "explain": "Average = (462 + 468 + 450) ÷ 3 = 460 V. Deviations are 2, 8 and 10 V, so the largest is 10 V. 10 ÷ 460 × 100 = 2.2%. That is over the commonly cited 2% limit."
+      },
+      {
+        "type": "concept",
+        "title": "Phase loss and phase monitors",
+        "body": "If one leg is lost, from a blown fuse or a burned contact, the motor is **single-phasing**. A running motor may keep turning with very high current in the two remaining legs. A stopped motor just hums and will not start. Either way it overheats quickly unless its overload opens.\n\nA **phase monitor** watches the incoming power and opens the control circuit on phase loss, reversed phase sequence and, on many models, imbalance or low voltage.",
+        "tip": "With one fuse blown, a meter can still show voltage on the dead leg, fed back through motor windings or a transformer. Test each fuse itself."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A three-phase condenser fan motor hums but will not start, and its overload trips after a short time. Two legs read normal to each other. What do you check first?",
+        "choices": [
+          "The run capacitor",
+          "Refrigerant charge",
+          "The thermostat anticipator",
+          "For a lost phase: a blown fuse or burned contactor contact"
+        ],
+        "answer": 3,
+        "explain": "A three-phase motor that hums and will not start is the classic sign of single-phasing. Standard three-phase motors have no run capacitor. Check each fuse and each contactor pole for the missing leg."
+      },
+      {
+        "type": "concept",
+        "title": "Rotation",
+        "body": "The direction a three-phase motor turns depends on the order of the phases. **Swapping any two of the three leads reverses it.**\n\nA **scroll compressor** running backward is loud, draws low current and does not pump: suction and discharge pressures stay close together. Shut it off promptly. A **centrifugal blower** running backward still moves some air in the normal direction, but far less than it should, so it is easy to miss.",
+        "tip": "If every motor in the unit is backward, swap two incoming leads at the line side with the power locked out. If only one motor is backward, swap two leads at that motor's load side."
+      },
+      {
+        "type": "mcq",
+        "prompt": "After new electrical service is connected, a rooftop scroll compressor is noisy, draws low amps and suction and discharge pressures are nearly equal. What is the likely cause?",
+        "choices": [
+          "Phase sequence is reversed, so the scroll is running backward",
+          "The unit is overcharged",
+          "The TXV bulb has lost its charge",
+          "The condenser coil is dirty"
+        ],
+        "answer": 0,
+        "explain": "A three-phase scroll running backward makes noise, draws low current and builds no pressure difference. With power locked out, swap two leads to correct the phase sequence, then recheck every motor's rotation."
+      },
+      {
+        "type": "concept",
+        "title": "Belts and sheaves",
+        "body": "Set **belt tension** to the manufacturer's deflection figure. A loose belt slips, squeals and glazes. A belt that is too tight overloads the motor and blower bearings. **Align** the two pulleys with a straightedge so the belt runs true.\n\nBlower speed comes from the pulley ratio: **blower RPM = motor RPM × motor pulley diameter ÷ blower pulley diameter**. An **adjustable sheave** on the motor changes its effective diameter. Closing the sheave halves makes the belt ride higher, which speeds the blower up.",
+        "tip": "After any speed change, measure motor amps and compare them with the nameplate. Replace a worn belt rather than tightening it again and again."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A 1,750 RPM motor has a 4 in. pulley. The blower pulley is 10 in. What is the blower speed?",
+        "answer": 700,
+        "tolerance": 5,
+        "unit": "RPM",
+        "explain": "Blower RPM = 1,750 × 4 ÷ 10 = 700 RPM."
+      },
+      {
+        "type": "concept",
+        "title": "Fan laws and newer drives",
+        "body": "**Fan law 1:** on the same duct system, CFM changes in direct proportion to RPM. Speed the blower up 10% and airflow rises 10%.\n\n**Fan law 3:** horsepower rises with the **cube** of speed. That same 10% speed increase needs about 33% more power, because 1.1 × 1.1 × 1.1 = 1.33. A small pulley change can overload a motor.\n\nMany newer units drop the belt. They use a **direct drive** blower with an ECM motor, or a motor on a **variable frequency drive (VFD)**, and speed is set at the control."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A blower delivers 4,000 CFM at 1,000 RPM. You adjust the sheave to 1,100 RPM. What is the new airflow?",
+        "answer": 4400,
+        "tolerance": 20,
+        "unit": "CFM",
+        "explain": "CFM changes in proportion to RPM. 4,000 × (1,100 ÷ 1,000) = 4,400 CFM."
+      },
+      {
+        "type": "mcq",
+        "prompt": "You raise blower speed by 10% to fix low airflow. What must you check afterward, and why?",
+        "choices": [
+          "Gas pressure, because faster air cools the burners",
+          "Motor amps, because horsepower rises by about a third",
+          "Nothing, because power rises only 10%",
+          "Thermostat calibration, because airflow changes the reading"
+        ],
+        "answer": 1,
+        "explain": "Horsepower follows the cube of speed. A 10% speed increase raises the load about 33%, which can take a motor over its nameplate amps."
+      },
+      {
+        "type": "tf",
+        "prompt": "On a rooftop unit with a VFD-driven direct drive blower, you change airflow by adjusting the motor sheave.",
+        "answer": false,
+        "explain": "A direct drive blower has no belt or sheave. Speed is changed through the VFD or the unit control settings, following the manufacturer's setup instructions."
+      }
+    ],
+    "flashcards": [
+      { "q": "Voltage imbalance formula?", "a": "Largest deviation from average ÷ average × 100. Commonly cited limit: 2%." },
+      { "q": "How do you reverse a three-phase motor?", "a": "Swap any two of its three leads, with power locked out." },
+      { "q": "Signs of a scroll running backward?", "a": "Loud, low amps, suction and discharge pressures nearly equal." },
+      { "q": "Blower RPM from pulleys?", "a": "Motor RPM × motor pulley diameter ÷ blower pulley diameter." },
+      { "q": "Fan law 1?", "a": "CFM changes in direct proportion to RPM." },
+      { "q": "Fan law 3?", "a": "Horsepower changes with the cube of speed. 10% faster needs about 33% more power." }
+    ]
+  },
+  {
+    "id": "t9-rtu-controls",
+    "tier": 9,
+    "title": "RTU controls and staging",
+    "summary": "Follow the thermostat or building automation signals through staging, safeties, rooftop gas heat and smoke shutdown.",
+    "minutes": 9,
+    "tags": ["rtu", "controls", "gas-heat"],
+    "why": "A rooftop unit that will not run usually has a control reason. Knowing which input is missing or which safety is open gets you to the cause instead of swapping parts.",
+    "objectives": [
+      "Identify commercial thermostat signals and explain occupied and unoccupied modes",
+      "Explain compressor staging and the safeties in the cooling circuit",
+      "Follow the rooftop gas heat sequence and its safeties",
+      "Explain duct smoke detector shutdown, constant volume and VAV control, and the use of fault codes"
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "The signals",
+        "body": "A commercial thermostat or a **building automation system (BAS)** sends the same 24 V signals you know from residential work, with more stages. **G** calls the blower. **Y1** and **Y2** call first and second stage cooling. **W1** and **W2** call first and second stage heat. Heat pump units add a reversing valve signal.\n\nOn many newer units the BAS talks to the unit controller over a communication network instead of separate wires, but the requests are the same.",
+        "visual": "thermostat"
+      },
+      {
+        "type": "match",
+        "prompt": "Match each signal to what it requests.",
+        "pairs": [
+          ["G", "Supply blower"],
+          ["Y1", "First stage cooling"],
+          ["Y2", "Second stage cooling"],
+          ["W1", "First stage heat"],
+          ["W2", "Second stage heat"]
+        ],
+        "explain": "G is the blower. Y1 and Y2 are cooling stages. W1 and W2 are heating stages."
+      },
+      {
+        "type": "concept",
+        "title": "Occupied, unoccupied and staging",
+        "body": "In **occupied** mode the blower usually runs continuously and the outdoor damper opens to minimum position for ventilation. In **unoccupied** mode the setpoints are set back, the damper closes and the blower runs only on a call.\n\nLarger units **stage** capacity with two compressors, two refrigerant circuits or a two-step compressor. Y1 brings on the first stage. If the space keeps warming, Y2 adds the second. With an economizer, outdoor air is often the first stage and the compressor the second."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A shop owner complains the rooftop blower runs all day even when the space is at setpoint. The schedule shows occupied. What is the most likely explanation?",
+        "choices": [
+          "The blower relay is welded shut",
+          "The compressor contactor is stuck",
+          "The thermostat has failed",
+          "This is normal: the blower runs continuously in occupied mode to ventilate"
+        ],
+        "answer": 3,
+        "explain": "Commercial units normally run the blower continuously during occupied hours so ventilation air is delivered. Confirm the schedule and explain it before looking for a fault."
+      },
+      {
+        "type": "concept",
+        "title": "Safeties in the cooling circuit",
+        "body": "Each compressor's contactor circuit passes through safeties, either wired in series or read by the unit board. A **high pressure switch** opens on excessive head. A **low pressure switch** opens on loss of charge or a starved evaporator. A **freezestat** on the evaporator opens when the coil gets close to freezing.\n\nAn **anti-short-cycle** timer holds the compressor off for a few minutes after it stops so pressures can settle before a restart. Some switches reset themselves. Others need a manual reset or a power cycle."
+      },
+      {
+        "type": "concept",
+        "title": "Fault codes",
+        "body": "Most unit control boards record why they shut something down and show it as a flashing LED pattern or a display code. The legend is on the unit's wiring diagram or in the manual.\n\n**Read and write down the code before you cycle power.** On many boards a power cycle clears the lockout and the history with it. A safety that tripped did its job. The repair is finding out why it tripped.",
+        "tip": "A repeated high pressure lockout on a hot afternoon usually points to the condenser coil or fan, not the switch."
+      },
+      {
+        "type": "mcq",
+        "prompt": "You arrive at a rooftop unit that is not cooling. The board is flashing a code. What do you do first?",
+        "choices": [
+          "Read the code and look it up on the unit's legend",
+          "Cycle the disconnect to reset the board",
+          "Jumper out the pressure switches",
+          "Add refrigerant"
+        ],
+        "answer": 0,
+        "explain": "The code is evidence. Cycling power can erase it, and jumping a safety removes the protection without finding the cause."
+      },
+      {
+        "type": "concept",
+        "title": "Gas heat on a roof",
+        "body": "The rooftop gas sequence matches a furnace. On W1 the **inducer** starts and the **pressure switch** proves draft. The **ignition control** lights the burners and proves flame. The blower is already running or starts after a short delay.\n\nA **limit switch** opens if the heat exchanger overheats, usually from low airflow: dirty filters, a slipping belt or closed dampers. A **rollout switch** opens if flame leaves the burner area. Outdoors, **wind** adds problems: gusts can upset the draft or the flame signal, and a missing flue hood or a blocked combustion air inlet causes nuisance lockouts.",
+        "tip": "A tripped rollout switch is a reason to inspect the heat exchanger and flue passages, not just a button to push."
+      },
+      {
+        "type": "order",
+        "prompt": "Put the rooftop gas heat sequence in order.",
+        "items": [
+          "Thermostat calls on W1",
+          "Inducer motor starts",
+          "Pressure switch closes",
+          "Igniter operates and gas valve opens",
+          "Flame is proven by the flame sensor"
+        ],
+        "explain": "The call starts the inducer. The pressure switch proves draft. Only then does the control energise the igniter and open the gas valve, and it must prove flame within a few seconds or shut the gas off."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A rooftop unit's manual-reset rollout switch has tripped. What is the correct response?",
+        "choices": [
+          "Reset it and leave, since it trips in windy weather",
+          "Replace it with a higher temperature switch",
+          "Find out why flame left the burner area, checking the heat exchanger and flue path, before returning the unit to service",
+          "Bypass it until a new switch arrives"
+        ],
+        "answer": 2,
+        "explain": "Rollout means flame went where it should not, often from a blocked flue path or a cracked heat exchanger. It is a safety problem that needs a cause, not a reset."
+      },
+      {
+        "type": "concept",
+        "title": "Smoke detector shutdown",
+        "body": "Larger units are required by code to have a **duct smoke detector** in the supply or return air. When it senses smoke it shuts the unit down so the blower does not spread smoke through the building. It may also signal the fire alarm panel.\n\nThe detector typically interrupts the unit's control power or a shutdown input on the board. The unit will not run until the detector is cleared and reset. Dirt on the sensing head or sampling tubes causes false trips.",
+        "tip": "A dead unit with good line voltage and a red light on the duct detector is not an HVAC failure yet. Fire alarm devices may be the alarm contractor's to service, so follow the site's rules."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Why does a rooftop unit shut down completely when its duct smoke detector trips?",
+        "choices": [
+          "To protect the compressor from overheating",
+          "To keep the blower from spreading smoke through the building",
+          "To save energy during a fire alarm test",
+          "To let the economizer open fully"
+        ],
+        "answer": 1,
+        "explain": "A running blower would move smoke from one area to every space the ducts serve. Stopping the unit removes that path."
+      },
+      {
+        "type": "concept",
+        "title": "Constant volume and VAV",
+        "body": "A **constant volume** unit moves the same airflow whenever the blower runs and serves one zone. The thermostat stages cooling and heating on and off.\n\nA **variable air volume (VAV)** unit serves many zones, each with its own VAV box that throttles airflow. A **VFD** speeds the blower up or down to hold a **duct static pressure setpoint**. As boxes close, static rises and the drive slows the blower. The unit stages cooling to hold a steady discharge air temperature, often around 55°F."
+      },
+      {
+        "type": "mcq",
+        "prompt": "On a VAV rooftop unit, most zone boxes close down in the afternoon. What should the supply blower do?",
+        "choices": [
+          "Speed up to force the boxes open",
+          "Stay at full speed",
+          "Shut off until a box opens fully",
+          "Slow down to hold the duct static pressure setpoint"
+        ],
+        "answer": 3,
+        "explain": "Closing boxes raise duct static pressure. The VFD slows the blower to bring static back to setpoint, which also saves fan energy."
+      }
+    ],
+    "flashcards": [
+      { "q": "Y1 and Y2?", "a": "First and second stage cooling calls." },
+      { "q": "What happens in occupied mode?", "a": "Blower usually runs continuously and the outdoor damper opens to minimum position." },
+      { "q": "Three safeties in a compressor circuit?", "a": "High pressure switch, low pressure switch, freezestat. Plus an anti-short-cycle timer." },
+      { "q": "Before cycling power on a locked-out board?", "a": "Read and record the fault code. A power cycle may clear it." },
+      { "q": "Why does a duct smoke detector stop the unit?", "a": "So the blower does not spread smoke through the building." },
+      { "q": "What does a VAV unit's VFD control to?", "a": "A duct static pressure setpoint." }
+    ]
+  },
+  {
+    "id": "t9-rtu-service",
+    "tier": 9,
+    "title": "RTU maintenance and common calls",
+    "summary": "Run a seasonal rooftop PM and work through the service calls you will see most often.",
+    "minutes": 9,
+    "tags": ["rtu", "diagnostics"],
+    "why": "Planned maintenance and a handful of repeat problems make up most rooftop work. A consistent routine catches failures before they become emergency calls.",
+    "objectives": [
+      "Carry out a seasonal rooftop PM in a safe, logical order",
+      "Explain why a draw-through unit needs a condensate trap",
+      "Diagnose common rooftop complaints from their symptoms"
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "The seasonal PM",
+        "body": "A rooftop PM covers the same items every visit. With the power locked out: change **filters**, inspect the **belt** and pulleys, clean the **evaporator and condenser coils**, clear the **condensate pan and trap**, and inspect **contactors**, **capacitors** and wire connections for pitting, swelling and heat damage.\n\nWith power restored: run the blower, each cooling stage and the heat, and drive the **economizer** open and closed. Before heating season check the burners, igniter, flame sensor, inducer and flue. Record your readings so the next visit has something to compare with."
+      },
+      {
+        "type": "order",
+        "prompt": "Put these steps of a rooftop PM visit in a sensible order.",
+        "items": [
+          "Check in with the site contact and note any complaints",
+          "Open and lock out the disconnect and verify power is off",
+          "Do the hands-on work: filters, belt, coils, drain, electrical inspection",
+          "Restore power and run the blower, cooling stages, economizer and heat",
+          "Record readings and report what you found"
+        ],
+        "explain": "Complaints tell you where to look. Lockout comes before any hands-on work. The running tests come after the unit is clean and reassembled, and the visit ends with a record and a report."
+      },
+      {
+        "type": "concept",
+        "title": "Why the trap matters",
+        "body": "On a **draw-through** unit the blower sits after the coil, so the drain pan is under **negative pressure**. Without a trap, the blower pulls air backward up the drain line. That air stream holds the water in the pan. The pan fills and overflows into the unit and the ceiling below.\n\nA **trap** filled with water seals the drain against that suction so the pan can empty. The trap must be deep enough for the unit's negative static pressure. Follow the manufacturer's dimensions.",
+        "tip": "Traps dry out over winter and plug with slime in summer. Clean it and prime it with water on every cooling PM."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A draw-through rooftop unit has a straight drain pipe with no trap. In cooling, the pan is full and water blows off into the cabinet, yet the pipe is clear. Why?",
+        "choices": [
+          "The coil is making too much condensate",
+          "The unit is not level",
+          "The blower's suction pulls air in through the drain and holds the water in the pan",
+          "The drain pipe is too large"
+        ],
+        "answer": 2,
+        "explain": "The pan is on the suction side of the blower. With no water seal, air rushes in through the drain and keeps the water from leaving. A properly sized trap fixes it."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A two-stage unit cools in mild weather but cannot keep up on hot days. The first compressor runs and the second never starts. Where do you start?",
+        "choices": [
+          "Check for a Y2 call at the unit, then the second stage safeties, fault code and contactor",
+          "Replace the second compressor",
+          "Add refrigerant to the first circuit",
+          "Change the filters and leave"
+        ],
+        "answer": 0,
+        "explain": "Follow the signal. Confirm the thermostat is asking for Y2, then see whether the board has that stage locked out on a safety, and whether 24 V reaches the contactor coil. Condemn the compressor only after power is proven at its terminals."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A tenant reports water dripping from the ceiling under a rooftop unit on a humid day with no rain. What is the most likely cause?",
+        "choices": [
+          "A refrigerant leak",
+          "A plugged or dry condensate trap or a blocked pan overflowing",
+          "A gas valve leaking",
+          "A failed compressor"
+        ],
+        "answer": 1,
+        "explain": "No rain plus high humidity points to condensate. Check the pan, the trap and the drain line first. If it had been raining, the curb, the cabinet seams and the outdoor air hood would also be suspects."
+      },
+      {
+        "type": "concept",
+        "title": "Too much outdoor air",
+        "body": "Outdoor air is extra load. If the damper sits further open than the ventilation design, the unit cannot keep up at the extremes: warm and sticky in summer, cold and drafty in winter, with long run times in both.\n\nCheck it with three temperatures and the percent outdoor air formula from the economizer lesson. Then find out why: a failed actuator, a slipped linkage, a minimum position set too high or a sensor telling the control to economize when it should not."
+      },
+      {
+        "type": "mcq",
+        "prompt": "In January a restaurant complains of cold drafts and a unit that heats constantly. The burners and airflow are normal. Outdoor air is 20°F, return air 70°F and mixed air 45°F. What do you conclude?",
+        "choices": [
+          "The heat exchanger is cracked",
+          "The gas pressure is too high",
+          "The thermostat is out of calibration",
+          "About half the air is outdoor air, so the damper is too far open"
+        ],
+        "answer": 3,
+        "explain": "% OA = (70 − 45) ÷ (70 − 20) × 100 = 50%. That is far above a normal minimum position. Find out why the damper is open that far."
+      },
+      {
+        "type": "mcq",
+        "prompt": "After a lightning storm a rooftop unit's breaker is tripped. What is the right approach?",
+        "choices": [
+          "Reset the breaker until it holds",
+          "Install a larger breaker",
+          "With power off, check the compressor and motors for shorts to ground and inspect contactors and wiring before resetting",
+          "Replace the thermostat"
+        ],
+        "answer": 2,
+        "explain": "A breaker trips for a reason. Resetting into a grounded compressor can cause more damage and is dangerous. Check windings to ground, look for burned wiring and components, then restore power and verify voltage on all three legs."
+      },
+      {
+        "type": "mcq",
+        "prompt": "An electrician replaced a rooftop unit's feeder yesterday. Today airflow is weak and the scroll compressor is loud and not cooling. What happened?",
+        "choices": [
+          "The filters plugged overnight",
+          "Two phases were swapped, so the three-phase motors are running backward",
+          "The unit lost its refrigerant charge",
+          "The thermostat was miswired"
+        ],
+        "answer": 1,
+        "explain": "Reversed phase sequence turns every three-phase motor backward. The blower moves little air and the scroll does not pump. With power locked out, swap two incoming leads and recheck rotation."
+      },
+      {
+        "type": "mcq",
+        "prompt": "In early summer a rooftop unit trips on high pressure every afternoon. The condenser fans run. The coil face is covered in a grey mat of cottonwood seed. What is the fix?",
+        "choices": [
+          "Recover some refrigerant to lower the head pressure",
+          "Replace the high pressure switch",
+          "Raise the high pressure switch setting",
+          "Clean the condenser coil, then recheck head pressure"
+        ],
+        "answer": 3,
+        "explain": "A matted coil blocks airflow, so the condenser cannot reject heat and head pressure climbs. Clean the coil. Removing refrigerant or changing the switch hides the cause and leaves the unit wrong once the coil is clean."
+      },
+      {
+        "type": "tf",
+        "prompt": "A blower belt that is cracked and glazed should simply be tightened at the PM visit.",
+        "answer": false,
+        "explain": "Cracks and glazing mean the belt is worn or has been slipping. Replace it, check pulley wear and alignment, and set the tension to the manufacturer's figure."
+      }
+    ],
+    "flashcards": [
+      { "q": "Why trap a draw-through unit's drain?", "a": "The pan is under suction. Without a water seal, incoming air holds water in the pan." },
+      { "q": "First check when stage two will not run?", "a": "Is there a Y2 call at the unit, and is that stage locked out on a safety?" },
+      { "q": "Water in the ceiling, humid day, no rain?", "a": "Suspect the condensate pan, trap and drain first." },
+      { "q": "Breaker tripped after a storm?", "a": "Check for shorts to ground and damage before resetting. Never upsize the breaker." },
+      { "q": "Weak airflow and noisy scroll after electrical work?", "a": "Reversed phase sequence. Swap two incoming leads with power locked out." },
+      { "q": "High head with cottonwood on the coil?", "a": "Clean the condenser coil, then recheck pressures." }
+    ]
+  }
+]

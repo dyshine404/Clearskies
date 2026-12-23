@@ -9,12 +9,14 @@ export function Learn() {
   return (
     <div className="screen">
       <h1>Learning path</h1>
-      <p className="muted">Six tiers, beginner to expert. Everything is open, so start where the work is.</p>
+      <p className="muted">Six tiers from beginner to expert, then deep dives into the equipment. Everything is open, so start where the work is.</p>
       {TIERS.map((t) => {
         const ls = LESSONS.filter((l) => l.tier === t.n);
         return (
-          <section key={t.n} className="tier" style={{ '--a1': t.color, '--a2': t.color2 } as React.CSSProperties}>
-            <div className="tier-head"><span className="tier-num">{t.n}</span><div><h2>{t.name}</h2><span className="muted">{t.blurb}</span></div></div>
+          <div key={t.n} className="tier-wrap">
+          {t.n === 7 && <div className="deep-head"><div className="eyebrow">Deep dives</div><h2>Inside the equipment</h2><p className="muted">How each machine is built, how it runs and how it fails.</p></div>}
+          <section className="tier" style={{ '--a1': t.color, '--a2': t.color2 } as React.CSSProperties}>
+            <div className="tier-head"><span className="tier-num">{t.deep ? <Icon name={({ 7: 'repeat', 8: 'snow', 9: 'wind', 10: 'layers' } as Record<number, string>)[t.n]} size={24} /> : t.n}</span><div><h2>{t.name}</h2><span className="muted">{t.blurb}</span></div></div>
             <div className="tier-list">
               {ls.map((l) => {
                 const m = mastery(s, l.id), done = !!s.lessons[l.id];
@@ -28,6 +30,7 @@ export function Learn() {
               })}
             </div>
           </section>
+          </div>
         );
       })}
     </div>

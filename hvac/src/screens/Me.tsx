@@ -38,7 +38,7 @@ export function Me() {
           <div className="card"><div className="eyebrow">Mastery by tier</div>
             {TIERS.map((t) => {
               const ls = LESSONS.filter((l) => l.tier === t.n), m = ls.reduce((a, l) => a + mastery(s, l.id), 0) / ls.length;
-              return <div key={t.n} className="path-row"><span className="tier-dot" style={{ background: `linear-gradient(135deg, ${t.color}, ${t.color2})` }}>{t.n}</span>
+              return <div key={t.n} className="path-row"><span className="tier-dot" style={{ background: `linear-gradient(135deg, ${t.color}, ${t.color2})` }}>{t.deep ? <Icon name="search" size={15} stroke={2.6} /> : t.n}</span>
                 <div className="grow"><b>{t.name}</b><div className="bar thin"><div style={{ width: `${m * 100}%`, background: `linear-gradient(90deg, ${t.color}, ${t.color2})` }} /></div></div><span className="muted">{Math.round(m * 100)}%</span></div>;
             })}
             <p className="muted small">Mastery blends your first-try quiz score with how well you still recall the lesson's cards over time.</p>

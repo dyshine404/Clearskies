@@ -1,0 +1,794 @@
+[
+  {
+    "id": "t7-reciprocating",
+    "tier": 7,
+    "title": "Reciprocating compressors",
+    "summary": "Inside the piston compressor: crankshaft, reed valves, the four steps of a stroke and why clearance volume costs capacity.",
+    "minutes": 8,
+    "tags": ["compressors", "components", "commercial-refrigeration"],
+    "why": "Walk-ins, older rooftops and thousands of semi-hermetics still run on pistons. Knowing what each part does lets you read a noisy, weak or failed compressor instead of guessing.",
+    "objectives": [
+      "Name the main parts of a reciprocating compressor and what each does",
+      "Put the four steps of a piston stroke in order",
+      "Explain why volumetric efficiency falls as compression ratio rises",
+      "Tell hermetic, semi-hermetic and open-drive compressors apart"
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "The moving parts",
+        "body": "The motor turns a **crankshaft**. A **connecting rod** turns that rotation into the up-and-down travel of a **piston** in a cylinder.\n\nOn top of the cylinder sits the **valve plate**. It holds thin spring-steel **reed valves**: a **suction reed** that lets gas into the cylinder and a **discharge reed** that lets it out to the head. Nothing mechanical opens the reeds. They are pushed open and shut only by **pressure difference**.",
+        "visual": "recip"
+      },
+      {
+        "type": "match",
+        "prompt": "Match each part to its job.",
+        "pairs": [
+          ["Crankshaft", "Turns motor rotation into an offset throw"],
+          ["Connecting rod", "Links the crank throw to the piston"],
+          ["Suction reed", "Lets low pressure gas into the cylinder"],
+          ["Discharge reed", "Lets compressed gas out to the head"],
+          ["Valve plate", "Holds the reeds above the cylinder"]
+        ],
+        "explain": "The crankshaft and rod convert rotation into piston travel. The valve plate carries both sets of reeds, which act as one-way doors in and out of the cylinder."
+      },
+      {
+        "type": "concept",
+        "title": "Four steps in every revolution",
+        "body": "Start with the piston at the top. A little high pressure gas is trapped above it.\n\n**1. Re-expansion:** the piston moves down and that trapped gas expands until cylinder pressure falls just below suction pressure. **2. Suction:** the suction reed opens and the cylinder fills. **3. Compression:** the piston rises, both reeds are shut and pressure climbs. **4. Discharge:** cylinder pressure rises just above head pressure, the discharge reed opens and gas is pushed out."
+      },
+      {
+        "type": "order",
+        "prompt": "Starting with the piston at the top of its travel, put the four steps in order.",
+        "items": [
+          "Trapped clearance gas re-expands",
+          "Suction reed opens and the cylinder fills",
+          "Both reeds closed, piston compresses the gas",
+          "Discharge reed opens and gas leaves"
+        ],
+        "explain": "The down stroke is re-expansion then suction. The up stroke is compression then discharge. No new gas can enter until the trapped gas has expanded below suction pressure."
+      },
+      {
+        "type": "concept",
+        "title": "Clearance volume",
+        "body": "The piston cannot touch the valve plate, so a small space is always left at the top: the **clearance volume**. The gas left in it is at discharge pressure.\n\nThat gas must re-expand before the suction reed can open, and the part of the down stroke spent re-expanding pulls in **no new refrigerant**. **Volumetric efficiency** is the gas actually pumped divided by the cylinder's swept volume. The higher the **compression ratio**, the further the trapped gas has to expand, so volumetric efficiency falls."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A low-temp reciprocating compressor pumps less gas per stroke as its compression ratio rises. What is the main reason?",
+        "choices": [
+          "The motor slows down in proportion to head pressure",
+          "The reeds open earlier on the down stroke",
+          "Trapped clearance gas takes more of the down stroke to re-expand",
+          "The piston travels a shorter distance"
+        ],
+        "answer": 2,
+        "explain": "The stroke length does not change. With a higher ratio, the gas left in the clearance volume must expand further before cylinder pressure drops below suction pressure, so less of the stroke is left for filling."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A compressor has a displacement of 20 CFM. At the current conditions its volumetric efficiency is 75%. How many CFM of suction gas does it actually pump?",
+        "answer": 15,
+        "tolerance": 0.2,
+        "unit": "CFM",
+        "explain": "Actual flow = displacement × volumetric efficiency = 20 × 0.75 = 15 CFM. The other 5 CFM of swept volume is lost, mostly to re-expansion."
+      },
+      {
+        "type": "tf",
+        "prompt": "The reed valves in a reciprocating compressor are opened by a camshaft, like the valves in a car engine.",
+        "answer": false,
+        "explain": "Reeds are opened and closed only by the pressure difference across them. That is why a broken or leaking reed shows up as lost pumping ability: the one-way door no longer seals."
+      },
+      {
+        "type": "concept",
+        "title": "Hermetic, semi-hermetic, open",
+        "body": "A **hermetic** compressor has motor and pump sealed in a **welded** shell. It cannot be opened in the field: if it fails, it is replaced.\n\nA **semi-hermetic** has the motor and pump in one **bolted** housing. Heads, valve plates and the oil pump can be serviced or the whole unit rebuilt. An **open-drive** compressor has its motor outside, driving the shaft through a coupling or belts. It needs a **shaft seal**, which can leak, but a motor burnout never contaminates the refrigerant circuit."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which statement about an open-drive compressor is correct?",
+        "choices": [
+          "A shaft seal keeps refrigerant in where the shaft leaves the housing",
+          "Its motor windings are cooled by suction gas",
+          "It is welded shut and cannot be serviced",
+          "A motor burnout fills the system with acid"
+        ],
+        "answer": 0,
+        "explain": "The motor sits outside the refrigerant circuit, so the rotating shaft must pass through a seal. The seal is a known leak point, but the motor can be changed without opening the system."
+      },
+      {
+        "type": "concept",
+        "title": "Getting oil to the bearings",
+        "body": "Small hermetics rely on **splash** or a simple pickup in the end of the crankshaft that slings oil from the sump up to the bearings and cylinder walls.\n\nLarger semi-hermetics use a **positive-displacement oil pump** on the end of the crankshaft. It forces oil through drilled passages in the shaft to the main and rod bearings. Either way, the oil must be **in the crankcase** and must be oil, not oil thinned with liquid refrigerant.",
+        "tip": "On a semi-hermetic with a sight glass, check the oil level and look at the oil with the compressor running. Heavy foaming means refrigerant is boiling out of it."
+      },
+      {
+        "type": "mcq",
+        "prompt": "How do most larger semi-hermetic reciprocating compressors lubricate their bearings?",
+        "choices": [
+          "Oil mist carried in the discharge gas",
+          "Grease packed at the factory",
+          "Refrigerant liquid injected at the bearings",
+          "A pump on the crankshaft forces oil through drilled passages"
+        ],
+        "answer": 3,
+        "explain": "A positive-displacement pump driven by the crankshaft sends pressurized oil through the shaft to each bearing. That is why these compressors have an oil pressure safety control."
+      },
+      {
+        "type": "concept",
+        "title": "Where pistons still earn their keep",
+        "body": "Scrolls have taken over most residential and light commercial air conditioning. Reciprocating compressors are still common in **refrigerators and small self-contained cases**, **walk-in condensing units**, **supermarket racks**, older rooftop and split systems, and high pressure **CO2** equipment.\n\nSemi-hermetics stay popular in refrigeration because they handle **high compression ratios**, can be **unloaded** in steps and can be **rebuilt** instead of scrapped."
+      },
+      {
+        "type": "tf",
+        "prompt": "One reason semi-hermetic reciprocating compressors remain common in refrigeration is that they can be opened and rebuilt.",
+        "answer": true,
+        "explain": "Bolted construction lets a technician or rebuilder replace valve plates, pistons, bearings and the oil pump. A welded hermetic has to be replaced as a unit."
+      }
+    ],
+    "flashcards": [
+      { "q": "What opens and closes a reed valve?", "a": "Pressure difference across it. Nothing mechanical." },
+      { "q": "Four steps of a piston revolution, from the top", "a": "Re-expansion, suction, compression, discharge." },
+      { "q": "What is clearance volume?", "a": "The space left above the piston at the top of its stroke. Gas trapped there must re-expand." },
+      { "q": "What happens to volumetric efficiency as compression ratio rises?", "a": "It falls: re-expansion uses more of the down stroke." },
+      { "q": "Hermetic vs semi-hermetic", "a": "Hermetic is welded and replaced. Semi-hermetic is bolted and can be serviced." },
+      { "q": "What does an open-drive compressor need that a hermetic does not?", "a": "A shaft seal where the shaft leaves the housing." }
+    ]
+  },
+  {
+    "id": "t7-scroll",
+    "tier": 7,
+    "title": "Scroll compressors",
+    "summary": "How two spirals compress gas without valves, why scrolls forgive some liquid, and what reverse rotation, internal protection and modulation look like.",
+    "minutes": 9,
+    "tags": ["compressors", "components", "diagnostics"],
+    "why": "The scroll is the compressor you will meet most often. Its normal habits, such as a brief noise at shutdown, are easy to misread, and a miswired three-phase scroll is a classic callback.",
+    "objectives": [
+      "Describe how a gas pocket moves through a scroll set",
+      "Explain axial and radial compliance",
+      "Recognize a three-phase scroll running backward",
+      "Describe how digital, two-stage and vapor-injected scrolls change capacity"
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "Two spirals",
+        "body": "A scroll set is two matching spirals nested together. The **fixed scroll** stays still. The **orbiting scroll** is driven by an offset on the crankshaft and moves in a small circle **without spinning**.\n\nThat motion traps crescent-shaped **pockets** of gas at the outer edge and walks them inward. Each pocket gets smaller as it nears the centre, where the gas leaves through the **discharge port**. Suction, compression and discharge all happen at once in different pockets, so flow is **smooth and continuous**.",
+        "visual": "scroll"
+      },
+      {
+        "type": "order",
+        "prompt": "Put the journey of one pocket of gas through a scroll set in order.",
+        "items": [
+          "Gas enters at the outer edge of the scrolls",
+          "The orbiting scroll seals off a pocket",
+          "The pocket moves inward and shrinks",
+          "Gas leaves through the centre discharge port"
+        ],
+        "explain": "Scrolls compress from the outside in. The pocket is sealed at the rim, squeezed as it travels toward the middle and released at the centre port."
+      },
+      {
+        "type": "tf",
+        "prompt": "The orbiting scroll spins on its own axis like a fan blade.",
+        "answer": false,
+        "explain": "It orbits: every point on it traces a small circle, but the scroll itself does not rotate. A coupling under the scroll stops it from spinning so the spirals stay meshed."
+      },
+      {
+        "type": "concept",
+        "title": "Few parts, no valves",
+        "body": "A scroll has **no suction or discharge reeds** and no pistons or rods. There is almost **no clearance volume**, so nothing has to re-expand and volumetric efficiency stays high.\n\nFewer moving parts and continuous flow mean less vibration and noise than a piston compressor of the same size. In most scrolls the shell is at **suction pressure** and the motor is cooled by suction gas."
+      },
+      {
+        "type": "concept",
+        "title": "Compliance",
+        "body": "Many scrolls are built so the two spirals can give way slightly. **Axial compliance** lets the scrolls separate a little along the shaft, so the tips lift off the opposite base. **Radial compliance** lets the orbiting scroll move sideways, away from the flanks of the fixed scroll.\n\nIf a little liquid or debris comes through, the scrolls **part and let it pass**, then reseal. That is why scrolls tolerate some liquid better than a piston compressor. Better is not immune: heavy or repeated flooding still washes out bearings and breaks scrolls."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Why does a scroll usually survive a small amount of liquid that would damage a reciprocating compressor?",
+        "choices": [
+          "Its scrolls can separate slightly and let the liquid through",
+          "Its suction reeds are thicker",
+          "Liquid cannot enter a scroll shell",
+          "It turns much more slowly"
+        ],
+        "answer": 0,
+        "explain": "Axial and radial compliance let the scroll set unload for a moment instead of trying to compress liquid. A piston has nowhere for liquid to go except through the valves."
+      },
+      {
+        "type": "concept",
+        "title": "Shutdown and the check valve",
+        "body": "When a scroll stops, high pressure gas at the centre tries to flow back out through the scrolls and can spin them **backward** for a moment. A **discharge check valve** at the top of the scroll set closes to keep the high side from unloading back through the compressor.\n\nA short whir or rattle for a second or so at shutdown is **normal** on many scrolls. Backward running that goes on, or a high side that quickly equalizes through the compressor, points to a leaking check valve.",
+        "tip": "Do not run a scroll in a deep vacuum or use it to pump down a system for service unless the manufacturer allows it. The motor terminals can arc internally."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A customer reports a one-second rattle from the outdoor unit each time the scroll shuts off. The system cools well and pressures are normal. What is the most likely explanation?",
+        "choices": [
+          "A broken connecting rod",
+          "A failed run capacitor",
+          "Liquid slugging at start-up",
+          "Normal brief reverse rotation as the scrolls equalize"
+        ],
+        "answer": 3,
+        "explain": "Many scrolls spin backward briefly at shutdown until the discharge check valve seats. A scroll has no connecting rod, and the noise here is at shutdown, not start-up."
+      },
+      {
+        "type": "concept",
+        "title": "Three-phase scrolls can run backward",
+        "body": "A scroll only pumps in one direction. A three-phase motor turns whichever way the phases are connected, so a three-phase scroll wired with the wrong phase order **runs backward**.\n\nThe signs: it is **loud**, suction and discharge pressures stay **close together**, and amps are **well below normal**. Shut it off and **swap any two of the three line leads**. Running backward for long overheats and damages the compressor, which is why many units carry a **phase monitor**."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A newly installed three-phase scroll is noisy, draws low amps and the suction and discharge pressures barely separate. What should you do?",
+        "choices": [
+          "Add refrigerant until the pressures separate",
+          "Replace the start capacitor",
+          "Shut it off and swap any two line leads",
+          "Let it run for an hour to seat the scrolls"
+        ],
+        "answer": 2,
+        "explain": "Noise, low amps and no pressure difference on a three-phase scroll mean reverse rotation. Swapping any two line leads reverses the motor. Three-phase compressors have no start capacitor."
+      },
+      {
+        "type": "concept",
+        "title": "Protection built inside",
+        "body": "Most scrolls have a **motor overload** in the windings that opens on high temperature or current. It can take a long time to cool and reset, sometimes over an hour.\n\nMany also have a **thermal disc**: a bimetal disc near the discharge port that opens when discharge gas gets too hot, and an **internal pressure relief (IPR)** valve that opens when the difference between high and low side passes a set limit. Both dump hot discharge gas into the suction side of the shell, which heats the motor and **trips the overload**."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each internal device to what it reacts to.",
+        "pairs": [
+          ["Motor overload", "Winding temperature or current"],
+          ["Thermal disc", "Discharge gas temperature too high"],
+          ["Internal pressure relief", "High-to-low pressure difference too big"],
+          ["Discharge check valve", "Gas trying to flow backward at shutdown"]
+        ],
+        "explain": "The thermal disc and IPR do not stop the compressor themselves. They bypass hot gas to the low side so the motor overload opens. A hot shell with an open winding circuit may simply need time to cool."
+      },
+      {
+        "type": "concept",
+        "title": "Changing capacity",
+        "body": "A **two-stage scroll** opens bypass ports in the first part of the scroll so some gas returns to suction. It runs at roughly two-thirds capacity on low stage, depending on the model.\n\nA **digital scroll** lifts one scroll a tiny distance so the set stops pumping while the motor keeps turning. Varying the share of each cycle spent loaded gives stepless capacity. **Enhanced vapor injection (EVI)** adds a port partway along the scroll. Vapor from an economizer heat exchanger is injected there, which raises capacity and lowers discharge temperature at low-temp and cold-climate heat pump conditions."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A digital scroll is running a 20-second cycle. The scrolls are loaded for 12 seconds and separated for 8 seconds. About what percent of full capacity is it delivering?",
+        "answer": 60,
+        "tolerance": 1,
+        "unit": "%",
+        "explain": "Capacity is the loaded share of the cycle: 12 ÷ 20 = 0.60, or 60%. The motor runs the whole time. Only the pumping is switched on and off."
+      }
+    ],
+    "flashcards": [
+      { "q": "Which way does gas travel through a scroll set?", "a": "From the outer edge inward to the centre discharge port." },
+      { "q": "Axial vs radial compliance", "a": "Axial: scrolls separate along the shaft. Radial: orbiting scroll moves sideways off the flanks." },
+      { "q": "Signs of a three-phase scroll running backward", "a": "Loud, low amps, suction and discharge pressures close together." },
+      { "q": "Fix for a three-phase scroll running backward", "a": "Power off, swap any two of the three line leads." },
+      { "q": "What do the thermal disc and IPR do when they open?", "a": "Bypass hot discharge gas to the low side, which trips the motor overload." },
+      { "q": "How does a digital scroll reduce capacity?", "a": "It separates the scrolls for part of each cycle while the motor keeps running." }
+    ]
+  },
+  {
+    "id": "t7-rotary-screw-centrifugal",
+    "tier": 7,
+    "title": "Rotary, screw and centrifugal",
+    "summary": "The rest of the compressor family: rolling-piston rotaries in mini-splits, oil-flooded screws and centrifugals that turn speed into pressure.",
+    "minutes": 8,
+    "tags": ["compressors", "chillers", "components"],
+    "why": "From a 9,000 BTU/h mini-split to a 1,000 ton chiller, the compressor type sets how the machine is controlled, lubricated and diagnosed. You should know what is inside before you connect gauges.",
+    "objectives": [
+      "Tell positive-displacement compressors from dynamic ones",
+      "Describe how rolling-piston rotary and screw compressors trap and squeeze gas",
+      "Explain how a centrifugal compressor builds pressure and what surge is",
+      "Match compressor types to the size of equipment they usually serve"
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "Two families",
+        "body": "A **positive-displacement** compressor traps a fixed volume of gas and physically squeezes it into a smaller space. Reciprocating, scroll, rotary and screw compressors all work this way. They will keep trying to pump against whatever pressure is in front of them.\n\nA **dynamic** compressor traps nothing. It speeds the gas up and then converts that speed into pressure. The **centrifugal** is the dynamic compressor of our trade. How much pressure it can build depends on impeller speed and gas flow."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which of these is a dynamic compressor, not a positive-displacement one?",
+        "choices": ["Screw", "Centrifugal", "Scroll", "Rolling-piston rotary"],
+        "answer": 1,
+        "explain": "A centrifugal adds velocity with an impeller and converts it to pressure. Screw, scroll and rotary compressors all trap a volume of gas and reduce it."
+      },
+      {
+        "type": "concept",
+        "title": "Rolling-piston rotary",
+        "body": "Inside a round cylinder, a **roller** rides on an offset part of the shaft and rolls around the cylinder wall. A spring-loaded **vane** presses on the roller and divides the space into a suction side and a compression side. As the roller goes round, one side grows and fills while the other shrinks and compresses.\n\nThese compressors are compact, cheap and quiet. They power most **mini-splits**, window units and small heat pumps. A **twin rotary** has two rollers set opposite each other, which balances the forces and runs smoother over a wide speed range."
+      },
+      {
+        "type": "concept",
+        "title": "High-side shell",
+        "body": "Most rotaries discharge into their own shell, so the **shell is at discharge pressure and temperature**. Suction gas goes straight into the cylinder through a small **accumulator** strapped to the side of the compressor.\n\nA hot shell is normal on a rotary. With no pool of cool suction gas inside, the cylinder has little protection from liquid, which is why that accumulator is there."
+      },
+      {
+        "type": "mcq",
+        "prompt": "On a running mini-split with a rotary compressor, the compressor shell is too hot to keep a hand on. What does that tell you by itself?",
+        "choices": [
+          "The compressor is low on oil",
+          "The reversing valve is stuck",
+          "The system is overcharged",
+          "Nothing unusual: the shell is on the high side"
+        ],
+        "answer": 3,
+        "explain": "Most rotaries have a high-side shell filled with discharge gas, so it runs hot by design. Judge the system by pressures, temperatures and the manufacturer's data, not by shell temperature alone."
+      },
+      {
+        "type": "tf",
+        "prompt": "A twin rotary uses two rollers set opposite each other to reduce vibration.",
+        "answer": true,
+        "explain": "The two rollers are 180° apart, so their forces largely cancel. That makes twin rotaries a good fit for inverter systems that run from very low to high speed."
+      },
+      {
+        "type": "concept",
+        "title": "Screw compressors",
+        "body": "A twin-screw has two meshing helical rotors: a **male rotor** with lobes and a **female rotor** with flutes. Gas fills the grooves at the suction end, is sealed in as the rotors turn, and is pushed along toward the discharge end as the space between lobes and housing gets smaller.\n\nMost are **oil-flooded**: oil is injected into the rotors to **seal** the clearances, **cool** the gas and lubricate. All that oil leaves with the discharge gas, so a large **oil separator** catches it and sends it back. A **slide valve** along the rotors changes how much of their length does the compressing, giving smooth capacity control."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Why is oil injected directly into the rotors of most screw compressors?",
+        "choices": [
+          "To raise the discharge temperature",
+          "To seal the rotor clearances and cool the gas",
+          "To replace the refrigerant charge",
+          "To slow the rotors at part load"
+        ],
+        "answer": 1,
+        "explain": "The rotors run with small gaps and no rings. Injected oil fills those gaps so gas does not leak back, and it absorbs heat of compression. The oil separator then recovers it."
+      },
+      {
+        "type": "order",
+        "prompt": "Put the path through an oil-flooded screw compressor in order.",
+        "items": [
+          "Gas fills the rotor grooves at the suction end",
+          "Rotors seal the gas and oil is injected",
+          "The trapped volume shrinks along the rotors",
+          "Gas and oil leave at the discharge end",
+          "The oil separator removes the oil"
+        ],
+        "explain": "Gas is trapped, flooded with oil, squeezed along the length of the rotors and discharged. The separator returns the oil to the compressor while the gas goes on to the condenser."
+      },
+      {
+        "type": "concept",
+        "title": "Centrifugal compressors",
+        "body": "A high-speed **impeller** takes gas in at its centre and flings it outward, adding **velocity**. The gas then enters the **diffuser**, a widening passage where it slows down and that velocity becomes **pressure**.\n\n**Inlet guide vanes** ahead of the impeller swirl and throttle the incoming gas to cut capacity. Many machines also vary speed. If flow drops too low while the pressure lift stays high, the impeller cannot hold the gas back and it **reverses in pulses**. That is **surge**: a rhythmic whoosh, swinging amps and pressures, and real damage to bearings if it continues."
+      },
+      {
+        "type": "mcq",
+        "prompt": "In a centrifugal compressor, where is the gas's velocity turned into pressure?",
+        "choices": ["In the diffuser", "In the inlet guide vanes", "In the oil separator", "At the slide valve"],
+        "answer": 0,
+        "explain": "The impeller adds velocity. The diffuser slows the gas in a widening passage, converting that velocity into pressure. Inlet guide vanes control flow into the impeller."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A centrifugal chiller at light load makes a repeating whooshing sound while motor amps swing up and down. What is happening?",
+        "choices": [
+          "Liquid slugging through the reed valves",
+          "Normal slide valve movement",
+          "Surge: gas is reversing through the impeller",
+          "The oil separator is flooding"
+        ],
+        "answer": 2,
+        "explain": "Surge happens when flow is too low for the pressure lift, such as light load with high condenser water temperature. Gas flows backward in pulses. A centrifugal has no reeds or slide valve."
+      },
+      {
+        "type": "concept",
+        "title": "What fits where",
+        "body": "In general terms: **rotaries** cover fractional sizes up to a few tons. **Scrolls** run from about a ton to a few tens of tons each, and are grouped in multiples for more. **Reciprocating** compressors span small refrigeration up to mid-size commercial. **Screws** start at a few tens of tons and reach several hundred tons in chillers and industrial refrigeration. **Centrifugals** serve large chillers, from around a hundred tons to several thousand.\n\nThe ranges overlap and keep shifting, so treat them as a guide and read the data plate."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each compressor type to where you typically find it.",
+        "pairs": [
+          ["Rolling-piston rotary", "Mini-splits and window units"],
+          ["Scroll", "Residential and light commercial AC"],
+          ["Screw", "Mid to large chillers, industrial"],
+          ["Centrifugal", "Very large water chillers"]
+        ],
+        "explain": "Size and duty decide the type. Small inverter equipment uses rotaries, unitary equipment uses scrolls, and chillers move to screws and then centrifugals as tonnage grows."
+      }
+    ],
+    "flashcards": [
+      { "q": "Positive displacement vs dynamic", "a": "Positive displacement traps and squeezes gas. Dynamic adds velocity and converts it to pressure." },
+      { "q": "What divides suction from compression in a rolling-piston rotary?", "a": "A spring-loaded vane riding on the roller." },
+      { "q": "Is a rotary compressor shell normally hot?", "a": "Yes. Most have a high-side shell at discharge pressure and temperature." },
+      { "q": "Three jobs of injected oil in a screw compressor", "a": "Seal rotor clearances, cool the gas, lubricate." },
+      { "q": "What does a screw compressor's slide valve do?", "a": "Changes how much rotor length compresses gas, to vary capacity." },
+      { "q": "What is surge?", "a": "Gas reversing in pulses through a centrifugal impeller when flow is too low for the lift." }
+    ]
+  },
+  {
+    "id": "t7-capacity-control",
+    "tier": 7,
+    "title": "Capacity control",
+    "summary": "How compressors turn down to match the load: cycling, unloaders, hot gas bypass, staging, digital scrolls and variable speed.",
+    "minutes": 8,
+    "tags": ["compressors", "controls", "commercial-refrigeration"],
+    "why": "Loads are almost never at design. A compressor that cannot turn down short-cycles, swings temperatures and wears out early, so you need to know which method a system uses and how it should behave.",
+    "objectives": [
+      "Explain why matching capacity to load matters",
+      "Describe how cylinder unloaders, hot gas bypass and staging reduce capacity",
+      "Calculate simple capacity steps",
+      "Explain why variable speed compressors have a minimum speed"
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "The load is rarely full",
+        "body": "Equipment is sized for the hottest design hour, yet most hours are milder. A compressor with only one speed deals with the extra capacity by **cycling on and off**.\n\nWhen capacity is far above the load, run times get short. **Short-cycling** is hard on a compressor: every start draws high inrush current and heats the windings, contactors pit, and oil pumped out at start-up may not have time to return. Space temperature and humidity also swing more."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Why is short-cycling hard on a compressor?",
+        "choices": [
+          "It lowers the compression ratio too far",
+          "It overcools the windings",
+          "Frequent starts heat the motor and oil may not return between cycles",
+          "It raises volumetric efficiency"
+        ],
+        "answer": 2,
+        "explain": "Each start means inrush current and winding heat. Oil leaves the compressor at start-up and needs run time to come back. Many short runs can leave the crankcase low on oil."
+      },
+      {
+        "type": "concept",
+        "title": "Cylinder unloaders",
+        "body": "A multi-cylinder semi-hermetic can **unload** some cylinders. Depending on the design, a solenoid either **blocks suction gas** from reaching those cylinders or **bypasses** their discharge back to suction. The pistons still move, but those cylinders pump nothing useful.\n\nCapacity drops in steps, one bank at a time. Power drops too, though not quite in proportion. Unloaded operation also means less gas moving through the system, so suction line velocity and **oil return** need attention."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A 6-cylinder semi-hermetic unloads one bank of 2 cylinders. About what percent of full capacity is left?",
+        "answer": 67,
+        "tolerance": 1,
+        "unit": "%",
+        "explain": "Four of six cylinders are still pumping: 4 ÷ 6 = 0.667, about 67%. Unloading both unloadable banks on a 6-cylinder would leave 2 ÷ 6, about 33%."
+      },
+      {
+        "type": "concept",
+        "title": "Hot gas bypass",
+        "body": "A **hot gas bypass** valve feeds discharge gas back to the low side, usually into the evaporator inlet, when suction pressure falls to its setting. This puts a **false load** on the compressor so it keeps running at light load and the coil does not freeze.\n\nIt works, but it is expensive: the compressor uses nearly full power while the bypassed gas does **no useful cooling**. It is a way to keep a system stable, not a way to save energy."
+      },
+      {
+        "type": "tf",
+        "prompt": "Hot gas bypass reduces a compressor's energy use in proportion to the drop in load.",
+        "answer": false,
+        "explain": "The compressor keeps pumping close to its full flow. Part of that flow is simply sent back to the low side. Useful capacity drops but power does not drop much."
+      },
+      {
+        "type": "concept",
+        "title": "Staging compressors in parallel",
+        "body": "Several compressors can share common suction and discharge piping, as on a supermarket **rack** or a multi-scroll chiller. The controller turns compressors on and off to hold a **suction pressure** or water temperature setpoint.\n\nFour equal compressors give steps of 25%. **Unequal** sizes give more combinations and finer steps. Good controls also **rotate** the lead compressor so run hours even out, and add a variable-capacity compressor to fill the gaps between steps."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A rack has four equal compressors. The load is 60% of total rack capacity. What is the smallest number of compressors that must run to carry it?",
+        "answer": 3,
+        "tolerance": 0,
+        "unit": "compressors",
+        "explain": "Each compressor is 25%. Two give 50%, which is short. Three give 75%, enough to carry 60%. The controller then cycles the third to trim."
+      },
+      {
+        "type": "concept",
+        "title": "Two-stage and digital scrolls",
+        "body": "A **two-stage scroll** has a solenoid that opens internal bypass ports, dropping it to roughly two-thirds capacity. Long, quiet low-stage runs improve comfort and humidity removal.\n\nA **digital scroll** separates its scrolls for part of each short cycle. The longer the loaded share, the higher the capacity, which gives a wide stepless range. You will hear and feel it loading and unloading every few seconds. That is normal."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A digital scroll on a refrigeration rack changes sound every few seconds, and its suction pressure pulses slightly in time with it. What is the right response?",
+        "choices": [
+          "None needed: it is loading and unloading as designed",
+          "Replace the compressor for broken scrolls",
+          "Add a hard start kit",
+          "Raise the head pressure setpoint"
+        ],
+        "answer": 0,
+        "explain": "A digital scroll modulates by switching between loaded and unloaded states on a short cycle. The rhythmic sound change is the unloader solenoid working."
+      },
+      {
+        "type": "concept",
+        "title": "Variable speed",
+        "body": "A **variable frequency drive (VFD)** or inverter changes motor speed. On a positive-displacement compressor, gas flow follows speed closely, so slowing down is the most efficient way to shed capacity: compression ratio and power both fall.\n\nThere is a floor. Below the **minimum speed**, an oil pump or oil pickup may not feed the bearings, the motor gets less cooling, and gas velocity in the piping is too low to carry oil back. Controls therefore hold a minimum frequency and many run a periodic **oil return** cycle at higher speed."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Why do variable speed compressors have a programmed minimum speed?",
+        "choices": [
+          "To keep the discharge pressure above the IPR setting",
+          "To protect the run capacitor",
+          "Slow speed raises the compression ratio",
+          "Lubrication and oil return suffer if speed drops too low"
+        ],
+        "answer": 3,
+        "explain": "Bearing lubrication, motor cooling and the gas velocity that carries oil home all fall with speed. The manufacturer sets the lowest safe frequency. Do not program below it."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each capacity control method to the compressor it belongs to.",
+        "pairs": [
+          ["Cylinder unloaders", "Semi-hermetic reciprocating"],
+          ["Slide valve", "Screw"],
+          ["Inlet guide vanes", "Centrifugal"],
+          ["Scroll separation on a timed cycle", "Digital scroll"],
+          ["Inverter speed change", "Rotary in a mini-split"]
+        ],
+        "explain": "Each compressor type has its own way to turn down. Unloaders idle cylinders, a slide valve shortens the working rotor length, guide vanes throttle a centrifugal, and inverters change speed."
+      }
+    ],
+    "flashcards": [
+      { "q": "Why is short-cycling harmful?", "a": "Frequent hot starts, contactor wear, and oil may not return before the next stop." },
+      { "q": "What does a cylinder unloader do?", "a": "Stops selected cylinders from pumping, by blocking suction or bypassing gas." },
+      { "q": "Cost of hot gas bypass", "a": "Compressor uses near full power while bypassed gas does no useful cooling." },
+      { "q": "4 of 6 cylinders loaded gives what capacity?", "a": "About 67%." },
+      { "q": "Why a minimum speed on inverter compressors?", "a": "Bearing lubrication, motor cooling and oil return all need enough speed." },
+      { "q": "Capacity control on a screw and on a centrifugal", "a": "Screw: slide valve. Centrifugal: inlet guide vanes, often with speed control." }
+    ]
+  },
+  {
+    "id": "t7-lubrication-protection",
+    "tier": 7,
+    "title": "Oil and protection",
+    "summary": "What oil does, how it gets back to the compressor, and the safeties that shut a compressor down before it destroys itself.",
+    "minutes": 9,
+    "tags": ["compressors", "controls", "diagnostics"],
+    "why": "Most compressor failures trace back to oil: not enough of it, diluted, or cooked. Safeties are the compressor's last defence, and a tripped one is evidence to read, not a nuisance to jumper.",
+    "objectives": [
+      "State the three jobs oil does in a compressor",
+      "Explain how piping and crankcase heat keep oil where it belongs",
+      "Calculate net oil pressure",
+      "Describe what each common compressor safety protects against"
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "Three jobs",
+        "body": "Compressor oil **lubricates** bearings, journals, pistons and scroll surfaces. It **seals**: a film of oil closes the tiny gaps at rings, vanes, scroll tips and screw rotors so gas does not leak back. And it **cools**, carrying heat away from bearings and other hot surfaces.\n\nLose the film and metal touches metal. Thin the oil with liquid refrigerant and it does all three jobs badly."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Besides lubricating and cooling, what does compressor oil do?",
+        "choices": [
+          "Raises the saturation temperature",
+          "Absorbs moisture so no drier is needed",
+          "Insulates the motor windings from voltage",
+          "Seals clearances so gas does not leak back"
+        ],
+        "answer": 3,
+        "explain": "An oil film seals rings, vanes, scroll tips and rotor gaps. Without it the compressor loses pumping efficiency as well as wearing faster."
+      },
+      {
+        "type": "concept",
+        "title": "Oil leaves, so it must come back",
+        "body": "Every compressor sends some oil out with the discharge gas. It travels around the system and has to **return** through the suction line. In liquid refrigerant the oil mixes and flows easily. In the evaporator and suction line it must be **dragged along by gas velocity**.\n\nSo suction lines are sized to keep velocity up, horizontal runs are **pitched toward the compressor**, and tall vertical risers get an **oil trap** at the bottom. An oversized suction line cuts pressure drop but can strand oil, especially at part load.",
+        "tip": "Follow the manufacturer's line sizing tables. Bigger is not safer on a suction riser."
+      },
+      {
+        "type": "tf",
+        "prompt": "Oversizing a vertical suction riser helps oil return because there is less pressure drop.",
+        "answer": false,
+        "explain": "A larger pipe lowers gas velocity. In a riser, gas velocity is what lifts the oil. Too large a riser lets oil collect instead of returning, most of all when the compressor is unloaded or at low speed."
+      },
+      {
+        "type": "concept",
+        "title": "Oil types",
+        "body": "**Mineral oil** was the standard with older CFC and HCFC refrigerants. **Alkylbenzene (AB)** is a synthetic used with HCFCs and some blends. **Polyolester (POE)** is the usual oil for HFC and many newer refrigerants. **Polyvinyl ether (PVE)** is used by some manufacturers, often in mini-split and VRF equipment.\n\nPOE is strongly **hygroscopic**: it pulls moisture out of the air quickly, and moisture breaks POE down into **acid**. PVE also absorbs moisture but does not break down the same way. Keep containers sealed, keep the system open as short a time as possible, and use only the oil the compressor maker specifies."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each oil to the best description.",
+        "pairs": [
+          ["Mineral oil", "Older CFC and HCFC systems"],
+          ["POE", "Common with HFCs, forms acid with water"],
+          ["PVE", "Used in some mini-split and VRF units"],
+          ["Alkylbenzene", "Synthetic used with HCFCs"]
+        ],
+        "explain": "Oil must match the refrigerant and the compressor. POE's weakness is moisture: it absorbs water readily and then hydrolyzes into acid."
+      },
+      {
+        "type": "concept",
+        "title": "Migration and crankcase heat",
+        "body": "During the off cycle, refrigerant vapor **migrates** to the coldest part of the system and condenses there. If that is the compressor, liquid refrigerant soaks into the oil. On start-up, the pressure drop makes it boil violently. The oil **foams**, gets carried out of the crankcase, and the bearings run on diluted froth.\n\nA **crankcase heater** keeps the oil warmer than the rest of the system so refrigerant stays out of it. After a long power outage, let the heater work before starting. Many manufacturers call for up to 24 hours on larger equipment."
+      },
+      {
+        "type": "mcq",
+        "prompt": "An outdoor condensing unit sat with its disconnect off all winter. Before starting it in spring, what does the crankcase heater need?",
+        "choices": [
+          "To be energized ahead of time, for as long as the manufacturer says",
+          "To be disconnected so it does not overheat the oil",
+          "Nothing: it only matters in heating mode",
+          "To be wired in series with the compressor"
+        ],
+        "answer": 0,
+        "explain": "Refrigerant has had months to migrate into the cold compressor. Powering the heater ahead of time drives it out of the oil so the first start is not a flooded start."
+      },
+      {
+        "type": "concept",
+        "title": "Oil pressure safety",
+        "body": "Compressors with an oil pump have an **oil pressure safety control**. The pump works on top of crankcase pressure, so what matters is **net oil pressure**: oil pump discharge pressure **minus** crankcase (suction) pressure.\n\nThe control times how long net pressure stays low. A typical control trips, with a **manual reset**, if net pressure stays below about 9 psi for roughly two minutes. The delay lets pressure build at start-up. Exact values vary, so follow the compressor manufacturer."
+      },
+      {
+        "type": "numeric",
+        "prompt": "On a running semi-hermetic, the oil pump outlet reads 92 psig and crankcase pressure is 58 psig. What is the net oil pressure?",
+        "answer": 34,
+        "tolerance": 0.5,
+        "unit": "psi",
+        "explain": "Net oil pressure = oil pump discharge − crankcase pressure = 92 − 58 = 34 psi. The gauge at the pump alone would mislead you, because it includes crankcase pressure."
+      },
+      {
+        "type": "concept",
+        "title": "Discharge temperature",
+        "body": "Heat is what destroys oil. A commonly taught guideline is to keep the **discharge line** at or below about **225°F**, measured on the pipe a few inches from the compressor. The gas at the discharge valves or port inside is considerably hotter than the pipe surface, and at those temperatures oil starts to break down into carbon and sludge.\n\nHigh discharge temperature comes from **high compression ratio**, **high suction superheat** or both. Check the manufacturer's limit for the compressor in front of you."
+      },
+      {
+        "type": "mcq",
+        "prompt": "You measure 262°F on the discharge line 6 inches from a low-temp compressor. What does that reading mean?",
+        "choices": [
+          "Normal for low-temp work, no action needed",
+          "The oil is at risk: find the cause of the overheating",
+          "The compressor is flooding with liquid",
+          "The crankcase heater has failed on"
+        ],
+        "answer": 1,
+        "explain": "That is well above the commonly used 225°F guideline, and the valves inside are hotter still. Look for high compression ratio (dirty condenser, low suction pressure) and high return gas superheat. Flooding would make discharge cooler, not hotter."
+      },
+      {
+        "type": "concept",
+        "title": "The safeties",
+        "body": "An **internal overload** opens on winding heat or current. A **discharge thermostat** stops the compressor on high discharge temperature. A **high pressure control** opens on excessive head pressure, and a **low pressure control** opens on low suction pressure, guarding against loss of charge and running in a vacuum.\n\nA **phase monitor** stops three-phase equipment on phase loss, reversal or imbalance. An **anti-short-cycle timer** holds the compressor off for a few minutes after it stops so pressures can equalize and the motor can cool.\n\nWhen one trips, **find out why**. Never leave a safety jumpered."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each safety to what it guards against.",
+        "pairs": [
+          ["High pressure control", "Excessive head pressure"],
+          ["Low pressure control", "Loss of charge, running in a vacuum"],
+          ["Phase monitor", "Phase loss, reversal or imbalance"],
+          ["Anti-short-cycle timer", "Restarting too soon after a stop"],
+          ["Oil pressure control", "Low net oil pressure"]
+        ],
+        "explain": "Each safety watches one condition that would damage the compressor. A trip tells you which condition occurred. The job is to find the cause, not to reset and leave."
+      }
+    ],
+    "flashcards": [
+      { "q": "Three jobs of compressor oil", "a": "Lubricate, seal, cool." },
+      { "q": "What carries oil back up a suction riser?", "a": "Gas velocity. Oversized risers strand oil." },
+      { "q": "Why is POE oil kept sealed?", "a": "It is hygroscopic: it absorbs moisture fast and then breaks down into acid." },
+      { "q": "Net oil pressure formula", "a": "Oil pump discharge pressure minus crankcase (suction) pressure." },
+      { "q": "Commonly taught discharge line temperature limit", "a": "About 225°F measured near the compressor. Check the manufacturer's limit." },
+      { "q": "What does a crankcase heater prevent?", "a": "Refrigerant migrating into the oil during the off cycle, and the flooded start that follows." }
+    ]
+  },
+  {
+    "id": "t7-failure-analysis",
+    "tier": 7,
+    "title": "Why compressors die",
+    "summary": "The classic compressor failure modes, the evidence each one leaves and how to find the system fault before the replacement fails too.",
+    "minutes": 9,
+    "tags": ["compressors", "diagnostics", "electrical"],
+    "why": "A replacement compressor installed on an uncorrected system fault usually fails the same way, often inside the warranty period. The failed compressor tells you what killed it if you know how to read it.",
+    "objectives": [
+      "Tell floodback, flooded starts and slugging apart by their evidence",
+      "Link overheating and contamination to their system causes",
+      "Calculate voltage imbalance and compare it to the usual 2% limit",
+      "List the clean-up steps after a compressor burnout"
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "Killed, not died",
+        "body": "There is an old saying in the trade: **compressors don't die, they are killed**. Very few fail from a factory defect. Most are destroyed by something the **system** did to them: liquid, heat, lost oil, dirt or bad power.\n\nSo a failed compressor is a symptom. Before the new one goes in, work out which of these it was and fix it. Sort the failure first into **mechanical** (it will not pump, is locked or is noisy, but the windings test good) or **electrical** (windings open, shorted or grounded). Remember that many electrical failures begin as mechanical ones."
+      },
+      {
+        "type": "concept",
+        "title": "Three liquid problems",
+        "body": "**Floodback** is liquid refrigerant returning to the compressor **while it runs**. It thins the oil and washes it off the bearings, leaving progressive bearing and journal wear.\n\nA **flooded start** happens when refrigerant has migrated into the oil during the **off cycle**. At start-up the oil foams and the bearings run nearly dry for the first moments.\n\n**Slugging** is a quantity of liquid or oil entering the compression space at once. Liquid does not compress, so something breaks: reed valves, connecting rods, crankshafts, head gaskets or scroll tips."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each liquid problem to its description.",
+        "pairs": [
+          ["Floodback", "Liquid returns during the run cycle"],
+          ["Flooded start", "Refrigerant in the oil at start-up"],
+          ["Slugging", "Liquid enters the compression space"],
+          ["Migration", "Vapor moves to the cold compressor when off"]
+        ],
+        "explain": "Floodback and flooded starts are lubrication failures: oil is diluted or washed away. Slugging is a mechanical shock that breaks parts. Migration is what sets up a flooded start."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A torn-down semi-hermetic shows worn, scored bearings and journals but intact valves and rods. The oil smells of refrigerant and suction superheat at the compressor was near zero. What most likely killed it?",
+        "choices": [
+          "A voltage spike",
+          "Liquid floodback washing oil from the bearings",
+          "High discharge temperature",
+          "A single slug of liquid"
+        ],
+        "answer": 1,
+        "explain": "Near-zero superheat means liquid was coming back while running. Its mark is washed, worn bearing surfaces. Slugging breaks valves and rods. Overheating leaves burnt oil and discoloured valve plates."
+      },
+      {
+        "type": "concept",
+        "title": "Overheating",
+        "body": "High discharge temperature cooks the oil. It thins, then **carbonizes**: black, burnt oil and carbon on the valve plate, discoloured reeds, worn pistons, rings and cylinder walls. With the oil film gone, wear speeds up and the motor may fail next.\n\nThe causes are system causes: **high compression ratio** (dirty condenser, low suction pressure, non-condensables), **high suction superheat** (low charge, starved evaporator, long uninsulated suction line), or poor compressor cooling. A **low charge** hurts twice: suction pressure falls and return gas gets hotter."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A failed compressor has black, burnt-smelling oil and heavy carbon on the valve plate. Which system condition should you look for first?",
+        "choices": [
+          "An oversized TXV flooding the evaporator",
+          "A stuck-on crankcase heater",
+          "High compression ratio or high return gas superheat",
+          "A leaking discharge check valve"
+        ],
+        "answer": 2,
+        "explain": "Carbonized oil and a discoloured valve plate are evidence of overheating. Look for what raised discharge temperature: dirty condenser, low suction pressure, low charge or high superheat. Flooding leaves washed bearings, not burnt oil."
+      },
+      {
+        "type": "concept",
+        "title": "Lost oil and contamination",
+        "body": "**Loss of lubrication** scores every bearing surface. Oil can be missing because it is trapped out in the system: poor piping, low velocity at part load, short-cycling or low charge.\n\n**Moisture** combines with oil and refrigerant to form **acid**, which attacks motor insulation. **Non-condensables** such as air raise head pressure and discharge temperature. Acid and moisture can also dissolve copper from the tubing and deposit it on hot steel parts such as bearings and valve plates: **copper plating**, which closes up running clearances."
+      },
+      {
+        "type": "tf",
+        "prompt": "Copper plating on a compressor's bearings or valve plate points to moisture or acid in the system.",
+        "answer": true,
+        "explain": "Acid and moisture carry copper from the tubing and deposit it on hot steel surfaces. It is evidence of contamination, usually from poor evacuation, a leak on the low side or overheated oil."
+      },
+      {
+        "type": "concept",
+        "title": "Electrical failures",
+        "body": "A **general burn** has all the windings evenly overheated. It points to conditions that heat the whole motor: low voltage, short-cycling, lost motor cooling or a locked rotor. A **spot burn** is a small local short. It often traces to debris, a mechanical failure throwing metal into the motor, or a voltage surge.\n\nOn a three-phase motor, **single-phasing** (one leg lost) typically leaves two phases burned and one unharmed. **Voltage imbalance** overheats the windings unevenly. A commonly cited limit is **2%**:\n\n% imbalance = (largest deviation from average ÷ average) × 100."
+      },
+      {
+        "type": "numeric",
+        "prompt": "You measure 207 V, 212 V and 199 V between the three legs at a compressor contactor. What is the voltage imbalance in percent?",
+        "answer": 3.4,
+        "tolerance": 0.1,
+        "unit": "%",
+        "explain": "Average = (207 + 212 + 199) ÷ 3 = 206 V. Deviations are 1, 6 and 7 V, so the largest is 7. 7 ÷ 206 × 100 = 3.4%. That is over the commonly cited 2% limit, so find the cause before running the compressor."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A burned three-phase compressor motor has two phases badly burned and the third looking clean. What is the most likely cause?",
+        "choices": [
+          "Single-phasing: one leg of power was lost",
+          "Liquid floodback",
+          "Too much oil in the crankcase",
+          "A slightly dirty condenser"
+        ],
+        "answer": 0,
+        "explain": "With one leg lost, the remaining windings carry the whole load and overheat while the dead leg's winding stays undamaged. Check fuses, contactor contacts, terminals and the supply before installing the new compressor."
+      },
+      {
+        "type": "concept",
+        "title": "After a burnout",
+        "body": "A motor burn leaves acid and carbon through the system. Recover the refrigerant with care, since the oil can be acidic enough to burn skin, and run an **acid test** on the oil to judge how bad it is.\n\nCommonly recommended practice: install a new liquid line drier and a **suction-line clean-up drier** ahead of the new compressor, evacuate properly, then recheck. Watch the pressure drop across the suction drier and change or remove it once the system tests clean. Replace the **contactor** and the **capacitors** or start components too. They were stressed by the failure, or may have caused it.",
+        "tip": "Write down what you found and what you corrected. If the cause is not identified, expect to be back."
+      },
+      {
+        "type": "order",
+        "prompt": "Put these burnout clean-up steps in a sensible order.",
+        "items": [
+          "Recover the refrigerant and acid test the oil",
+          "Find and correct what caused the failure",
+          "Install the compressor, driers and new contactor",
+          "Evacuate, charge and start up",
+          "Recheck acid and suction drier pressure drop"
+        ],
+        "explain": "Assess the contamination, fix the cause, then install new components with clean-up driers. After running, test again and change the driers until the system is clean."
+      }
+    ],
+    "flashcards": [
+      { "q": "Floodback vs flooded start", "a": "Floodback: liquid returns while running. Flooded start: refrigerant already in the oil at start-up." },
+      { "q": "Typical evidence of slugging", "a": "Broken reeds, rods, crankshaft or scroll tips: sudden mechanical breakage." },
+      { "q": "Evidence of overheating", "a": "Black carbonized oil, discoloured valve plate, worn pistons and rings." },
+      { "q": "Voltage imbalance formula", "a": "(Largest deviation from average ÷ average) × 100. Commonly cited maximum is 2%." },
+      { "q": "Two phases burned, one clean on a three-phase motor", "a": "Single-phasing: one leg of power was lost." },
+      { "q": "Extra parts commonly replaced after a burnout", "a": "Liquid and suction clean-up driers, contactor, capacitors or start components." }
+    ]
+  }
+]

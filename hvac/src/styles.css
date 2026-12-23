@@ -109,6 +109,11 @@ button.card { transition: transform 0.15s var(--ease), border-color 0.2s; } butt
 .lesson-row .grow { display: flex; flex-direction: column; } .lesson-row .ring-in { color: var(--a1); }
 .mins { font-size: 12.5px; color: var(--mute); font-weight: 700; flex: none; } .mins em { font-style: normal; color: #04101e; background: linear-gradient(135deg, var(--a1), var(--a2)); padding: 4px 10px; border-radius: 99px; font-weight: 800; }
 
+.tier-wrap { display: flex; flex-direction: column; gap: 12px; }
+.deep-head { margin-top: 26px; padding: 20px; border-radius: var(--r); border: 1px solid rgba(125, 240, 192, 0.3); display: flex; flex-direction: column; gap: 6px; background: radial-gradient(360px 200px at 100% 0%, rgba(61, 220, 151, 0.18), transparent 70%), var(--surface); }
+.deep-head .eyebrow { color: var(--ok); }
+.visual .seg { margin-top: 10px; }
+
 /* lesson */
 .lesson-intro, .lesson-run, .lesson-done, .onboard, .fault { min-height: 100dvh; padding-bottom: calc(26px + var(--safe-b)); }
 .lesson-intro { gap: 14px; } .lesson-intro h1 { font-size: 34px; }

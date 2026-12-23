@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { isQuestion, lessonById, resourcesFor, tierOf, type QuestionCard } from '../lib/content';
+import { isQuestion, lessonById, resourcesFor, tierLabel, tierOf, type QuestionCard } from '../lib/content';
 import { addXp, completeLesson, recordAnswer } from '../lib/store';
 import { fx } from '../lib/fx';
 import { Question } from '../components/Question';
@@ -26,7 +26,7 @@ export function LessonScreen({ id }: { id: string }) {
       <div className="screen lesson-intro" style={accent}>
         <button className="icon-btn" onClick={() => go('/learn')} aria-label="Close"><Icon name="x" /></button>
         <div className="hero-badge"><Icon name={tagIcon(lesson.tags)} size={44} stroke={1.5} /></div>
-        <div className="eyebrow">Tier {lesson.tier} · {tier.name}</div>
+        <div className="eyebrow">{tierLabel(lesson.tier)}</div>
         <h1>{lesson.title}</h1>
         <div className="meta-row"><span><Icon name="clock" size={16} /> {lesson.minutes} min</span><span><Icon name="practice" size={16} /> {total} questions</span></div>
         <div className="card why"><div className="eyebrow">Why it matters on the job</div><p>{lesson.why}</p></div>

@@ -44,7 +44,7 @@ export function FaultList() {
         const t = tierOf(sc.tier);
         return (
           <button key={sc.id} className="card action" onClick={() => go(`/practice/fault/${sc.id}`)}>
-            <span className="tier-dot" style={{ background: `linear-gradient(135deg, ${t.color}, ${t.color2})` }}>{s.faults[sc.id] ? <Icon name="check" size={16} stroke={3} /> : sc.tier}</span>
+            <span className="tier-dot" style={{ background: `linear-gradient(135deg, ${t.color}, ${t.color2})` }}>{s.faults[sc.id] ? <Icon name="check" size={16} stroke={3} /> : t.deep ? <Icon name="search" size={15} stroke={2.6} /> : sc.tier}</span>
             <div><b>{sc.title}</b><span>{sc.system}</span></div><Icon name="right" />
           </button>
         );

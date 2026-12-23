@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import type { Visual } from '../lib/content';
+import { Rack, Recip, Rtu, Scroll, Txv } from './Machines';
 
 const HOT = '#ff4d6d', WARM = '#ffa23d', MIX = '#4f7cff', COOL = '#38d6ff';
 
@@ -228,5 +229,10 @@ export function VisualView({ kind }: { kind: Visual }) {
     case 'ohms-law': return <Ohms />;
     case 'thermostat': return <Thermostat />;
     case 'micron': return <Micron />;
+    case 'recip': return <Recip />;
+    case 'scroll': return <Scroll />;
+    case 'rack': return <Rack />;
+    case 'rtu': return <Rtu />;
+    case 'txv': return <Txv />;
   }
 }

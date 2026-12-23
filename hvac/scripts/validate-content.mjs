@@ -4,8 +4,8 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
 const dir = join(dirname(fileURLToPath(import.meta.url)), '..', 'src', 'content');
-const TAGS = ['safety', 'heat', 'pressure', 'cycle', 'tools', 'superheat-subcool', 'electrical', 'components', 'airflow', 'refrigerants', 'epa608', 'charging', 'evacuation', 'brazing', 'controls', 'heat-pumps', 'gas-heat', 'diagnostics', 'psychrometrics', 'motors', 'ducts', 'commercial-refrigeration', 'defrost', 'a2l', 'co2', 'vrf', 'commissioning', 'load-calc', 'chillers'];
-const VISUALS = ['cycle', 'heat-pump', 'heat-flow', 'saturation', 'ohms-law', 'thermostat', 'micron'];
+const TAGS = ['safety', 'heat', 'pressure', 'cycle', 'tools', 'superheat-subcool', 'electrical', 'components', 'airflow', 'refrigerants', 'epa608', 'charging', 'evacuation', 'brazing', 'controls', 'heat-pumps', 'gas-heat', 'diagnostics', 'psychrometrics', 'motors', 'ducts', 'commercial-refrigeration', 'defrost', 'a2l', 'co2', 'vrf', 'commissioning', 'load-calc', 'chillers', 'compressors', 'rack', 'rtu', 'walk-ins'];
+const VISUALS = ['cycle', 'heat-pump', 'heat-flow', 'saturation', 'ohms-law', 'thermostat', 'micron', 'recip', 'scroll', 'rack', 'rtu', 'txv'];
 const errors = [];
 const ids = new Set();
 const str = (v) => typeof v === 'string' && v.trim().length > 0;
@@ -33,7 +33,7 @@ function checkQuestion(c, where) {
 }
 
 let lessons = 0, questions = 0, flash = 0;
-for (let t = 1; t <= 6; t++) {
+for (let t = 1; t <= 10; t++) {
   const f = join(dir, `tier${t}.json`);
   if (!existsSync(f)) { errors.push(`tier${t}.json missing`); continue; }
   const list = JSON.parse(readFileSync(f, 'utf8'));

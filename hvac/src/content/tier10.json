@@ -1,0 +1,816 @@
+[
+  {
+    "id": "t10-txv",
+    "tier": 10,
+    "title": "TXV deep dive",
+    "summary": "The three forces inside a thermostatic expansion valve, how to mount its bulb and how to prove whether the valve is the problem.",
+    "minutes": 9,
+    "tags": ["components", "superheat-subcool", "diagnostics"],
+    "why": "TXVs get replaced far more often than they fail. Understanding the forces inside one lets you test it properly and catch the real cause, which is often the bulb mounting or the liquid feeding the valve.",
+    "objectives": [
+      "Explain the three forces that position a TXV",
+      "Choose between internal and external equalization and explain why",
+      "Mount and insulate a sensing bulb correctly",
+      "Test a TXV by warming and cooling the bulb"
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "Three forces",
+        "body": "A TXV is a balance. **Bulb pressure** pushes down on top of the diaphragm and **opens** the valve. **Evaporator pressure** pushes up under the diaphragm and **closes** it. **Spring pressure** also pushes toward **closed**.\n\nThe bulb is strapped to the suction line and holds its own charge. As the suction line warms, bulb pressure rises and the valve opens to feed more refrigerant. The valve settles where bulb pressure equals evaporator pressure plus spring pressure. That balance is a fixed **superheat**.",
+        "visual": "txv"
+      },
+      {
+        "type": "match",
+        "prompt": "Match each TXV force to its effect.",
+        "pairs": [
+          ["Bulb pressure", "Opens the valve"],
+          ["Evaporator pressure", "Closes the valve"],
+          ["Spring pressure", "Closes the valve, sets superheat"]
+        ],
+        "explain": "One force opens and two close. The bulb opens the valve. Evaporator pressure and the superheat spring both push it closed."
+      },
+      {
+        "type": "mcq",
+        "prompt": "The load on an evaporator rises and the suction line at the bulb gets warmer. What does the TXV do?",
+        "choices": [
+          "Closes, because evaporator pressure rises",
+          "Stays put, because the spring is fixed",
+          "Opens further, because bulb pressure rises",
+          "Shuts off until the load falls"
+        ],
+        "answer": 2,
+        "explain": "More load boils the refrigerant sooner, so superheat at the bulb rises. Bulb pressure increases and pushes the valve further open until superheat comes back to the set value."
+      },
+      {
+        "type": "concept",
+        "title": "The superheat spring",
+        "body": "The spring decides how much superheat it takes to open the valve. On adjustable valves, turning the stem **clockwise** compresses the spring and **raises** superheat. Counterclockwise lowers it. Confirm the direction in the valve's instructions.\n\nMake small changes, then let the system settle for 15 minutes or more before reading superheat again. Many residential TXVs are **not adjustable**. If one of those gives the wrong superheat, the cause is somewhere else.",
+        "tip": "Adjusting a TXV to cover up low charge or low airflow leaves two problems instead of one. Verify charge and airflow first."
+      },
+      {
+        "type": "tf",
+        "prompt": "On a typical adjustable TXV, turning the adjusting stem clockwise increases spring pressure and raises superheat.",
+        "answer": true,
+        "explain": "Clockwise compresses the spring. More closing force means the bulb needs more superheat to open the valve. Always confirm with the manufacturer's instructions for the valve in front of you."
+      },
+      {
+        "type": "concept",
+        "title": "Internal and external equalizers",
+        "body": "The closing pressure under the diaphragm has to come from somewhere. An **internally equalized** valve reads the pressure at its own outlet. That works only when the evaporator has very little pressure drop.\n\nAn **externally equalized** valve has a small line connected to the suction line near the bulb, so it reads the pressure where superheat is actually measured. Coils fed through a **distributor** have a large pressure drop between the valve outlet and the suction line, so they need an external equalizer.",
+        "tip": "Never cap an external equalizer port. The valve cannot control without it."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Why does a multi-circuit evaporator with a distributor need an externally equalized TXV?",
+        "choices": [
+          "The distributor and coil cause a pressure drop, so valve outlet pressure is much higher than suction line pressure",
+          "External equalizers increase capacity",
+          "Internal equalizers leak refrigerant",
+          "The distributor needs extra oil return"
+        ],
+        "answer": 0,
+        "explain": "An internally equalized valve would feel the higher pressure at its outlet, close too far and starve the coil, giving high superheat. The external line reads true suction pressure at the coil outlet."
+      },
+      {
+        "type": "concept",
+        "title": "Mounting the bulb",
+        "body": "The bulb must read suction line temperature and nothing else. Mount it on a **clean, straight, horizontal** section of suction line near the coil outlet, with **tight metal-to-metal contact** along its full length, and **insulate** it so the surrounding air does not affect it.\n\nPosition depends on line size. On small lines the top of the pipe is commonly used. On larger lines, commonly 7/8 in. and up, the usual guidance is **4 or 8 o'clock**. **Never mount it on the bottom**, where oil and liquid run and give a false reading. Follow the valve manufacturer's instructions.",
+        "tip": "A loose or uninsulated bulb reads warmer than the line. The valve opens too far and the compressor can be flooded."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Where should a TXV bulb go on a horizontal 1-1/8 in. suction line?",
+        "choices": [
+          "On the bottom, at 6 o'clock",
+          "On the liquid line next to the valve",
+          "Hanging free in the airstream",
+          "At about 4 or 8 o'clock, strapped tight and insulated"
+        ],
+        "answer": 3,
+        "explain": "On larger lines the common guidance is 4 or 8 o'clock, with clean tight contact and insulation. The bottom of the pipe carries oil, which insulates the bulb from the true vapor temperature."
+      },
+      {
+        "type": "concept",
+        "title": "Balanced port, bleed and hard shutoff",
+        "body": "In a standard valve, the pressure difference across the port also pushes on the pin, so superheat drifts as head pressure changes. A **balanced port** valve cancels that force and holds steady superheat across a wide range of head pressures and loads.\n\nA **bleed** type valve lets the high and low sides equalize during the off cycle, so the compressor starts against little pressure difference. A **hard shutoff** valve closes tight when the compressor stops. Pressures stay apart, so a single-phase PSC compressor may need a **hard start kit**, as the manufacturer specifies."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A coil with a piston is replaced by one with a hard shutoff TXV. Now the single-phase compressor sometimes hums and trips its overload on restart. What is the likely fix?",
+        "choices": [
+          "Remove refrigerant",
+          "Add the hard start kit the manufacturer calls for",
+          "Move the bulb to the liquid line",
+          "Replace the contactor with a larger one"
+        ],
+        "answer": 1,
+        "explain": "A hard shutoff valve keeps the pressures apart during the off cycle. The compressor has to start against that difference, and a hard start kit gives it the extra starting torque."
+      },
+      {
+        "type": "concept",
+        "title": "Hunting and a lost bulb charge",
+        "body": "**Hunting** is superheat swinging up and down as the valve overfeeds and then underfeeds. Common causes are an oversized valve, a bulb in a poor location or loosely strapped, and very light load.\n\nThe bulb, capillary tube and diaphragm housing together form the **powerhead**. If it **loses its charge**, the opening force is gone. The spring and evaporator pressure push the valve **closed**: low suction, high superheat, a starved coil. On some valves the powerhead can be replaced without changing the body."
+      },
+      {
+        "type": "concept",
+        "title": "Testing the valve",
+        "body": "First confirm the valve has what it needs: a full column of subcooled liquid, a clear inlet screen and a bulb that is mounted properly. Then make the valve respond.\n\n**Warm the bulb** in your hand. Bulb pressure rises, the valve should open, suction pressure should rise and superheat should fall. **Chill the bulb** in ice water. The valve should close down, and suction pressure should fall. A valve that follows the bulb is working.",
+        "tip": "Starved coil with low subcooling is a charge or liquid line problem, not a TXV problem."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A system has low suction, high superheat and good subcooling. You warm the TXV bulb in your hand for a few minutes and nothing changes. What does that suggest?",
+        "choices": [
+          "The system is overcharged",
+          "The valve is working normally",
+          "The valve is not opening: a lost bulb charge, a stuck valve or a plugged inlet screen",
+          "The evaporator airflow is too high"
+        ],
+        "answer": 2,
+        "explain": "Good subcooling says liquid is reaching the valve. A healthy valve would open when the bulb warms, raising suction pressure. No response points to the powerhead, a stuck valve or a blocked inlet."
+      }
+    ],
+    "flashcards": [
+      { "q": "Which TXV force opens the valve?", "a": "Bulb pressure." },
+      { "q": "Which two forces close a TXV?", "a": "Evaporator pressure and spring pressure." },
+      { "q": "When is an external equalizer required?", "a": "When the coil has significant pressure drop, such as any coil fed through a distributor." },
+      { "q": "Bulb position on larger suction lines?", "a": "Commonly 4 or 8 o'clock, tight and insulated. Never on the bottom." },
+      { "q": "Bulb loses its charge: what does the valve do?", "a": "It closes. Low suction, high superheat, starved coil." },
+      { "q": "Quick TXV response test?", "a": "Warm the bulb: suction should rise. Chill it: suction should fall." }
+    ]
+  },
+  {
+    "id": "t10-eev-sensors",
+    "tier": 10,
+    "title": "Electronic expansion valves and sensors",
+    "summary": "How an EEV controller calculates superheat, and how to test the thermistors and pressure transducers it depends on.",
+    "minutes": 8,
+    "tags": ["components", "controls", "electrical"],
+    "why": "Inverter systems, VRF and modern refrigeration all meter refrigerant electronically. The valve is only as good as its sensors, and sensors are cheap to test and expensive to guess at.",
+    "objectives": [
+      "Describe stepper motor and pulse-width expansion valves",
+      "Explain how the controller calculates and controls superheat",
+      "Convert a transducer voltage to pressure",
+      "Test thermistors and transducers against their charts"
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "Two kinds of electronic valve",
+        "body": "A **stepper motor EEV** has a small motor that turns a threaded shaft, moving a pin in or out of the port in tiny increments called **steps**. The controller counts steps to know the position. Total travel is hundreds to thousands of steps, depending on the valve.\n\nA **pulse-width** valve is a solenoid that is either fully open or fully closed. The controller opens it for part of a short repeating period. A longer open time means more refrigerant.",
+        "tip": "A stepper valve stays where it is when power is lost. That is why many systems add a liquid line solenoid or a backup power module to close the valve on a power failure."
+      },
+      {
+        "type": "mcq",
+        "prompt": "How does a stepper motor EEV change the refrigerant flow?",
+        "choices": [
+          "A bulb charge pushes on a diaphragm",
+          "A fixed orifice is swapped by the technician",
+          "A motor moves a pin in small counted steps",
+          "A spring opens it as head pressure rises"
+        ],
+        "answer": 2,
+        "explain": "The controller pulses the motor windings in sequence. Each pulse moves the pin a small, known amount, so the controller can place the valve anywhere between closed and fully open."
+      },
+      {
+        "type": "concept",
+        "title": "How the controller finds superheat",
+        "body": "The controller does what you do with gauges and a clamp. A **suction pressure transducer** gives pressure, which the controller converts to saturation temperature for the refrigerant in use. A **suction temperature sensor** gives the line temperature.\n\n**Superheat = suction line temperature − saturation temperature.** If superheat is above target, the valve steps open. If it is below target, the valve steps closed. Some systems use two temperature sensors, coil inlet and outlet, instead of a transducer."
+      },
+      {
+        "type": "numeric",
+        "prompt": "An EEV controller converts its suction pressure reading to a saturation temperature of 40°F. The suction temperature sensor reads 52°F. What superheat does the controller calculate?",
+        "answer": 12,
+        "tolerance": 0,
+        "unit": "°F",
+        "explain": "Superheat = suction line temperature − saturation temperature = 52 − 40 = 12°F."
+      },
+      {
+        "type": "concept",
+        "title": "Thermistors",
+        "body": "Most temperature sensors in HVAC are **NTC thermistors**. NTC means negative temperature coefficient: **resistance falls as temperature rises**.\n\nA very common type measures **10 kΩ at 77°F**. The same sensor reads roughly 32 kΩ at 32°F. Other types are used too, so always use the resistance chart for the exact sensor.\n\nAn **open** thermistor or broken wire looks like infinite resistance, which the control reads as extremely cold. A **shorted** one looks like zero resistance, read as extremely hot. Many controls flag either as a sensor fault."
+      },
+      {
+        "type": "tf",
+        "prompt": "The resistance of an NTC thermistor rises as it gets warmer.",
+        "answer": false,
+        "explain": "NTC stands for negative temperature coefficient. Resistance falls as temperature rises and climbs as the sensor gets colder."
+      },
+      {
+        "type": "mcq",
+        "prompt": "The wire to an NTC suction temperature sensor is broken. Without a sensor fault routine, what temperature would the control think it sees?",
+        "choices": [
+          "Extremely cold",
+          "Extremely hot",
+          "Exactly 77°F",
+          "The correct temperature"
+        ],
+        "answer": 0,
+        "explain": "A broken wire is an open circuit: very high resistance. On an NTC sensor high resistance means low temperature, so the reading goes to the cold end of the scale."
+      },
+      {
+        "type": "concept",
+        "title": "Pressure transducers",
+        "body": "A common transducer has three wires: a **5 V DC supply**, a **common** and a **signal**. The signal runs from **0.5 V at the bottom of its range to 4.5 V at the top**. The pressure range is printed on the transducer or listed in the manual.\n\nThe usable span is 4 V. For a transducer that starts at 0 psig:\n\n**Pressure = (signal volts − 0.5) ÷ 4 × full range**\n\nA signal near 0 V or near 5 V is outside the normal span and points to a wiring or sensor fault.",
+        "tip": "Suction and discharge transducers on the same unit often have different ranges. Do not swap them."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A 0 to 500 psig transducer on a 5 V supply has a signal of 2.5 V. What pressure is it reporting?",
+        "answer": 250,
+        "tolerance": 2,
+        "unit": "psig",
+        "explain": "Pressure = (2.5 − 0.5) ÷ 4 × 500 = 0.5 × 500 = 250 psig."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A 0 to 200 psig suction transducer has a signal of 1.5 V. What pressure is it reporting?",
+        "answer": 50,
+        "tolerance": 1,
+        "unit": "psig",
+        "explain": "Pressure = (1.5 − 0.5) ÷ 4 × 200 = 0.25 × 200 = 50 psig."
+      },
+      {
+        "type": "concept",
+        "title": "Test, do not guess",
+        "body": "Check a **thermistor** by unplugging it, measuring its resistance and measuring the actual temperature at the sensor with a trusted thermometer. Compare the pair with the chart.\n\nCheck a **transducer** in place. Confirm the 5 V supply, measure the signal voltage, convert it to pressure and compare with your gauge on the same line. If the sensor agrees with your instruments, it is good, and the fault is elsewhere: wiring, a connector, the board or the system itself.",
+        "tip": "Corroded plugs and rubbed-through sensor wires cause many 'bad sensor' codes. Wiggle the harness while watching the reading."
+      },
+      {
+        "type": "order",
+        "prompt": "Put the steps for checking a pressure transducer in order.",
+        "items": [
+          "Connect a gauge to the same line",
+          "Confirm about 5 V DC between supply and common",
+          "Measure the signal voltage to common",
+          "Convert the voltage to pressure for that transducer's range",
+          "Compare the result with the gauge"
+        ],
+        "explain": "You need a reference pressure, a proven supply and the signal. Convert the signal with the transducer's range, then compare. A missing supply means a board or wiring fault, not a bad transducer."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A unit shows a suction temperature sensor fault. The sensor measures 10.2 kΩ unplugged, the line is 76°F and the sensor is the 10 kΩ at 77°F type. What next?",
+        "choices": [
+          "Replace the sensor",
+          "Replace the EEV",
+          "Add refrigerant",
+          "Check the plug, the wiring back to the board and the board input"
+        ],
+        "answer": 3,
+        "explain": "About 10 kΩ near 77°F matches the chart, so the sensor is good. The fault lies between the sensor and the control: a connector, a damaged wire or the board input."
+      }
+    ],
+    "flashcards": [
+      { "q": "What does NTC mean in practice?", "a": "Resistance falls as temperature rises." },
+      { "q": "Common thermistor reference point?", "a": "10 kΩ at 77°F. Always confirm the type and use its chart." },
+      { "q": "Typical transducer signal range?", "a": "0.5 V to 4.5 V on a 5 V supply." },
+      { "q": "Voltage to pressure, 0-based range?", "a": "(signal volts − 0.5) ÷ 4 × full range." },
+      { "q": "Open NTC sensor reads as?", "a": "Extremely cold. A shorted one reads extremely hot." },
+      { "q": "How does an EEV controller get superheat?", "a": "Suction line temperature minus saturation temperature from the pressure transducer." }
+    ]
+  },
+  {
+    "id": "t10-coils",
+    "tier": 10,
+    "title": "Coils and heat exchangers",
+    "summary": "How coils are built and circuited, what happens inside each zone, and how to clean and protect them.",
+    "minutes": 9,
+    "tags": ["components", "heat", "airflow"],
+    "why": "Every BTU the system moves goes through a coil twice. Coil construction explains why distribution, cleanliness and airflow matter, and why some coils cannot be repaired the way others can.",
+    "objectives": [
+      "Describe fin-and-tube construction, circuiting and counterflow",
+      "Explain the zones inside an evaporator and a condenser",
+      "Use condensing temperature over ambient as a condenser health check",
+      "Clean coils without damaging them and recognise common corrosion types"
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "Fin and tube",
+        "body": "A conventional coil is copper or aluminium **tubes** passing through thin aluminium **fins**. The tubes carry refrigerant. The fins multiply the surface that touches the air.\n\n**Fins per inch (FPI)** sets how tightly the fins are packed. More fins give more surface but clog and frost over faster. Comfort cooling coils are tightly finned. Low temperature refrigeration coils use wide spacing so frost has room to build between defrosts. **Rows** are the layers of tubes the air passes in sequence. More rows mean more heat transfer and more air resistance."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Why does a walk-in freezer evaporator have far fewer fins per inch than an air conditioning coil?",
+        "choices": [
+          "Aluminium costs more at low temperature",
+          "Wide fin spacing leaves room for frost so the coil does not block between defrosts",
+          "Fewer fins increase the superheat",
+          "Freezers do not need much heat transfer surface"
+        ],
+        "answer": 1,
+        "explain": "A coil below freezing collects frost. Tight fins would bridge over quickly and stop the airflow. Wide spacing keeps air moving until the next defrost."
+      },
+      {
+        "type": "concept",
+        "title": "Circuits, distributors and counterflow",
+        "body": "One long tube would have too much pressure drop, so larger coils split the flow into several parallel **circuits**. A **distributor** at the expansion valve outlet feeds each circuit through small tubes of **equal length**, so every circuit gets an equal share of refrigerant.\n\nCoils are usually piped **counterflow**: refrigerant and air travel in opposite directions through the rows. In an evaporator the refrigerant leaves from the row where the warmest air enters, which helps build superheat and keeps a useful temperature difference across every row.",
+        "tip": "Never shorten or kink a distributor tube. Unequal tubes feed circuits unequally."
+      },
+      {
+        "type": "mcq",
+        "prompt": "On a multi-circuit evaporator, some circuits are frosted at the outlet and others are warm and dry. What does this suggest?",
+        "choices": [
+          "The system is overcharged",
+          "The compressor valves are leaking",
+          "The condenser is dirty",
+          "Refrigerant is not being distributed evenly between circuits, or airflow across the coil face is uneven"
+        ],
+        "answer": 3,
+        "explain": "Each circuit should behave alike. Different outlet conditions mean unequal feeding, from a damaged or partly blocked distributor or tube, or uneven air loading across the coil face."
+      },
+      {
+        "type": "concept",
+        "title": "Inside the evaporator",
+        "body": "Refrigerant enters the evaporator as a cold mix of liquid and flash gas. Through most of the coil it boils at a constant saturation temperature, and that is where nearly all the heat is absorbed.\n\nOnly the **last passes** hold pure vapor, and there the temperature rises as **superheat** builds. Superheated tube length does very little cooling. That is why a starved coil with high superheat loses capacity: much of its surface is doing almost nothing."
+      },
+      {
+        "type": "concept",
+        "title": "Inside the condenser",
+        "body": "A condenser does three jobs in order. First it **desuperheats** the hot discharge gas down to saturation temperature. Then it **condenses** the vapor to liquid at a constant temperature, where most of the heat leaves. Finally the bottom passes **subcool** the liquid below saturation.\n\nA quick health check is **condensing temperature over ambient**: saturation temperature at head pressure minus the outdoor air temperature entering the coil. It varies with equipment efficiency and age, roughly 15°F to 30°F. Compare it with the manufacturer's data or the unit's own history. A rising number points to a dirty coil, poor airflow, overcharge or non-condensables."
+      },
+      {
+        "type": "order",
+        "prompt": "Put the zones of an air-cooled condenser in the order the refrigerant passes through them.",
+        "items": [
+          "Hot discharge gas enters",
+          "Desuperheating",
+          "Condensing",
+          "Subcooling",
+          "Liquid leaves to the liquid line"
+        ],
+        "explain": "The gas first cools to saturation, then changes state at constant temperature, then the liquid cools below saturation before leaving."
+      },
+      {
+        "type": "numeric",
+        "prompt": "Head pressure converts to a condensing temperature of 118°F. Air entering the condenser is 95°F. What is the condensing temperature over ambient?",
+        "answer": 23,
+        "tolerance": 0,
+        "unit": "°F",
+        "explain": "118 − 95 = 23°F. Compare that with the manufacturer's data and with earlier readings from the same unit."
+      },
+      {
+        "type": "concept",
+        "title": "Microchannel coils",
+        "body": "A **microchannel** coil is all **aluminium**. Flat tubes with many tiny internal passages run between two headers, with fins brazed between the tubes. It transfers heat well in a small space and holds much **less refrigerant** than a fin-and-tube coil of the same capacity.\n\nSmall internal volume makes these systems **charge-sensitive**: a few ounces changes the readings. Charge by weight or exactly by the manufacturer's method. Field **repair is limited**. Leaks in the tubes are often not repairable, and many manufacturers call for coil replacement."
+      },
+      {
+        "type": "tf",
+        "prompt": "A system with a microchannel condenser is less sensitive to small charge errors than one with a fin-and-tube condenser.",
+        "answer": false,
+        "explain": "Microchannel coils hold little refrigerant, so a small amount over or under is a large percentage of the charge. They are more sensitive, not less."
+      },
+      {
+        "type": "concept",
+        "title": "Cleaning coils",
+        "body": "Dirt loads on the side where air enters. Clean **against the airflow** when you can, so you push dirt back out the way it came instead of deeper into the coil. Use plenty of water at **low pressure**, with the stream **straight into the fins**. High pressure at an angle folds fins flat.\n\nUse only cleaners rated for the coil and **rinse thoroughly**. Strong acid or alkaline cleaners can attack aluminium. For microchannel coils many manufacturers allow only water or a mild approved cleaner. Straighten bent fins with a **fin comb** of the right spacing.",
+        "tip": "Multi-row and stacked condenser coils trap dirt between the layers. Separate them if the design allows, or the middle stays dirty."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What is the best way to wash a dirty outdoor condenser coil?",
+        "choices": [
+          "Pressure washer at an angle, from the outside in",
+          "Dry brushing only, with the fan running",
+          "Low pressure water straight through the fins from the inside out, with an approved cleaner if needed and a full rinse",
+          "The strongest acid cleaner available, left to dry on the coil"
+        ],
+        "answer": 2,
+        "explain": "Air is drawn in from the outside, so dirt sits on the outer face. Washing from the inside out pushes it back out. Low pressure and a straight stream protect the fins, and rinsing removes cleaner that would otherwise attack the metal."
+      },
+      {
+        "type": "concept",
+        "title": "Corrosion and leaks",
+        "body": "**Formicary corrosion** makes microscopic, branching tunnels through copper tube walls, like an ant nest. It is linked to organic acids formed from vapors given off by some building materials, adhesives and cleaners, together with moisture. It shows up as many tiny leaks in an indoor coil.\n\n**Galvanic corrosion** happens where two different metals touch in the presence of moisture that conducts, such as salt air. The less noble metal is eaten away. On a copper tube, aluminium fin coil the fins crumble and lose contact with the tubes. Coated coils are used where this is expected."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each term to its description.",
+        "pairs": [
+          ["Formicary corrosion", "Tiny branching pinholes in copper tube"],
+          ["Galvanic corrosion", "Dissimilar metals plus moisture"],
+          ["Distributor", "Feeds parallel circuits equally"],
+          ["Fins per inch", "How tightly the fins are packed"]
+        ],
+        "explain": "Formicary corrosion tunnels through copper. Galvanic corrosion needs two different metals and a conducting moisture film. A distributor shares refrigerant between circuits. FPI describes fin spacing."
+      }
+    ],
+    "flashcards": [
+      { "q": "What does a distributor do?", "a": "Feeds each parallel circuit of a coil an equal share of refrigerant." },
+      { "q": "Three zones of a condenser, in order?", "a": "Desuperheat, condense, subcool." },
+      { "q": "Condensing temperature over ambient?", "a": "Saturation temperature at head pressure minus entering outdoor air temperature." },
+      { "q": "Why are microchannel systems charge-sensitive?", "a": "The coil holds very little refrigerant, so small errors are a large share of the charge." },
+      { "q": "Which way to wash a coil?", "a": "Against the airflow, low pressure, stream straight into the fins, then rinse well." },
+      { "q": "Formicary corrosion?", "a": "Ant-nest pinholes in copper tube linked to organic acids and moisture." }
+    ]
+  },
+  {
+    "id": "t10-reversing-valve",
+    "tier": 10,
+    "title": "Reversing valves and check valves",
+    "summary": "How a four-way valve shifts using system pressure, how to prove one is leaking through, and what check valves do in a heat pump.",
+    "minutes": 8,
+    "tags": ["components", "heat-pumps", "diagnostics"],
+    "why": "A leaking reversing valve and a worn compressor look almost identical on gauges. One simple temperature test separates them and prevents a very expensive wrong repair.",
+    "objectives": [
+      "Identify the four ports of a reversing valve",
+      "Explain how the pilot solenoid and system pressure shift the slide",
+      "Test a reversing valve for leak-through with temperatures",
+      "Explain the role of check valves and bi-directional components in a heat pump"
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "Four ports",
+        "body": "A reversing valve body has **one port alone on one side**. That port always takes **discharge gas** from the compressor. The other side has **three ports**. The **centre** one always goes to the **compressor suction**. The two outer ones go to the indoor coil and the outdoor coil.\n\nInside, a **slide** connects the centre port to one outer port. The discharge gas flows to the other outer port. Moving the slide swaps which coil gets hot gas and which one returns to suction.",
+        "visual": "heat-pump"
+      },
+      {
+        "type": "mcq",
+        "prompt": "On a reversing valve, where does the centre tube of the three-tube side always connect?",
+        "choices": [
+          "Compressor discharge",
+          "The outdoor coil",
+          "The indoor coil",
+          "Compressor suction"
+        ],
+        "answer": 3,
+        "explain": "The single tube on the opposite side is discharge. The centre of the three is always the common suction back to the compressor, through the accumulator if one is fitted."
+      },
+      {
+        "type": "concept",
+        "title": "Pilot operated",
+        "body": "The solenoid does not move the main slide directly. It moves a small **pilot valve**. The pilot connects one end of the slide chamber to suction pressure through small capillary tubes, while discharge pressure builds on the other end. The **system's own pressure difference** pushes the slide across.\n\nSo the valve **cannot shift without a pressure difference**. With the compressor off and pressures equal, energising the coil clicks the pilot but the slide stays where it is."
+      },
+      {
+        "type": "tf",
+        "prompt": "A reversing valve can be fully shifted with the compressor off and system pressures equalized, just by energising the solenoid.",
+        "answer": false,
+        "explain": "The solenoid only moves the pilot. The slide is pushed by the difference between discharge and suction pressure, so the compressor has to be running to build that difference."
+      },
+      {
+        "type": "concept",
+        "title": "The solenoid coil",
+        "body": "The thermostat's O or B signal energises the solenoid coil. Most brands energise the valve in **cooling**. Some energise it in **heating**. Check the unit's wiring diagram.\n\nTo check the coil: confirm the control voltage, usually 24 V, across its leads when it should be energised. With power off and leads removed, measure resistance. An open or shorted reading means a bad coil. A magnet or a screwdriver tip held near an energised coil feels the pull.",
+        "tip": "Do not power a coil while it is off the valve stem. Without the stem inside it, the coil can overheat and burn out quickly."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A heat pump will not switch into cooling. You measure 24 V at the reversing valve coil leads and the coil reads open circuit with the leads removed. What is the fault?",
+        "choices": [
+          "A failed solenoid coil",
+          "A stuck slide",
+          "A bad thermostat",
+          "Low refrigerant charge"
+        ],
+        "answer": 0,
+        "explain": "The control is delivering voltage, so the thermostat and wiring are fine. An open coil cannot create a magnetic field to move the pilot. Replace the coil, not the valve body."
+      },
+      {
+        "type": "concept",
+        "title": "Stuck mid-position",
+        "body": "If the slide stops part way, or its seals leak, discharge gas bleeds straight across to the suction port inside the valve. The gauges show **high suction pressure and low head pressure**, with poor capacity in both modes.\n\nThat is the same picture as a compressor with **leaking valves** or a worn scroll that is not pumping. Gauges alone cannot tell the two apart. Causes of a stuck slide include debris, a dented valve body and too little pressure difference to finish the stroke.",
+        "tip": "A valve overheated during brazing can be ruined before it ever runs. Wrap the body with a wet rag or heat-blocking compound and point the flame away."
+      },
+      {
+        "type": "concept",
+        "title": "The temperature test",
+        "body": "With the system running, measure two temperatures on the suction side of the valve: the line **coming in from the coil that is acting as the evaporator**, and the **centre line leaving to the compressor**, each a few inches from the valve body.\n\nThe gas only passes through the valve, so the two should be nearly the same. A difference of **more than a few degrees**, commonly cited as about 3°F, means hot discharge gas is leaking through and warming the suction. If the two match and the compressor still will not build a pressure difference, suspect the compressor."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A heat pump in cooling has high suction and low head. The vapor line from the indoor coil is 55°F at the reversing valve. The centre suction line leaving the valve is 72°F. What is the diagnosis?",
+        "choices": [
+          "The compressor valves are leaking",
+          "The reversing valve is leaking discharge gas into the suction side",
+          "The system is undercharged",
+          "The TXV is stuck closed"
+        ],
+        "answer": 1,
+        "explain": "A 17°F rise across the suction path of the valve is far more than a few degrees. Hot gas is crossing over inside the valve. A weak compressor would not warm the suction gas between those two points."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Same gauge readings: high suction, low head. This time the suction-side lines in and out of the reversing valve are within 1°F of each other. What do you suspect?",
+        "choices": [
+          "The reversing valve is leaking through",
+          "The solenoid coil is open",
+          "The compressor is not pumping properly",
+          "The outdoor fan is running backward"
+        ],
+        "answer": 2,
+        "explain": "No temperature rise across the valve means no hot gas is crossing inside it. The valve is passing its test, so the inability to build a pressure difference points at the compressor."
+      },
+      {
+        "type": "concept",
+        "title": "Check valves and bi-directional parts",
+        "body": "A heat pump's refrigerant flows through the liquid line in both directions. Where each coil has its own metering device, a **check valve** lets liquid **bypass** the device that is not in use and forces it through the device that is.\n\nA check valve **stuck closed** acts as a restriction in one mode only. One **stuck open** lets liquid go around the metering device and floods that coil in one mode only. Some systems use a single **bi-directional TXV** instead. Driers in the shared liquid line must be the **bi-flow** type."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A heat pump works well in cooling. In heating it has very low suction pressure and high outdoor coil superheat, with normal charge. Which fault fits a problem in one mode only?",
+        "choices": [
+          "A failed compressor",
+          "A dirty indoor filter",
+          "A leaking reversing valve",
+          "A restriction at the outdoor metering device or its check valve"
+        ],
+        "answer": 3,
+        "explain": "The outdoor metering device is used only in heating. A blocked device or a check valve stuck closed starves the outdoor coil in heating and has no effect in cooling, when liquid flows the other way."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each part to its job.",
+        "pairs": [
+          ["Pilot solenoid", "Directs pressure to move the slide"],
+          ["Slide", "Swaps which coil receives hot gas"],
+          ["Check valve", "Bypasses the unused metering device"],
+          ["Bi-flow drier", "Filters in both flow directions"]
+        ],
+        "explain": "The pilot steers pressure, the slide redirects the gas, the check valve bypasses the idle metering device and a bi-flow drier works whichever way the liquid is moving."
+      }
+    ],
+    "flashcards": [
+      { "q": "Which reversing valve port is always suction?", "a": "The centre port on the three-port side." },
+      { "q": "What actually moves the slide?", "a": "System pressure difference, steered by the pilot solenoid." },
+      { "q": "Gauge picture of a valve stuck mid-position?", "a": "High suction, low head. Same as a compressor that is not pumping." },
+      { "q": "Leak-through temperature test?", "a": "Compare suction-side lines in and out of the valve. More than a few °F means leak-through." },
+      { "q": "Why not energise a coil off the valve?", "a": "Without the stem inside it, the coil can overheat and burn out." },
+      { "q": "What does a heat pump check valve do?", "a": "Lets liquid bypass the metering device that is not in use." }
+    ]
+  },
+  {
+    "id": "t10-line-components",
+    "tier": 10,
+    "title": "Driers, accumulators, receivers and more",
+    "summary": "The parts in the refrigerant lines: what each one protects, where it goes and how it fails.",
+    "minutes": 9,
+    "tags": ["components", "cycle"],
+    "why": "These small parts protect the expensive ones. Each has a failure pattern you can find with a thermometer and a gauge once you know what it is meant to do.",
+    "objectives": [
+      "Explain what filter driers remove and how to find a restricted one",
+      "Describe the jobs of an accumulator and a receiver",
+      "Explain direct-acting and pilot-operated solenoid valves",
+      "Set a service valve to back-seat, mid-seat and front-seat positions"
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "Filter driers",
+        "body": "A filter drier holds **desiccant** that traps **moisture** and **acid**, and a filter that catches **particles**. A **liquid line drier** sits ahead of the metering device to protect its small passages. Replace it any time the system has been opened.\n\nA drier that is plugging up acts as a small expansion device: pressure drops across it and so does temperature. A **measurable temperature drop** between its inlet and outlet, commonly cited as more than about 3°F, points to a restriction. In bad cases the outlet sweats or frosts."
+      },
+      {
+        "type": "mcq",
+        "prompt": "The liquid line is 98°F entering the filter drier and 86°F leaving it. What does that tell you?",
+        "choices": [
+          "The drier is working normally",
+          "The drier is restricted and should be replaced",
+          "The system is overcharged",
+          "The condenser fan has failed"
+        ],
+        "answer": 1,
+        "explain": "Liquid should pass through a drier with almost no temperature change. A 12°F drop means pressure is falling across it and liquid is starting to flash. The drier is restricted."
+      },
+      {
+        "type": "concept",
+        "title": "Suction driers and bi-flow driers",
+        "body": "After a compressor burnout, a **suction line drier** is installed ahead of the new compressor to catch acid and debris before they reach it. It has access ports so you can measure **pressure drop** across it. Once the pressure drop goes over the manufacturer's limit, or the clean-up is finished, it is **removed or replaced** as the manufacturer directs. A loaded suction drier starves the compressor.\n\nA **bi-flow drier** for heat pumps has internal check valves so refrigerant is filtered in either direction and trapped dirt is not washed back out when the flow reverses."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Two weeks after a burnout clean-up, the pressure drop across the suction line drier is well above the manufacturer's limit. What should you do?",
+        "choices": [
+          "Leave it, since a high pressure drop shows it is working",
+          "Add refrigerant to make up for the drop",
+          "Bypass the low pressure switch",
+          "Replace or remove it as the manufacturer directs"
+        ],
+        "answer": 3,
+        "explain": "A loaded suction drier lowers the pressure at the compressor inlet, which cuts capacity and raises the compression ratio. Change it, test the oil for acid and repeat until the system is clean."
+      },
+      {
+        "type": "concept",
+        "title": "Accumulators and receivers",
+        "body": "A **suction accumulator** sits just ahead of the compressor. It catches liquid that leaves the evaporator and lets only vapor go on. Inside, the outlet tube has a small **metering orifice** near the bottom that feeds trapped liquid and **oil** back slowly.\n\nA **receiver** sits after the condenser and stores liquid, so the system can handle changing loads and pump-down. Liquid and vapor sit together in a receiver, so the liquid leaving it is close to saturated. Subcooling read downstream of a receiver is not a reliable charging guide. Such systems are charged by the manufacturer's method instead.",
+        "tip": "A plugged accumulator orifice traps oil in the shell. The compressor slowly runs short of oil while the system seems to cool normally."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What is the small orifice near the bottom of an accumulator's outlet tube for?",
+        "choices": [
+          "Returning oil and a small metered amount of liquid to the compressor",
+          "Measuring superheat",
+          "Bypassing hot gas for defrost",
+          "Relieving excess pressure"
+        ],
+        "answer": 0,
+        "explain": "Oil settles in the bottom of the accumulator with any liquid refrigerant. The orifice lets it be drawn back at a slow, safe rate instead of staying trapped."
+      },
+      {
+        "type": "tf",
+        "prompt": "On a system with a receiver, liquid line subcooling measured after the receiver is a reliable way to set the charge.",
+        "answer": false,
+        "explain": "A receiver holds liquid and vapor together, so liquid leaves it near saturation whether the charge is a little low or high. Extra refrigerant just raises the level in the receiver. Use the manufacturer's charging method."
+      },
+      {
+        "type": "concept",
+        "title": "Sight glasses and solenoid valves",
+        "body": "A **sight glass** in the liquid line shows whether solid liquid is reaching the metering device. Bubbles can mean low charge, but also a restriction upstream or a sudden load change, so confirm with measurements. The **moisture indicator** in the centre changes colour when the refrigerant is wet. Read it against the legend on that glass.\n\nA **direct-acting solenoid valve** lifts its seat with the plunger itself. That suits small ports. A **pilot-operated** valve uses the plunger to open a tiny pilot port, and line pressure then lifts the main seat. It needs a **minimum pressure drop** across it to open fully and stay open."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A pilot-operated solenoid valve is far larger than the system needs. Its coil is energised but the valve chatters and will not stay fully open. Why?",
+        "choices": [
+          "The coil voltage is too high",
+          "The refrigerant is too cold",
+          "Flow through it is too low to create the minimum pressure drop that holds the main seat open",
+          "Pilot-operated valves only work on suction lines"
+        ],
+        "answer": 2,
+        "explain": "The main seat is lifted by the pressure difference across the valve. An oversized valve has almost no pressure drop at low flow, so nothing holds the seat open."
+      },
+      {
+        "type": "concept",
+        "title": "Service valves and Schrader cores",
+        "body": "A three-position service valve has a stem with three useful positions. **Back-seated**, with the stem all the way out, the line is open and the **gauge port is closed**. This is the normal running position. **Mid-seated**, a turn or so in, the line, the system and the gauge port are all open. **Front-seated**, all the way in, the line is **closed off** and the gauge port stays open to the compressor or unit side.\n\nA **Schrader core** is a real restriction. Pull the cores with a core removal tool for evacuation and recovery, and the job goes much faster.",
+        "tip": "Never front-seat a discharge service valve on a running compressor. The gas has nowhere to go."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each service valve position to what it does.",
+        "pairs": [
+          ["Back-seated", "Gauge port closed, line open"],
+          ["Mid-seated", "Gauge port and line both open"],
+          ["Front-seated", "Line closed, gauge port open"]
+        ],
+        "explain": "Back-seat for normal running and for attaching hoses. Crack to mid-seat to read pressure. Front-seat to isolate, for example to pump down."
+      },
+      {
+        "type": "concept",
+        "title": "Vibration eliminators and mufflers",
+        "body": "A **vibration eliminator** is a flexible braided metal section near the compressor. It absorbs movement so the vibration does not crack rigid piping. It works by flexing sideways, so it is installed **parallel to the compressor crankshaft**, without being stretched, compressed or twisted.\n\nA **muffler** in the discharge line smooths the gas pulses from the compressor to cut noise and pipe vibration. Mount it as the manufacturer directs so it does not trap oil."
+      },
+      {
+        "type": "mcq",
+        "prompt": "How should a vibration eliminator be installed near a reciprocating compressor?",
+        "choices": [
+          "Stretched tight to take up slack in the piping",
+          "Parallel to the crankshaft, relaxed, with the piping supported beyond it",
+          "At right angles to the crankshaft and twisted a quarter turn",
+          "Anywhere in the liquid line"
+        ],
+        "answer": 1,
+        "explain": "The braided section absorbs motion across its length. Set parallel to the crankshaft and free of tension or twist, it flexes with the compressor's rocking instead of being pulled apart."
+      }
+    ],
+    "flashcards": [
+      { "q": "What does a filter drier remove?", "a": "Moisture, acid and particles." },
+      { "q": "Sign of a restricted liquid line drier?", "a": "A measurable temperature drop across it, commonly cited as more than about 3°F." },
+      { "q": "Why is a bi-flow drier used on heat pumps?", "a": "It filters in both directions without releasing trapped dirt when flow reverses." },
+      { "q": "Accumulator orifice?", "a": "Meters oil and trapped liquid back to the compressor slowly." },
+      { "q": "Back-seated service valve?", "a": "Stem all the way out: line open, gauge port closed." },
+      { "q": "Pilot-operated solenoid valves need?", "a": "A minimum pressure drop across the valve to open fully and stay open." }
+    ]
+  },
+  {
+    "id": "t10-fans-blowers",
+    "tier": 10,
+    "title": "Fans and blowers",
+    "summary": "Fan types, rotation, the three fan laws and how to replace a condenser fan motor so it moves the right air.",
+    "minutes": 9,
+    "tags": ["components", "airflow", "motors"],
+    "why": "Airflow problems are behind a large share of refrigerant-side symptoms. Picking the wrong motor, blade or speed makes a system that never performs and a motor that fails early.",
+    "objectives": [
+      "Tell forward-curved, backward-inclined and propeller fans apart and say where each is used",
+      "Use the three fan laws to predict airflow, static pressure and horsepower",
+      "Explain how PSC and ECM blowers respond to rising static pressure",
+      "Select and install a replacement condenser fan motor correctly"
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "Three fan types",
+        "body": "A **forward-curved centrifugal** blower, the squirrel cage, has many small blades that scoop in the direction of rotation. It moves a lot of air quietly at low speed against moderate duct pressure. It is the standard furnace and air handler blower.\n\nA **backward-inclined** centrifugal wheel has fewer, larger blades that lean away from rotation. It is more efficient and handles higher static pressure, so it is used in larger air handlers and exhaust fans. An **axial propeller** fan moves large volumes against very little resistance. That suits condensers, where air only has to cross a coil."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each fan type to its typical use.",
+        "pairs": [
+          ["Forward-curved centrifugal", "Furnace and air handler blowers"],
+          ["Backward-inclined centrifugal", "Larger, higher static air handlers"],
+          ["Axial propeller", "Condenser fans"]
+        ],
+        "explain": "Squirrel cage wheels serve ducted residential and light commercial units. Backward-inclined wheels serve higher pressure systems. Propellers move high volume at low static across condenser coils."
+      },
+      {
+        "type": "concept",
+        "title": "How a forward-curved blower loads",
+        "body": "A forward-curved blower works hardest when it moves the most air. **Lower the resistance and the airflow and the motor amps both go up.** Raise the resistance, with a dirty filter or closed registers, and airflow and amps fall on a PSC motor.\n\nThat is why a blower run with its door off or with ducts disconnected can overload its motor. A backward-inclined wheel is called **non-overloading**, because its power peaks inside its normal working range.",
+        "tip": "Always take blower amp readings with all panels in place."
+      },
+      {
+        "type": "mcq",
+        "prompt": "You run a PSC forward-curved blower with the blower door removed. Compared with normal operation, what happens to motor amps?",
+        "choices": [
+          "They rise, because the blower moves more air against less resistance",
+          "They fall, because there is less resistance",
+          "They stay the same",
+          "They drop to zero"
+        ],
+        "answer": 0,
+        "explain": "With less restriction a forward-curved wheel moves more air, and moving more air takes more power. Amps rise and can exceed the nameplate."
+      },
+      {
+        "type": "concept",
+        "title": "Rotation, pitch and dirt",
+        "body": "A centrifugal blower running **backward** still pushes air out of the housing in the normal direction, but far less of it. A **propeller** running backward moves air the wrong way through the coil. Check rotation against the arrow on the housing or the cup of the blades.\n\n**Blade pitch** is the angle of a propeller blade. A steeper pitch moves more air and takes more horsepower. Dirt matters as much as pitch: a layer of dust filling the cups of a forward-curved wheel changes the blade shape and can **cut airflow sharply** even though the wheel still spins at full speed."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A system has low airflow. The filter and coil are clean and the blower runs at the correct speed in the right direction. The wheel's blades are packed with dust. What is the fix?",
+        "choices": [
+          "Add refrigerant",
+          "Move the motor to a lower speed tap",
+          "Remove and clean the blower wheel",
+          "Replace the capacitor"
+        ],
+        "answer": 2,
+        "explain": "Dirt in the blade cups stops the blades from scooping air. Speed is right but each blade moves less. Cleaning the wheel restores airflow."
+      },
+      {
+        "type": "concept",
+        "title": "The three fan laws",
+        "body": "For the same fan on the same system:\n\n**Law 1: CFM changes in proportion to RPM.**\n**Law 2: Static pressure changes with RPM squared.**\n**Law 3: Horsepower changes with RPM cubed.**\n\nTake the speed ratio, new RPM ÷ old RPM. Multiply airflow by it once, static pressure by it twice and horsepower by it three times. A 20% speed increase, a ratio of 1.2, gives 1.2 times the airflow, 1.44 times the static pressure and 1.73 times the horsepower."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A blower moves 1,200 CFM at 900 RPM. Its speed is raised to 1,080 RPM. What is the new airflow?",
+        "answer": 1440,
+        "tolerance": 10,
+        "unit": "CFM",
+        "explain": "Speed ratio = 1,080 ÷ 900 = 1.2. CFM = 1,200 × 1.2 = 1,440 CFM."
+      },
+      {
+        "type": "numeric",
+        "prompt": "The same blower had 0.50 in. w.c. total static pressure at 900 RPM. What is the static pressure at 1,080 RPM?",
+        "answer": 0.72,
+        "tolerance": 0.01,
+        "unit": "in. w.c.",
+        "explain": "Static pressure changes with the square of the speed ratio. 0.50 × 1.2 × 1.2 = 0.50 × 1.44 = 0.72 in. w.c."
+      },
+      {
+        "type": "numeric",
+        "prompt": "The same blower needed 0.50 horsepower at 900 RPM. About how much does it need at 1,080 RPM?",
+        "answer": 0.86,
+        "tolerance": 0.02,
+        "unit": "hp",
+        "explain": "Horsepower changes with the cube of the speed ratio. 0.50 × 1.2 × 1.2 × 1.2 = 0.50 × 1.728 = 0.86 hp. A 20% speed increase needs about 73% more power."
+      },
+      {
+        "type": "concept",
+        "title": "PSC taps and ECM programming",
+        "body": "A **PSC** blower motor has several **speed taps**, each a different winding connection. You pick a tap for cooling and one for heating. The motor does not respond to duct conditions: as static pressure rises, airflow falls.\n\nAn **ECM** is set up through the control board with dip switches, jumpers or a menu, following the manufacturer's airflow tables. A constant-airflow ECM **raises its torque as static rises** to keep delivering the programmed CFM, up to its limit. It hides a restrictive duct system at the cost of more watts and more noise."
+      },
+      {
+        "type": "mcq",
+        "prompt": "The filter on a system with a constant-airflow ECM blower loads up with dirt. What does the motor do?",
+        "choices": [
+          "Slows down to protect itself",
+          "Works harder and draws more power to hold its programmed airflow",
+          "Keeps the same speed while airflow falls",
+          "Reverses direction"
+        ],
+        "answer": 1,
+        "explain": "A constant-airflow ECM senses the higher load and increases torque to keep the airflow near its target, until it reaches its limit. Power use and noise go up."
+      },
+      {
+        "type": "concept",
+        "title": "Replacing a condenser fan motor",
+        "body": "Match the original motor's **voltage, horsepower, RPM, rotation, frame and shaft size**. A slower motor moves less air and raises head pressure. Use the **capacitor value on the new motor's nameplate**, not the old one's. Check which end rotation is viewed from, since labels differ.\n\nSet the **blade at the same height in the shroud** as the original, or as the manufacturer specifies. Too high or too low and the fan moves much less air. After starting, check airflow direction, motor amps and head pressure.\n\nFailing **bearings** show as noise, a shaft that feels rough or has side play, a motor too hot to touch, slow starts and overload trips.",
+        "tip": "Mark the blade's position on the shaft or measure it before you take the old motor out."
+      },
+      {
+        "type": "mcq",
+        "prompt": "After a condenser fan motor is replaced, the unit runs with high head pressure. The motor is the right horsepower and turns the right way. Which mistake fits best?",
+        "choices": [
+          "The refrigerant charge leaked out during the motor change",
+          "The contactor is too large",
+          "The thermostat is miswired",
+          "The new motor's RPM is lower than the original, or the blade sits at the wrong height in the shroud"
+        ],
+        "answer": 3,
+        "explain": "Both mistakes cut airflow through the condenser, so less heat is rejected and head pressure rises. Check the nameplate RPM against the original and compare blade position with the manufacturer's dimension."
+      }
+    ],
+    "flashcards": [
+      { "q": "Fan law 1?", "a": "CFM changes in proportion to RPM." },
+      { "q": "Fan law 2?", "a": "Static pressure changes with the square of RPM." },
+      { "q": "Fan law 3?", "a": "Horsepower changes with the cube of RPM." },
+      { "q": "Forward-curved blower with the door off?", "a": "Moves more air, so motor amps rise and can overload." },
+      { "q": "Which capacitor for a new fan motor?", "a": "The value on the new motor's nameplate." },
+      { "q": "ECM response to rising static?", "a": "Raises torque to hold programmed airflow, using more power, up to its limit." }
+    ]
+  }
+]

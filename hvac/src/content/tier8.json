@@ -1,0 +1,1210 @@
+[
+  {
+    "id": "t8-rack-anatomy",
+    "tier": 8,
+    "title": "Supermarket rack anatomy",
+    "summary": "Walk a parallel rack from the compressors to the cases and back, and see why it is built that way.",
+    "minutes": 8,
+    "tags": [
+      "rack",
+      "commercial-refrigeration"
+    ],
+    "why": "A machine room looks like a wall of pipe until you know the order things are connected in. Once you can name each header and what hangs off it, every rack you meet is the same machine with different numbers.",
+    "objectives": [
+      "Explain why racks use several compressors in parallel on common headers",
+      "Describe how suction groups split a store by temperature",
+      "Trace refrigerant from the discharge header around to the suction header",
+      "Identify the valves that make each circuit its own evaporator load"
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "Many compressors, one system",
+        "body": "A **parallel rack** bolts several compressors to one frame. They all pull from a **common suction header** and all push into a **common discharge header**.\n\nThat gives two things a single big compressor cannot. **Capacity steps**: the rack runs only as many compressors as the store load needs right now. **Redundancy**: if one compressor fails, the others keep product cold while you fix it.",
+        "visual": "rack"
+      },
+      {
+        "type": "mcq",
+        "prompt": "A store's load at 3 a.m. is about a third of its afternoon load. How does a parallel rack deal with that?",
+        "choices": [
+          "It runs every compressor and bypasses the extra gas",
+          "It runs fewer compressors to match the smaller load",
+          "It raises head pressure to reduce capacity",
+          "It shuts off and lets the cases coast until morning"
+        ],
+        "answer": 1,
+        "explain": "Capacity steps are the point of parallel compressors. The rack stages compressors off as load falls and back on as it rises, so it is not short-cycling one large machine."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A rack has four compressors of equal size. One fails. What percentage of full rack capacity is still available?",
+        "answer": 75,
+        "tolerance": 0,
+        "unit": "%",
+        "explain": "Three of four equal compressors remain: 3 ÷ 4 = 75%. On a mild day that may carry the whole store. On a design day the suction will run high until the fourth is back."
+      },
+      {
+        "type": "concept",
+        "title": "Suction groups",
+        "body": "Compressors work most efficiently when they pull from a suction pressure close to what the evaporators need. So a store is divided into **suction groups** by temperature.\n\nA typical store has a **low temp rack** for frozen food and ice cream and a **medium temp rack** for dairy, meat, produce and coolers. Some racks are **split suction**: one frame and one high side, but two suction headers with their own compressors at two different pressures."
+      },
+      {
+        "type": "tf",
+        "prompt": "Putting frozen food cases and produce cases on the same suction header would be the most efficient design because it keeps the piping simple.",
+        "answer": false,
+        "explain": "The header would have to run at the pressure the coldest load needs. Every produce case would then be served at a far higher compression ratio than necessary, wasting compressor energy. That is why loads are grouped by temperature."
+      },
+      {
+        "type": "concept",
+        "title": "The high side, in order",
+        "body": "From the **discharge header**, hot gas goes through an **oil separator**, which strips oil out and sends it back toward the compressors. The gas then goes to the **condenser**, usually on the roof.\n\nCondensed liquid drains to the **receiver** on the rack. Liquid leaves the receiver, usually through a filter-drier and sight glass, into the **liquid header**. From there, branch lines called **circuits** carry liquid out to the cases and walk-ins."
+      },
+      {
+        "type": "order",
+        "prompt": "Starting at the compressors, trace refrigerant around the rack.",
+        "items": [
+          "Discharge header",
+          "Oil separator",
+          "Condenser",
+          "Receiver",
+          "Liquid header and circuit branches",
+          "Evaporators, then the suction header"
+        ],
+        "explain": "Compressors discharge into the common header, the separator removes oil, the condenser turns gas to liquid, the receiver stores it, the liquid header feeds each circuit, and the evaporators return vapor to the suction header."
+      },
+      {
+        "type": "concept",
+        "title": "A circuit is its own load",
+        "body": "Each **circuit** serves one lineup of cases or one walk-in. It behaves like a small system borrowing the rack's compressors.\n\nA circuit normally has its own **solenoid valve** to start and stop refrigeration, a **TXV or EEV** at each evaporator to meter liquid, and often a **suction regulator** that holds that circuit's evaporator pressure above the common suction. Shutoff valves at the rack let you isolate one circuit without stopping the store."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each rack part to its job.",
+        "pairs": [
+          [
+            "Suction header",
+            "Collects vapor from all circuits"
+          ],
+          [
+            "Oil separator",
+            "Removes oil from discharge gas"
+          ],
+          [
+            "Receiver",
+            "Stores liquid from the condenser"
+          ],
+          [
+            "Liquid header",
+            "Feeds liquid to each circuit"
+          ],
+          [
+            "Suction regulator",
+            "Holds one circuit's evaporator pressure"
+          ]
+        ],
+        "explain": "Headers are manifolds: one collects, one distributes. The separator and receiver sit on the high side between them, and the regulator tailors common suction to one circuit."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A rack has compressors of 6, 8 and 10 HP. The controller needs about 14 HP of capacity. Which combination fits best?",
+        "choices": [
+          "The 6 and the 8",
+          "The 10 alone",
+          "The 8 and the 10",
+          "All three"
+        ],
+        "answer": 0,
+        "explain": "6 + 8 = 14 HP. Unequal compressor sizes give more capacity steps than equal sizes: this rack can make 6, 8, 10, 14, 16, 18 or 24 HP."
+      },
+      {
+        "type": "concept",
+        "title": "Reading a machine room",
+        "body": "Before touching anything, find the **rack legend**: the chart on the panel or wall that lists each circuit number, what it serves, its temperature and its defrost type. Circuit valves are tagged to match.\n\nThen find the headers by temperature and size. The suction header is large, cold and insulated. The discharge header is hot. The liquid header is smaller and near room temperature, or cold and insulated if the liquid is subcooled.",
+        "tip": "Take a photo of the legend on your first visit. It answers half of the questions a store manager will ask you."
+      },
+      {
+        "type": "mcq",
+        "prompt": "You need to replace a TXV in one frozen food lineup. The rest of the store must stay running. What makes that possible?",
+        "choices": [
+          "Turning off the lead compressor only",
+          "Lowering the suction setpoint first",
+          "The circuit's own shutoff valves at the rack",
+          "Closing the receiver outlet valve"
+        ],
+        "answer": 2,
+        "explain": "Each circuit can be isolated at the rack on its liquid and suction branches. You pump out or recover that one circuit while every other circuit keeps running. Closing the receiver outlet would starve the whole store."
+      },
+      {
+        "type": "tf",
+        "prompt": "On a split suction rack, the low temp and medium temp compressors can share one condenser and one receiver.",
+        "answer": true,
+        "explain": "Split suction means two suction pressures on one frame with a common high side. Both groups discharge into the same header, condenser and receiver."
+      }
+    ],
+    "flashcards": [
+      {
+        "q": "Two reasons racks use parallel compressors",
+        "a": "Capacity steps to match load, and redundancy if one compressor fails."
+      },
+      {
+        "q": "What is a suction group?",
+        "a": "Loads of similar temperature sharing one suction header and its compressors."
+      },
+      {
+        "q": "High side order on a rack",
+        "a": "Discharge header, oil separator, condenser, receiver, liquid header."
+      },
+      {
+        "q": "What is a circuit?",
+        "a": "One branch off the liquid header serving a case lineup or walk-in, with its own valves."
+      },
+      {
+        "q": "What is split suction?",
+        "a": "One rack and one high side with two suction headers at two pressures."
+      },
+      {
+        "q": "Where do you find which circuit feeds which case?",
+        "a": "The rack legend, and the matching tags on the circuit valves."
+      }
+    ]
+  },
+  {
+    "id": "t8-rack-oil",
+    "tier": 8,
+    "title": "Rack oil management",
+    "summary": "How a rack takes oil out of the discharge gas, stores it and feeds it back to each compressor, and what it looks like when that fails.",
+    "minutes": 9,
+    "tags": [
+      "rack",
+      "compressors"
+    ],
+    "why": "Oil problems kill more rack compressors than anything electrical. The oil is almost never gone; it is somewhere it should not be, and your job is to find out where and why.",
+    "objectives": [
+      "Describe the path oil takes from the separator back to a compressor crankcase",
+      "Explain what the oil reservoir differential check valve does",
+      "Explain why oil collects in long suction lines and low temp evaporators",
+      "Diagnose common oil symptoms instead of only adding oil"
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "Why a rack needs an oil system",
+        "body": "Every compressor pumps a little oil out with its discharge gas. On a single small system that oil rides around the piping and comes back to the same crankcase.\n\nOn a rack, the oil comes back to a **shared suction header**. Nothing guarantees each compressor gets its share: one fills up while another runs dry. So a rack catches the oil on the high side and **meters it back** to each compressor on demand."
+      },
+      {
+        "type": "concept",
+        "title": "Oil separators",
+        "body": "The **oil separator** sits in the discharge line before the condenser. Common styles slow the gas and pass it through **mesh or baffles**, spin it so oil is thrown to the wall (**centrifugal**), or pass it through a fine **coalescing** filter element.\n\nNone catches all of the oil, and a coalescing element needs changing when its pressure drop rises. Separated oil collects in the bottom of the separator and is returned, on many racks through a **float valve**."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Where is the oil separator installed on a rack?",
+        "choices": [
+          "In the suction header ahead of the compressors",
+          "In the liquid line after the receiver",
+          "In the discharge line between the compressors and the condenser",
+          "In each circuit's suction branch"
+        ],
+        "answer": 2,
+        "explain": "Oil leaves the compressors with the discharge gas, so that is where it is caught, before it can travel through the condenser and out to the store."
+      },
+      {
+        "type": "concept",
+        "title": "The reservoir and its check valve",
+        "body": "On a common low pressure oil system, the separator sends oil to an **oil reservoir**. The top of the reservoir vents to the suction header through a **differential check valve**.\n\nThat valve holds the reservoir a set amount above suction pressure, with common valves rated at 5, 10 or 20 psi. This small pressure difference is what pushes oil from the reservoir into the crankcases. Some racks instead keep the oil at high pressure in the separator itself and feed it with electronic controls."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A rack's suction header is at 22 psig. The oil reservoir has a 20 psi differential check valve. About what pressure should the reservoir hold?",
+        "answer": 42,
+        "tolerance": 2,
+        "unit": "psig",
+        "explain": "22 + 20 = 42 psig. The reservoir rides a fixed amount above suction. If it sits at suction pressure, the check valve is not holding and the regulators will feed poorly."
+      },
+      {
+        "type": "concept",
+        "title": "Level regulators, filters and glasses",
+        "body": "Each compressor has an **oil level regulator** on its crankcase. A mechanical one uses a **float**: when the level drops, the float opens and lets reservoir oil in. Electronic ones sense level, pulse a solenoid, and alarm or lock the compressor out if the level does not recover.\n\nAn **oil filter**, and often an oil filter-drier, sits in the supply line. **Sight glasses** on the reservoir and on each crankcase show level. Crankcase level is typically held near the middle of the glass; follow the compressor maker."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each oil system part to what it does.",
+        "pairs": [
+          [
+            "Oil separator",
+            "Strips oil from discharge gas"
+          ],
+          [
+            "Oil reservoir",
+            "Stores oil until a compressor needs it"
+          ],
+          [
+            "Differential check valve",
+            "Keeps reservoir above suction pressure"
+          ],
+          [
+            "Oil level regulator",
+            "Feeds one crankcase to a set level"
+          ],
+          [
+            "Oil filter",
+            "Protects regulators from debris"
+          ]
+        ],
+        "explain": "Separate, store, pressurize, meter, and keep clean. Each part does one of those jobs."
+      },
+      {
+        "type": "order",
+        "prompt": "Put the oil's trip in order on a rack with a low pressure reservoir.",
+        "items": [
+          "Oil leaves a compressor with the discharge gas",
+          "The separator strips it from the gas",
+          "The separator returns it to the reservoir",
+          "The oil passes through the oil filter",
+          "A level regulator feeds it into a crankcase"
+        ],
+        "explain": "Oil is caught on the high side, parked in the reservoir a little above suction pressure, cleaned, and metered back into whichever crankcase is low."
+      },
+      {
+        "type": "concept",
+        "title": "Where oil hides",
+        "body": "The oil the separator misses travels out to the store. It only comes back if the suction gas moves fast enough to drag it along.\n\n**Long suction lines** and **low temp evaporators** are where it stays. Cold oil is thick, and at light load the gas velocity is low. Oversized or poorly pitched suction lines, missing traps at risers, and circuits that sit satisfied for long periods all hold oil. It often returns in a slug after a defrost or when load picks up."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A rack's reservoir level drops slowly over several cold, slow nights, then jumps back up after the morning defrosts. What is the likely explanation?",
+        "choices": [
+          "The compressors burn oil at night",
+          "Oil is logging in evaporators and suction lines at light load, then returning",
+          "The separator float is stuck closed",
+          "The oil filter is plugged"
+        ],
+        "answer": 1,
+        "explain": "At light load, gas velocity is too low to carry cold, thick oil back. Defrost warms the coils and the pull-down afterward sweeps the oil home. Look at which circuits are oversized or run satisfied for long stretches."
+      },
+      {
+        "type": "concept",
+        "title": "Checking the system",
+        "body": "Feel or measure the **oil return line** from a float-type separator. It should cycle: warm when the float opens, cooler in between. A line that is **always hot** suggests a float stuck open, passing discharge gas to the reservoir. A line that **never warms** suggests no oil is being returned.\n\nSymptoms to read: **oil failure trips**, a **low reservoir**, and **foaming** in a crankcase glass. Foam means liquid refrigerant is boiling out of the oil, usually from floodback, and foam does not lubricate.",
+        "tip": "Write the reservoir level on the rack log every visit. A slow trend tells you more than one reading."
+      },
+      {
+        "type": "mcq",
+        "prompt": "The return line from a float-type oil separator is hot all the time and suction pressure is running a little high. What do you suspect?",
+        "choices": [
+          "The separator float is stuck open and bypassing discharge gas",
+          "The oil reservoir is overfilled",
+          "The level regulators are set too low",
+          "The system is short of oil"
+        ],
+        "answer": 0,
+        "explain": "A float that stays open lets hot discharge gas blow straight through to the low pressure oil system. That is a constant false load on the compressors, so capacity drops and the return line never cools."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A compressor has tripped on oil twice this week. Its crankcase glass shows foam and the body is cold and sweating. What should you chase first?",
+        "choices": [
+          "Add a gallon of oil to the reservoir",
+          "Replace the oil pressure control",
+          "Liquid floodback: check superheat at the rack and the circuits feeding it",
+          "Raise the suction setpoint"
+        ],
+        "answer": 2,
+        "explain": "Foam plus a cold, sweating crankcase points to liquid refrigerant coming back. It dilutes the oil and drops oil pressure. Find the flooding expansion valve, failed defrost or other source. Adding oil does nothing for dilution."
+      },
+      {
+        "type": "tf",
+        "prompt": "When a rack's reservoir is low, the right fix is to top it up and move on.",
+        "answer": false,
+        "explain": "The oil did not disappear. It is logged in the store, or a leak carried it out with the refrigerant. Oil added today comes back on top of the oil that returns later and can overfill the compressors. Find why it left, then correct the level."
+      }
+    ],
+    "flashcards": [
+      {
+        "q": "What keeps the oil reservoir above suction pressure?",
+        "a": "A differential check valve on the vent line to suction, commonly 5, 10 or 20 psi."
+      },
+      {
+        "q": "What does an oil level regulator do?",
+        "a": "Feeds oil from the reservoir to one crankcase to hold a set level."
+      },
+      {
+        "q": "Where does oil log on a rack system?",
+        "a": "Low temp evaporators and long or oversized suction lines at low gas velocity."
+      },
+      {
+        "q": "Separator return line hot all the time means…",
+        "a": "Float likely stuck open, bypassing discharge gas."
+      },
+      {
+        "q": "Foaming crankcase glass points to…",
+        "a": "Liquid refrigerant in the oil, usually floodback."
+      },
+      {
+        "q": "Reservoir is low. First question?",
+        "a": "Where did the oil go and why, before adding any."
+      }
+    ]
+  },
+  {
+    "id": "t8-rack-control",
+    "tier": 8,
+    "title": "Rack control and energy",
+    "summary": "How the rack controller stages compressors and condenser fans, floats pressures to save energy, and watches the charge.",
+    "minutes": 9,
+    "tags": [
+      "rack",
+      "controls"
+    ],
+    "why": "Refrigeration is usually the largest electrical load in a supermarket. The setpoints in the rack controller decide a big part of that bill, and a tech who understands them can save energy without warming product.",
+    "objectives": [
+      "Explain how a controller stages compressors to hold a suction setpoint",
+      "Describe floating suction and floating head pressure and the limits on each",
+      "Explain mechanical subcooling, heat reclaim and split condenser operation",
+      "Use receiver level and leak detection as early warnings"
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "Holding a suction setpoint",
+        "body": "An **electronic rack controller** reads suction pressure for each group and turns compressors on and off to hold a **suction setpoint**. Suction above setpoint means the load is winning, so it adds capacity. Suction below setpoint means too much capacity, so it sheds.\n\nFixed compressors only give coarse steps. Many racks make one compressor the **lead** with a **VFD** or **digital** unloading, so it trims between the steps and the suction holds steady instead of sawing up and down."
+      },
+      {
+        "type": "mcq",
+        "prompt": "The medium temp suction setpoint is 40 psig. Pressure has climbed to 46 psig and stayed there. What does the controller do?",
+        "choices": [
+          "Stages on more compressor capacity",
+          "Stages off a compressor",
+          "Starts a defrost",
+          "Opens the heat reclaim valve"
+        ],
+        "answer": 0,
+        "explain": "Suction above setpoint means the evaporators are sending back more vapor than the running compressors are removing. The controller speeds up the lead or brings on another compressor."
+      },
+      {
+        "type": "concept",
+        "title": "Floating suction",
+        "body": "The suction setpoint is designed for the coldest circuit on the hottest day. Most of the time the store does not need it that low.\n\n**Floating suction** lets the controller raise the setpoint a few degrees when the case temperatures show the circuits are satisfied, and bring it back down when a case starts to drift warm. Higher suction means a lower compression ratio. A common rule of thumb is roughly **1 to 2 percent** less compressor energy for each °F the saturated suction temperature rises. Treat that as approximate."
+      },
+      {
+        "type": "numeric",
+        "prompt": "Using a rough figure of 2% compressor energy per °F, about how much compressor energy is saved if floating suction raises saturated suction temperature by 3°F?",
+        "answer": 6,
+        "tolerance": 1,
+        "unit": "%",
+        "explain": "3°F × 2% per °F ≈ 6%. It is an estimate, not a guarantee, but it shows why a setpoint a few degrees lower than needed is expensive."
+      },
+      {
+        "type": "concept",
+        "title": "Floating head pressure",
+        "body": "The controller also stages or varies the **condenser fans**. With **floating head pressure**, the condensing target follows the weather: outdoor ambient plus a set temperature difference, instead of one fixed high number all year.\n\nThere is a floor. Expansion valves need enough pressure drop to feed, and **gas defrost** needs enough pressure and heat to work. So the controller has a **minimum condensing** setting. A figure around 70°F is common with TXVs, and lower may be possible with EEVs. Follow the system design."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A rack floats head pressure at ambient plus 12°F. It is 80°F outside. What condensing temperature is the controller aiming for?",
+        "answer": 92,
+        "tolerance": 0,
+        "unit": "°F",
+        "explain": "80 + 12 = 92°F saturated condensing temperature. The controller converts that to a pressure for the refrigerant in the system and runs fans to hold it."
+      },
+      {
+        "type": "mcq",
+        "prompt": "The same rack floats at ambient plus 12°F with a 70°F minimum condensing temperature. It is 45°F outside. What does the controller hold?",
+        "choices": [
+          "57°F, because that is ambient plus 12",
+          "45°F, matching ambient",
+          "70°F, the minimum",
+          "92°F, the summer value"
+        ],
+        "answer": 2,
+        "explain": "Ambient plus 12 would be 57°F, below the floor. The controller holds the 70°F minimum by cycling or slowing fans, so the expansion valves and gas defrost still have enough pressure to work."
+      },
+      {
+        "type": "concept",
+        "title": "Mechanical subcooling",
+        "body": "Liquid that reaches a case warmer than the evaporator has to cool itself first, and it does that by flashing part of itself to vapor. That flash gas does no useful cooling.\n\n**Mechanical subcooling** cools the liquid ahead of time in a heat exchanger. Often the **medium temp rack** subcools the liquid for the **low temp rack**. The medium temp compressors remove that heat at a much lower compression ratio than the low temp compressors would, so the store uses less energy overall. Subcooled liquid lines must be insulated."
+      },
+      {
+        "type": "tf",
+        "prompt": "Mechanical subcooling of low temp liquid saves energy because the heat is removed by compressors working at a lower compression ratio.",
+        "answer": true,
+        "explain": "The medium temp group pulls from a higher suction pressure, so each BTU it removes costs less power. The low temp rack then gets more cooling from every pound of refrigerant it circulates."
+      },
+      {
+        "type": "concept",
+        "title": "Heat reclaim and split condensers",
+        "body": "**Heat reclaim** uses a **three-way valve** in the discharge line to send hot gas through a coil in the store's air handler, or a water heater, before it goes on to the condenser. The store gets heat it would have rejected outside. Holding head pressure up to make more heat costs compressor energy, so the settings are a trade-off.\n\nA **split condenser** has a valve that shuts off part of the condenser in cold weather. With less surface in use, head pressure holds up and less refrigerant is needed to flood the condenser."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each feature to what it is for.",
+        "pairs": [
+          [
+            "Floating suction",
+            "Raise suction when cases are satisfied"
+          ],
+          [
+            "Floating head",
+            "Lower condensing in cool weather"
+          ],
+          [
+            "Mechanical subcooling",
+            "Cool liquid before the expansion valve"
+          ],
+          [
+            "Heat reclaim",
+            "Use discharge heat in the building"
+          ],
+          [
+            "Split condenser",
+            "Use part of the condenser in winter"
+          ]
+        ],
+        "explain": "Each one either lowers the lift the compressors work against, gets more cooling per pound, or reuses heat that would be thrown away."
+      },
+      {
+        "type": "concept",
+        "title": "Watching the charge",
+        "body": "Racks hold hundreds or thousands of pounds of refrigerant. The controller reads a **receiver liquid level** sensor and can alarm on a low level. The slow **trend** is the useful part: the level moves with weather and defrosts, but a steady fall over days or weeks is refrigerant leaving.\n\nFixed **leak detectors** sample the air in the machine room, and in many stores in cases and walk-ins too. Other alarms cover high discharge pressure, high suction, case temperature, compressor proof and oil failures.",
+        "tip": "Compare receiver level at the same outdoor temperature and time of day. Winter and summer levels are not the same on a system that floods its condenser."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Receiver level at 6 a.m. has read 48%, 44%, 41% and 37% on four Mondays in similar weather. No alarms yet. What is the right response?",
+        "choices": [
+          "Nothing, the level is still above the alarm point",
+          "Lower the alarm setpoint so it will not nuisance trip",
+          "Add refrigerant to bring it back to 48%",
+          "Start a leak search now and log what you find"
+        ],
+        "answer": 3,
+        "explain": "A steady drop at matching conditions is a leak. Finding it now costs less refrigerant and less product risk than waiting for the low level alarm. Adding charge without finding the leak hides the problem."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A store manager wants lower energy bills and asks you to drop the minimum condensing setting well below the design value. What is the main risk?",
+        "choices": [
+          "The condenser fans will overheat",
+          "Expansion valves starve and gas defrosts get weak",
+          "Suction pressure will rise too high",
+          "The oil separator will stop working"
+        ],
+        "answer": 1,
+        "explain": "Too little pressure difference across the expansion valves underfeeds the coils, and gas defrost loses the pressure and heat it relies on. Product warms and coils ice. Lower the floor only as far as the valves and defrost design allow."
+      }
+    ],
+    "flashcards": [
+      {
+        "q": "What does the rack controller hold by staging compressors?",
+        "a": "A suction pressure setpoint for each suction group."
+      },
+      {
+        "q": "Why give the lead compressor a VFD or digital unloading?",
+        "a": "To trim capacity between fixed steps and keep suction steady."
+      },
+      {
+        "q": "Floating suction in one line",
+        "a": "Raise the suction setpoint when cases are satisfied; lower it when one drifts warm."
+      },
+      {
+        "q": "What limits how low head pressure can float?",
+        "a": "Expansion valves and gas defrost need a minimum pressure."
+      },
+      {
+        "q": "Why subcool low temp liquid with the medium temp rack?",
+        "a": "It removes the heat at a lower compression ratio and cuts flash gas."
+      },
+      {
+        "q": "Receiver level falling steadily at similar conditions means…",
+        "a": "A leak. Start searching before the alarm."
+      }
+    ]
+  },
+  {
+    "id": "t8-rack-circuits-defrost",
+    "tier": 8,
+    "title": "Circuits, case control and rack defrost",
+    "summary": "How each circuit holds its own temperature off a common suction, and how a rack defrosts with its own discharge or receiver gas.",
+    "minutes": 9,
+    "tags": [
+      "rack",
+      "defrost"
+    ],
+    "why": "Most rack service calls start at one circuit, not at the compressors. Knowing how a circuit is controlled and defrosted tells you whether you are looking at a valve at the case or a problem with the whole rack.",
+    "objectives": [
+      "Explain how suction regulators let circuits run at different temperatures on one header",
+      "Compare liquid line solenoid and suction stop control",
+      "Trace the path of gas and liquid during a rack gas defrost",
+      "Tell a single circuit fault from a rack-wide fault"
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "One header, many temperatures",
+        "body": "The suction header runs at the pressure the coldest circuit in the group needs. A circuit that wants a warmer evaporator gets a **suction regulator** in its branch.\n\nA mechanical **EPR** holds a fixed evaporator pressure. An **electronic suction regulator** uses a stepper motor and opens or closes to hold a case air temperature. Either way the valve creates a pressure drop, so the evaporator sits above common suction."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A medium temp header runs at a saturated suction temperature of 16°F. The produce circuit needs a 25°F evaporator. How many °F above common suction must its regulator hold the evaporator?",
+        "answer": 9,
+        "tolerance": 0,
+        "unit": "°F",
+        "explain": "25 − 16 = 9°F. The regulator throttles until the evaporator pressure matches a 25°F saturation temperature, while the header stays at 16°F for the colder circuits."
+      },
+      {
+        "type": "concept",
+        "title": "Starting and stopping a circuit",
+        "body": "With a **liquid line solenoid**, closing the valve stops the feed and the coil empties into the suction header. Refrigeration ends once the liquid in the coil is gone.\n\nWith **suction stop**, a valve in the suction branch closes instead. The coil stays full of refrigerant at a rising pressure, so cooling stops quickly and resumes quickly. Temperature holds tighter and the rack does not see a slug of load each time a circuit cycles.\n\n**Case controllers** put this at the case: sensors, an **EEV** for superheat, fans, lights and defrost in one board that reports to the rack."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What is an advantage of suction stop control over cycling a liquid line solenoid?",
+        "choices": [
+          "The coil stays charged, so temperature control is tighter",
+          "It removes the need for expansion valves",
+          "It lets the circuit run at a lower pressure than the header",
+          "It removes oil from the evaporator"
+        ],
+        "answer": 0,
+        "explain": "The suction valve closes with liquid still in the coil. Cooling stops and restarts quickly without emptying and refilling the evaporator each cycle."
+      },
+      {
+        "type": "concept",
+        "title": "Gas defrost path",
+        "body": "A rack has plenty of heat on its high side, and **gas defrost** uses it. The circuit is shut off from the suction header. A **defrost valve** then admits high pressure gas into the circuit's suction line, so it flows **backward** through the evaporator.\n\nThe gas condenses inside the cold coil, and the heat it gives up melts the frost from the inside out. The liquid that forms leaves through a **check valve** piped around the expansion valve, runs back down the circuit's liquid line, and rejoins the **liquid header**."
+      },
+      {
+        "type": "order",
+        "prompt": "Put a rack gas defrost in order for one circuit.",
+        "items": [
+          "The circuit is closed off from the suction header",
+          "The defrost valve sends gas into the suction line",
+          "Gas condenses in the evaporator and melts frost",
+          "Liquid bypasses the expansion valve through a check valve",
+          "Liquid returns to the liquid header",
+          "Defrost ends and the circuit goes back to refrigeration"
+        ],
+        "explain": "The circuit runs in reverse: gas in through the suction line, liquid out through the liquid line. The other circuits use that returned liquid."
+      },
+      {
+        "type": "concept",
+        "title": "Making the gas flow",
+        "body": "Gas only flows through the coil if its pressure is higher than the liquid header it returns to. A **defrost differential valve** in the main liquid line or discharge line throttles during defrost to create that difference. The setting is often in the range of 15 to 25 psi; follow the rack manufacturer.\n\n**Hot gas** defrost takes superheated gas from the discharge header. **Cool gas** defrost, sold under names such as Koolgas, takes saturated gas from the top of the receiver. It is cooler, so the piping sees less expansion and contraction stress."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Every gas defrost circuit on a rack has started terminating on time instead of temperature, and coils are icing. Electric defrost circuits are fine. Where do you look first?",
+        "choices": [
+          "Each case's defrost termination sensor",
+          "The case fan motors",
+          "The suction setpoint",
+          "The defrost differential valve and head pressure at the rack"
+        ],
+        "answer": 3,
+        "explain": "When all gas defrosts get weak together, the cause is common to them. Too little pressure difference, or head pressure floated too low, means too little gas flows to finish the job."
+      },
+      {
+        "type": "concept",
+        "title": "Schedules, termination and drain time",
+        "body": "The heat for gas defrost comes from the circuits that are still refrigerating. So defrosts are **staggered**: only a fraction of the load defrosts at once. A common guideline keeps that to roughly a quarter of the load or less; follow the store's design schedule.\n\nGas defrost normally **terminates on temperature** at the coil, with a **fail-safe time** behind it. After termination there is usually a short **drain or drip time** before refrigeration returns, so water leaves the coil and pan instead of refreezing."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A low temp rack has 16 circuits of similar size. The design allows no more than 25% of the load in gas defrost at once. How many circuits can defrost at the same time?",
+        "answer": 4,
+        "tolerance": 0,
+        "unit": "circuits",
+        "explain": "16 × 0.25 = 4. If someone edits the schedule so six start together, there is not enough running load to supply the heat and all six defrost poorly."
+      },
+      {
+        "type": "mcq",
+        "prompt": "One frozen food lineup is warm with a heavily frosted coil. Every other circuit on the rack is at temperature and rack pressures are normal. What kind of problem is this?",
+        "choices": [
+          "A rack-wide problem such as a compressor failure",
+          "A problem on that circuit: its defrost, valves or airflow",
+          "A condenser problem",
+          "A low refrigerant charge"
+        ],
+        "answer": 1,
+        "explain": "The rack is doing its job for everyone else. Look at what belongs only to this circuit: its defrost valve and schedule, termination sensor, expansion valves, fans and suction regulator."
+      },
+      {
+        "type": "tf",
+        "prompt": "During a gas defrost, the liquid formed in the defrosting evaporator is wasted and must be recovered.",
+        "answer": false,
+        "explain": "It returns through the check valve and the circuit's liquid line to the liquid header, where the refrigerating circuits use it. That is why the rest of the load must be running."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each valve to its job on a circuit.",
+        "pairs": [
+          [
+            "EPR",
+            "Holds a fixed evaporator pressure"
+          ],
+          [
+            "Suction stop valve",
+            "Closes the circuit off from suction"
+          ],
+          [
+            "Defrost gas valve",
+            "Admits gas into the suction line"
+          ],
+          [
+            "Check valve at the TXV",
+            "Lets defrost liquid bypass the TXV"
+          ],
+          [
+            "Defrost differential valve",
+            "Creates pressure drop to drive defrost"
+          ]
+        ],
+        "explain": "The first four sit on the circuit. The differential valve sits at the rack and serves every gas defrost circuit."
+      }
+    ],
+    "flashcards": [
+      {
+        "q": "Why does a circuit need a suction regulator?",
+        "a": "To hold its evaporator above the common suction pressure."
+      },
+      {
+        "q": "Suction stop vs liquid line solenoid",
+        "a": "Suction stop leaves the coil charged; a liquid solenoid lets the coil empty."
+      },
+      {
+        "q": "Direction of flow in a gas defrost",
+        "a": "Gas enters by the suction line, liquid leaves by the liquid line to the liquid header."
+      },
+      {
+        "q": "What does the defrost differential valve do?",
+        "a": "Creates the pressure difference that pushes gas through the defrosting coil."
+      },
+      {
+        "q": "Hot gas vs cool gas source",
+        "a": "Hot gas: discharge header. Cool gas: saturated gas from the top of the receiver."
+      },
+      {
+        "q": "Why stagger gas defrosts?",
+        "a": "The running circuits supply the heat, so only a fraction can defrost at once."
+      }
+    ]
+  },
+  {
+    "id": "t8-rack-service",
+    "tier": 8,
+    "title": "Rack troubleshooting",
+    "summary": "Read the whole store first, then narrow down: one case, one circuit, one suction group or the whole rack.",
+    "minutes": 9,
+    "tags": [
+      "rack",
+      "diagnostics"
+    ],
+    "why": "On a rack, the fastest techs are the ones who work out how wide the problem is before they pick up a tool. The scope of the complaint tells you which half of the system to ignore.",
+    "objectives": [
+      "Use the scope of a temperature problem to decide where to start",
+      "Diagnose high suction, low liquid level and high head pressure on a rack",
+      "Respond correctly to a compressor tripped on oil",
+      "Apply leak rate, record keeping and lockout practices on large charges"
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "How wide is the problem?",
+        "body": "Start at the controller's overview screen and ask one question: **how many loads are warm?**\n\n**One case** in a lineup: look at that case's fans, coil, expansion valve and how it is stocked. **One whole circuit**: look at that circuit's solenoid, suction regulator, defrost and controller. **Every circuit on a suction group**: look at the rack's compressors and suction. **Both groups**: look at what they share, such as the condenser, charge, power or the controller."
+      },
+      {
+        "type": "match",
+        "prompt": "Match what is warm to where you look first.",
+        "pairs": [
+          [
+            "One case in a lineup",
+            "That case's fans, coil and valve"
+          ],
+          [
+            "One whole circuit",
+            "Circuit valves and defrost"
+          ],
+          [
+            "One whole suction group",
+            "That group's compressors"
+          ],
+          [
+            "Every load in the store",
+            "Condenser, charge or power"
+          ]
+        ],
+        "explain": "Find what the warm loads have in common and nothing else does. That is where the fault is."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Every low temp circuit is 8 to 10°F warm. Low temp suction is well above setpoint and the controller shows all low temp compressors on. Medium temp is fine. What do you check first?",
+        "choices": [
+          "Expansion valves at each freezer case",
+          "Whether each low temp compressor is really running and pumping",
+          "The condenser fan motors",
+          "The defrost schedule of one circuit"
+        ],
+        "answer": 1,
+        "explain": "A whole group warm with high suction means the compressors are not removing the vapor. The controller's output being on does not prove the compressor is running. Check amps, proofs, tripped safeties and overloads at each one."
+      },
+      {
+        "type": "concept",
+        "title": "High suction, everything running",
+        "body": "If the compressors truly are all running and suction is still high, either the **load is too big** or the **compressors are not pumping** what they should.\n\nLoad: too many circuits pulling down after defrost, doors open or product loaded warm, a defrost gas valve leaking hot gas into the suction, or expansion valves overfeeding. Pumping: broken valves or a failed unloader in one compressor, or a separator float bypassing discharge gas. A compressor with low amps and a cool discharge line compared with its neighbors is not doing its share."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Four identical compressors run at the same pressures. Three draw about 24 A with hot discharge lines. The fourth draws 15 A and its discharge line is much cooler. What does that suggest?",
+        "choices": [
+          "The fourth compressor is the most efficient",
+          "The fourth compressor has low voltage",
+          "The fourth compressor is not pumping properly",
+          "The other three are overloaded"
+        ],
+        "answer": 2,
+        "explain": "Same pressures, less current and a cooler discharge mean less gas is being compressed. Suspect valves, an unloader stuck unloaded or internal damage, and test it before condemning it."
+      },
+      {
+        "type": "concept",
+        "title": "Low liquid and flash gas",
+        "body": "When the charge runs low, the receiver level drops and vapor starts entering the liquid header. The **cases farthest from the rack**, or highest above it, suffer first. Their liquid has the most pressure drop on the way, so it flashes first.\n\nSigns: a bubbling liquid line sight glass, hissing expansion valves, high superheat and warm product at the far end of the store while circuits near the rack look fine. A restricted main liquid drier produces similar signs, with a temperature drop across the drier."
+      },
+      {
+        "type": "mcq",
+        "prompt": "The two circuits at the far end of the store run warm with high superheat every afternoon. The rack sight glass is bubbling and receiver level is at 12%. What is the correct action?",
+        "choices": [
+          "Open the far circuits' expansion valves several turns",
+          "Lower the suction setpoint",
+          "Add refrigerant and close the call",
+          "Leak check, repair, then bring the charge back to the correct level"
+        ],
+        "answer": 3,
+        "explain": "The system is short of liquid and the far circuits show it first. Charge was lost somewhere. Find and repair the leak, then charge and record the amount. Adjusting valves around a low charge creates floodback later."
+      },
+      {
+        "type": "concept",
+        "title": "High head pressure",
+        "body": "High head on a rack has the same causes as on any system, plus a few of its own. Check the **condenser** first: dirty coil, failed fan motor or fan staged off by a bad output or sensor.\n\nThen the rack-specific items: a **split condenser** valve still in winter mode on a hot day, a **heat reclaim** valve or control holding pressure up, a head pressure regulating valve set wrong, **non-condensables** after service, or an overcharge added during winter when the condenser was flooded."
+      },
+      {
+        "type": "mcq",
+        "prompt": "On the first 90°F day of the year the rack trips on high pressure. All condenser fans run, but one half of the condenser is close to outdoor temperature while the other half is very hot. What is likely?",
+        "choices": [
+          "The split condenser valve has that half shut off",
+          "The system is undercharged",
+          "The oil separator is flooded",
+          "The suction setpoint is too high"
+        ],
+        "answer": 0,
+        "explain": "A half that is not rejecting heat is not getting gas. A split valve stuck in its winter position, or a control that never switched back, leaves the rack with half a condenser on a hot day."
+      },
+      {
+        "type": "mcq",
+        "prompt": "You arrive to find one compressor locked out on oil. What should you do before resetting it?",
+        "choices": [
+          "Reset it several times to see if it holds",
+          "Check reservoir and crankcase levels, the oil feed and signs of floodback",
+          "Bypass the oil control until the store closes",
+          "Add oil until the glass is full"
+        ],
+        "answer": 1,
+        "explain": "An oil trip is the control doing its job. Find out whether there is oil in the reservoir, whether the regulator and filter are passing it, and whether the oil is foaming with liquid refrigerant. Repeated resets or a bypass can destroy the compressor."
+      },
+      {
+        "type": "concept",
+        "title": "Large charges, extra care",
+        "body": "Federal rules set a **leak rate** limit for commercial refrigeration above a charge threshold: 20% a year in the EPA rules. Exceeding it triggers repair deadlines, verification tests and **records** of every pound added. Thresholds and covered refrigerants have changed over time, and some states are stricter, so check the current rule.\n\nIn practice: log every addition, **isolate** only the section you are working on, never trap liquid between two closed valves without relief, and **lock out and tag** a compressor before opening its electrical box."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A rack has a full charge of 2,000 lb. Over the last 12 months, 500 lb was added. What is its leak rate for that period?",
+        "answer": 25,
+        "tolerance": 0.5,
+        "unit": "%",
+        "explain": "500 ÷ 2,000 = 0.25, or 25% over the 12 months. That is above a 20% limit, so repair and follow-up testing requirements apply."
+      },
+      {
+        "type": "concept",
+        "title": "Let the controller tell you",
+        "body": "The rack controller keeps **logs and graphs** of pressures, case temperatures, defrosts, alarms and compressor run status. Look back a day or a week before deciding anything.\n\nA graph shows whether a problem is constant, tied to defrost times, tied to afternoon heat or started at one moment. The **alarm history** shows what happened first. A high suction alarm that follows a compressor proof failure by two minutes has already told you the cause.",
+        "tip": "Look at the graph for a circuit that is working well first. It shows you what normal looks like in this store."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A freezer circuit's temperature graph shows a sharp rise four times a day at the same clock times. Each lasts about 25 minutes and the temperature recovers within the hour. What are you looking at?",
+        "choices": [
+          "A compressor short-cycling",
+          "A refrigerant leak",
+          "Normal scheduled defrosts",
+          "A failing case fan"
+        ],
+        "answer": 2,
+        "explain": "Regular spikes at fixed times that recover promptly are defrost cycles. A problem would look like a slow recovery, spikes getting taller over the week, or a spike at an unscheduled time."
+      }
+    ],
+    "flashcards": [
+      {
+        "q": "First question on a rack temperature call",
+        "a": "How many loads are warm: one case, one circuit, one group or all?"
+      },
+      {
+        "q": "Whole suction group warm with high suction: first check",
+        "a": "Are all compressors in that group really running and pumping?"
+      },
+      {
+        "q": "Which cases starve first on a low charge?",
+        "a": "The ones farthest from or highest above the rack."
+      },
+      {
+        "q": "Half the condenser cool on a hot day suggests…",
+        "a": "Split condenser valve stuck in the winter position."
+      },
+      {
+        "q": "Compressor locked out on oil: do what before reset?",
+        "a": "Check oil level, oil feed and floodback. Do not keep resetting."
+      },
+      {
+        "q": "Leak rate, simple method",
+        "a": "Pounds added in 12 months ÷ full charge × 100."
+      }
+    ]
+  },
+  {
+    "id": "t8-walkin-cooler",
+    "tier": 8,
+    "title": "Walk-in cooler deep dive",
+    "summary": "How a walk-in cooler box, evaporator, controls and drain are built, and the service calls each one produces.",
+    "minutes": 9,
+    "tags": [
+      "walk-ins",
+      "commercial-refrigeration"
+    ],
+    "why": "Walk-in coolers are everyday work in restaurants, stores and schools. Many warm-box calls are caused by the box, the door or the airflow, not the refrigeration circuit.",
+    "objectives": [
+      "Describe how a walk-in box and door are built and where they leak heat",
+      "Explain how a cooler evaporator defrosts with continuous fans and a 10°F TD",
+      "Set and check a pump-down low pressure control",
+      "Diagnose iced coils, short-cycling and warm boxes"
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "The box",
+        "body": "A walk-in is built from **insulated panels**, usually foam between metal skins, pulled together with **cam-locks** turned by a hex wrench through holes in the panel face. Joints are sealed so moist air cannot get in.\n\nThe **door** is the weak point. It has a **gasket** around the edge, a **sweep** along the bottom, a **closer** to pull it shut, and on some doors a **heater wire** in the frame to stop sweating and sticking. A cooler box typically runs **35 to 38°F**."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A kitchen props the cooler door open during every delivery and the door closer is broken. What is the most direct effect on the system?",
+        "choices": [
+          "The condenser gets dirty faster",
+          "Refrigerant charge is lost",
+          "Warm, moist air enters, adding load and frost on the coil",
+          "The compressor oil breaks down"
+        ],
+        "answer": 2,
+        "explain": "Infiltration is heat and moisture. The moisture freezes on a coil that runs below 32°F, and the heat lengthens run time, leaving less off-cycle time to melt the frost."
+      },
+      {
+        "type": "concept",
+        "title": "Where the condensing unit lives",
+        "body": "A **remote** system puts the condensing unit outdoors or on the roof and pipes it to the evaporator in the box. Heat and noise go outside, but there is field piping to install and maintain.\n\nA **self-contained** unit mounts through the ceiling (**top-mount**) or a wall (**side-mount**) as one factory-charged package. It is quick to install, but it rejects its heat into the room around the box. In a hot kitchen or a tight ceiling space, that heat comes straight back into the condenser."
+      },
+      {
+        "type": "concept",
+        "title": "The evaporator",
+        "body": "A cooler coil is sized for a **TD of about 10°F**: the refrigerant boils about 10°F colder than the box air. That keeps humidity up so food does not dry out.\n\nA 37°F box means a coil near 27°F, so it frosts while it runs. The **fans run continuously**. When the thermostat is satisfied and refrigeration stops, the fans keep pushing above-freezing box air through the coil and melt the frost. This is **off-cycle, or air, defrost**. Some coolers add a timer to force a longer off period."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A walk-in cooler holds 37°F and its evaporator has a 10°F TD. What saturated evaporator temperature do you expect?",
+        "answer": 27,
+        "tolerance": 1,
+        "unit": "°F",
+        "explain": "37 − 10 = 27°F. Convert your suction pressure at the coil to saturation temperature and compare. Much lower than that suggests low airflow, a frosted coil or a starved coil."
+      },
+      {
+        "type": "tf",
+        "prompt": "In a typical walk-in cooler, the evaporator fans should shut off whenever the compressor shuts off.",
+        "answer": false,
+        "explain": "Cooler fans run continuously. The off-cycle airflow is what defrosts the coil, and it keeps box temperature even. Fans that cycle off with the compressor leave frost on the coil."
+      },
+      {
+        "type": "concept",
+        "title": "Controls and pump-down",
+        "body": "The common setup is a **thermostat** in the box switching a **liquid line solenoid**. When the box is satisfied, the solenoid closes, the compressor pumps the low side down, and the **low pressure control** (LPC) stops it at its **cut-out**. On a call for cooling, the solenoid opens, pressure rises to the **cut-in** and the compressor starts.\n\nOn many controls you set the cut-in and a **differential**; cut-out is cut-in minus differential. Keep the cut-out above 0 psig, and the cut-in low enough to start in the coldest weather the unit sees. Many newer boxes use an **electronic controller** to do all of this."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A low pressure control is set for a 35 psig cut-in and a 25 psi differential. At what pressure does the compressor cut out?",
+        "answer": 10,
+        "tolerance": 0,
+        "unit": "psig",
+        "explain": "35 − 25 = 10 psig. Verify with gauges rather than trusting the scale on the control. The pointer on a mechanical control can be several psi off."
+      },
+      {
+        "type": "mcq",
+        "prompt": "The box is at temperature and the thermostat is satisfied, but the condensing unit starts for a few seconds every couple of minutes. What is the likely cause?",
+        "choices": [
+          "The evaporator fans are running",
+          "The condenser is dirty",
+          "The box thermostat is set too cold",
+          "The solenoid or compressor valves leak, letting low side pressure creep up to cut-in"
+        ],
+        "answer": 3,
+        "explain": "After pump-down the low side should stay down. If the liquid solenoid seeps or the compressor's discharge valves leak back, pressure climbs to cut-in, the compressor pumps down again and repeats. A differential set too narrow makes it worse."
+      },
+      {
+        "type": "concept",
+        "title": "The drain line",
+        "body": "Defrost water leaves through the drain pan and a **drain line**. Pitch the line so it empties itself: at least 1/4 in. per foot is a common minimum; follow the manufacturer.\n\nPut the **trap outside the box**. A trap stops warm, moist air from being drawn up the drain into the coil, and outside the box it is in a warm space. Each evaporator gets its own trap, and the line ends at an open drain with an air gap. A slimy or blocked line overflows the pan onto the floor and product."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A cooler coil is a solid block of ice on the side nearest the door. Charge and superheat check out once it is cleared. What do you look at next?",
+        "choices": [
+          "Door gasket, sweep, closer and how long the door stands open",
+          "The compressor contactor",
+          "The condenser fan motor",
+          "The liquid line sight glass"
+        ],
+        "answer": 0,
+        "explain": "Heavy frost on the door side with a healthy circuit points to moist air getting in. Fix the door hardware and habits, and check that a fan is not out and product is not blocking the airflow."
+      },
+      {
+        "type": "concept",
+        "title": "Common calls",
+        "body": "**Warm after loading**: a pallet of warm product is more load than the box was sized to pull down quickly. Check that the system is running normally before blaming it.\n\n**Dirty or hot condenser**: grease-coated coils, or a unit in a hot ceiling space, mean high head, low capacity and trips. **Evaporator fan failure**: less air, a colder coil, frost and a warm box. **Short-cycling on the LPC** while calling for cooling: low charge, an iced coil or a restriction is pulling suction down to cut-out.",
+        "tip": "Ask when the last delivery was before you gauge up. It saves you from chasing a system that is working correctly."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A top-mount cooler in a restaurant trips on high pressure every afternoon. The condenser is clean. The unit sits above the box under a low ceiling and it is over 105°F up there. What is the real problem?",
+        "choices": [
+          "The box thermostat is failing",
+          "The unit is recirculating its own heat in a hot, unventilated space",
+          "The evaporator TD is too small",
+          "The drain line is not trapped"
+        ],
+        "answer": 1,
+        "explain": "A self-contained unit rejects heat into the space around it. With nowhere for that heat to go, condenser entering air climbs and so does head pressure. The fix is ventilation or relocating the heat, not a refrigeration repair."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each symptom to its most likely cause.",
+        "pairs": [
+          [
+            "Ice on the coil nearest the door",
+            "Door air leaks"
+          ],
+          [
+            "Starts every few minutes when satisfied",
+            "Pump-down not holding"
+          ],
+          [
+            "Water on the box floor",
+            "Blocked drain line"
+          ],
+          [
+            "High head on a clean condenser",
+            "Hot air around the unit"
+          ],
+          [
+            "Frosted coil, low suction, warm box",
+            "Evaporator fan out"
+          ]
+        ],
+        "explain": "Each walk-in symptom has a usual suspect. Check it first, then confirm with measurements."
+      }
+    ],
+    "flashcards": [
+      {
+        "q": "Typical walk-in cooler box temperature",
+        "a": "About 35 to 38°F."
+      },
+      {
+        "q": "Typical walk-in cooler evaporator TD",
+        "a": "About 10°F, to keep humidity up."
+      },
+      {
+        "q": "How does a cooler coil defrost?",
+        "a": "Off-cycle: refrigeration stops, fans keep running, box air melts the frost."
+      },
+      {
+        "q": "LPC cut-out from cut-in and differential",
+        "a": "Cut-out = cut-in minus differential."
+      },
+      {
+        "q": "Where does a cooler drain trap go?",
+        "a": "Outside the box, with the line pitched to drain."
+      },
+      {
+        "q": "Compressor bumps on every few minutes with box satisfied",
+        "a": "Leaking solenoid or compressor valves: pump-down is not holding."
+      }
+    ]
+  },
+  {
+    "id": "t8-walkin-freezer",
+    "tier": 8,
+    "title": "Walk-in freezer deep dive",
+    "summary": "What changes when the box goes below zero: floors, door heaters, forced defrost, heated drains and a harder life for the compressor.",
+    "minutes": 9,
+    "tags": [
+      "walk-ins",
+      "defrost"
+    ],
+    "why": "In a freezer, every bit of moisture turns to ice and every defrost fault shows up as a warm box within hours. Most freezer calls come down to water, heat and timing.",
+    "objectives": [
+      "Explain frost heave and how freezer floors are protected",
+      "Describe the purpose of door, threshold and pressure relief port heaters",
+      "Sequence an electric defrost with termination, drip time and fan delay",
+      "Diagnose common freezer calls from ice patterns and defrost behavior"
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "A colder box",
+        "body": "A walk-in freezer typically holds **−10 to 0°F**. The panels are **thicker** than a cooler's, and the **floor must be insulated**.\n\nWithout insulation, cold soaks into the ground. Moisture in the soil freezes and expands, and over months it lifts and cracks the slab. This is **frost heave**. Small boxes use insulated floor panels. Large freezers built on a slab add insulation under it, and often **under-floor heat or vent pipes** to keep the ground above freezing."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Two years after installation, a freezer's concrete floor has humped up in the middle and the door no longer seals. What is the likely cause?",
+        "choices": [
+          "The evaporator is oversized",
+          "The defrost schedule is too frequent",
+          "Frost heave from frozen ground under the slab",
+          "The condensing unit is vibrating"
+        ],
+        "answer": 2,
+        "explain": "Ground under an unprotected or failed freezer floor freezes and expands. Check whether the floor was insulated and whether the under-floor heat or vent system still works. It is a construction problem, not a refrigeration one."
+      },
+      {
+        "type": "concept",
+        "title": "Heaters around the door",
+        "body": "Any warm surface that meets freezer air will ice. So the **door frame** and **threshold** carry heater wire to keep the gasket from freezing to the frame.\n\nWhen the door closes, the warm air that came in cools and shrinks, pulling a partial vacuum. A **heated pressure relief port** in the wall lets air in to equalize. Even with a working port, the door can be hard to pull for a few seconds right after closing. If the port's heater fails and it ices shut, the door gets very hard to open and panels can be stressed."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Staff complain the freezer door is nearly impossible to open for a minute after someone closes it. What should you check?",
+        "choices": [
+          "The pressure relief port and its heater",
+          "The evaporator fan delay",
+          "The liquid line solenoid",
+          "The compressor crankcase heater"
+        ],
+        "answer": 0,
+        "explain": "Cooling air contracts and pulls the door shut. The relief port is there to let air in. If it is iced over because its heater failed, the vacuum has nowhere to equalize."
+      },
+      {
+        "type": "concept",
+        "title": "Forced defrost",
+        "body": "Box air is far below freezing, so the coil needs added heat: **electric** heaters in most walk-ins, **hot gas** in some.\n\nThe controller stops refrigeration and the fans, then turns on the heaters. A **termination** sensor ends defrost when the coil is clear, often set around 50 to 60°F, with a **fail-safe time** as backup. **Drip time** lets water leave the coil and pan. Refrigeration then restarts with the fans still off. The **fan delay** holds them until the coil is cold again, often around 20 to 30°F. Follow the manufacturer's settings."
+      },
+      {
+        "type": "order",
+        "prompt": "Put an electric defrost in a walk-in freezer in order.",
+        "items": [
+          "Refrigeration and evaporator fans stop",
+          "Defrost heaters turn on and melt the frost",
+          "Termination sensor ends the heat",
+          "Drip time lets water drain away",
+          "Refrigeration restarts with fans still off",
+          "Fan delay ends and the fans restart"
+        ],
+        "explain": "Heat with no airflow, stop on coil temperature, drain, then refreeze what is left on the fins before the fans can blow warm air and water into the box."
+      },
+      {
+        "type": "concept",
+        "title": "Getting the water out",
+        "body": "Defrost water has to cross a below-zero box without freezing. The drain line inside a freezer carries a **drain line heater**, is **insulated**, is kept as short as possible and is **pitched steeply** so nothing sits in it.\n\nThe **trap goes outside the box** in a space above freezing. A trap inside the freezer is a plug of ice waiting to happen. The drain pan has its own heater on most electric defrost coils."
+      },
+      {
+        "type": "tf",
+        "prompt": "In a walk-in freezer, the drain trap should be installed inside the box, close to the evaporator.",
+        "answer": false,
+        "explain": "Standing water in a trap freezes solid at freezer temperature. The trap belongs outside the box, and the heated, insulated line inside must drain completely."
+      },
+      {
+        "type": "concept",
+        "title": "Hard duty for the compressor",
+        "body": "A −10°F box with a 10°F TD means a −20°F evaporator. Suction pressure is low while head pressure is the same as any other system, so the **compression ratio is high**. High ratio means high **discharge temperature**, which breaks down oil.\n\nSo return gas temperature matters. Superheat must be high enough to keep liquid out of the compressor, but not so high that discharge temperature climbs. Some low temp compressors add **liquid injection** or a **demand cooling** system that sprays a little liquid to cool the compressor when discharge temperature rises."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A freezer system runs at 15 psig suction and 235 psig discharge. What is the compression ratio? Use 14.7 psi for atmospheric pressure.",
+        "answer": 8.4,
+        "tolerance": 0.2,
+        "unit": ":1",
+        "explain": "Use absolute pressures: (235 + 14.7) ÷ (15 + 14.7) = 249.7 ÷ 29.7 ≈ 8.4 to 1. A cooler on the same refrigerant runs at roughly half that, which is why freezer compressors run hotter."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What is the purpose of liquid injection or demand cooling on a low temp compressor?",
+        "choices": [
+          "To raise suction pressure",
+          "To add capacity on hot days",
+          "To return oil from the evaporator",
+          "To hold discharge temperature down"
+        ],
+        "answer": 3,
+        "explain": "At high compression ratios the discharge gas can get hot enough to damage oil and valves. A metered amount of liquid absorbs heat as it evaporates and keeps the compressor within its temperature limit."
+      },
+      {
+        "type": "concept",
+        "title": "Common freezer calls",
+        "body": "**Ice on the ceiling and floor near the door**: moist air is getting in past a bad gasket, a failed frame heater or a door left open. **Ice growing from the drain pan**: the drain line or its heater has failed. **Coil iced solid**: an open defrost heater, a bad timer or controller, or a termination sensor ending defrost too early.\n\n**Fans never restart**: the fan delay control has failed. **Warm box after a very long defrost**: termination failed, so the heaters ran until the fail-safe time and put far more heat into the box than needed.",
+        "tip": "Clamp an ammeter on the heater circuit during a defrost. Low amps compared with the nameplate tells you an element is open without pulling the coil apart."
+      },
+      {
+        "type": "mcq",
+        "prompt": "After defrost, the compressor runs and the coil gets very cold, but the fans stay off and the box warms up. What do you check first?",
+        "choices": [
+          "The defrost heaters",
+          "The fan delay control and its sensor",
+          "The drain line heater",
+          "The door gasket"
+        ],
+        "answer": 1,
+        "explain": "The fan delay is what brings the fans back once the coil is cold. If the coil is clearly below the delay setting and the fans are still off, the delay thermostat or sensor has failed, or the fan circuit itself is open."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A freezer is 15°F warm every morning at 7. The log shows the 6 a.m. defrost running the full 45 minute fail-safe every time, and there is fog and frost on the ceiling by the coil. What is wrong?",
+        "choices": [
+          "The compressor is undersized",
+          "Defrost termination is not working, so it ends on time instead of temperature",
+          "The defrost heaters are open",
+          "The fan delay is set too cold"
+        ],
+        "answer": 1,
+        "explain": "A clear coil should terminate on temperature well before the fail-safe. Running to the time limit cooks the coil, steams moisture onto the ceiling and dumps extra heat into the box. Check the termination sensor or thermostat, its wiring and its location."
+      }
+    ],
+    "flashcards": [
+      {
+        "q": "Typical walk-in freezer box temperature",
+        "a": "About −10 to 0°F."
+      },
+      {
+        "q": "What is frost heave?",
+        "a": "Ground under an unprotected freezer floor freezes, expands and lifts the slab."
+      },
+      {
+        "q": "What does the heated pressure relief port do?",
+        "a": "Lets air in to relieve the vacuum made when warm air cools after the door closes."
+      },
+      {
+        "q": "Electric defrost order",
+        "a": "Fans and cooling off, heat on, terminate, drip, cooling on, fan delay, fans on."
+      },
+      {
+        "q": "Why does fan delay exist?",
+        "a": "So fans do not blow warm air and water droplets into the box after defrost."
+      },
+      {
+        "q": "Defrost always runs to fail-safe time means…",
+        "a": "Temperature termination is not working, or heaters are too weak to clear the coil."
+      }
+    ]
+  }
+]

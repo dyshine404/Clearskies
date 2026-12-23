@@ -1,0 +1,229 @@
+[
+  {
+    "id": "t3-charging",
+    "tier": 3,
+    "title": "Charging a system",
+    "summary": "Pick the right charging method for the metering device and hit the target with numbers, not guesses.",
+    "minutes": 8,
+    "tags": ["charging", "superheat-subcool"],
+    "why": "A wrong charge costs capacity, raises the power bill and can kill a compressor. Charging by feel or by 'beer can cold' is how callbacks happen.",
+    "objectives": [
+      "After this lesson you can choose between weigh-in, total superheat and subcooling methods.",
+      "After this lesson you can work out a line-set charge adjustment.",
+      "After this lesson you can decide whether to add or remove refrigerant from your readings.",
+      "After this lesson you can explain why blends leave the cylinder as liquid."
+    ],
+    "cards": [
+      { "type": "concept", "title": "Fix the air side first", "body": "Charge readings only mean something when the rest of the system is right. Before you connect a cylinder, confirm a clean filter, clean coils, the correct blower speed and a running outdoor fan.\n\nThen let the system run about **10 to 15 minutes** so pressures and temperatures settle before you judge anything.", "tip": "If airflow is wrong, every charging chart will lie to you." },
+      { "type": "tf", "prompt": "A low suction pressure reading by itself proves the system is low on refrigerant.", "answer": false, "explain": "Low suction can also come from low indoor airflow, a restriction or a failed metering device. Confirm airflow and look at superheat and subcooling together before adding charge." },
+      { "type": "concept", "title": "Weighing in the charge", "body": "On a new install or after a major repair, **weighing in** is the most accurate method. Evacuate, then add the data plate charge with a scale.\n\nThe factory charge in a split system covers the outdoor unit, a matched indoor coil and a set length of line, often **15 ft**. For a longer line set, add the manufacturer's ounces per foot for your liquid line size. For a shorter one, the instructions may tell you to remove some.", "tip": "The ounces-per-foot figure changes with liquid line size and refrigerant. Read the install manual; do not carry one number in your head." },
+      { "type": "numeric", "prompt": "A condenser's factory charge covers 15 ft of line set. Your line set is 40 ft, and the manual calls for 0.6 oz per extra foot of liquid line. How many ounces do you add?", "answer": 15, "tolerance": 0.2, "unit": "oz", "explain": "Extra length is 40 − 15 = 25 ft. 25 ft × 0.6 oz/ft = 15 oz." },
+      { "type": "concept", "title": "Fixed orifice: total superheat method", "body": "A piston or capillary tube cannot adjust itself, so the right superheat changes with the load. Measure **indoor wet bulb** (return air) and **outdoor dry bulb**, then read the **target superheat** from the manufacturer's chart.\n\nMeasure actual superheat at the suction line near the outdoor unit. That is **total superheat**. Higher indoor wet bulb raises the target. Higher outdoor temperature lowers it." },
+      { "type": "concept", "title": "Reading the result on a fixed orifice", "body": "Actual superheat **above** target means the evaporator is starved: add refrigerant. Actual superheat **below** target means too much liquid is reaching the coil: recover some.\n\nAdd in small amounts and wait several minutes between changes. If the chart shows a target under about 5°F, or no value at all, conditions are outside the method's range." },
+      { "type": "numeric", "prompt": "A piston system on R-410A has a suction saturation temperature of 40°F at the outdoor unit. The suction line there measures 58°F. What is the total superheat?", "answer": 18, "tolerance": 0.5, "unit": "°F", "explain": "Superheat = line temperature − saturation temperature = 58 − 40 = 18°F." },
+      { "type": "mcq", "prompt": "That same piston system has a chart target of 10°F superheat and you measured 18°F. Airflow and coils are confirmed good. What do you do?", "choices": ["Add refrigerant in small steps and recheck", "Recover refrigerant in small steps and recheck", "Leave it; anything under 20°F is fine", "Raise the blower speed to lower superheat"], "answer": 0, "explain": "Superheat above target on a fixed orifice means the coil is underfed. Adding charge feeds more liquid to the evaporator and brings superheat down toward target." },
+      { "type": "concept", "title": "TXV: subcooling method", "body": "A TXV holds superheat roughly steady, so superheat tells you little about charge. Charge a TXV system by **subcooling**, measured at the liquid line near the outdoor unit.\n\nThe target is on the data plate or in the manual, commonly somewhere around **8 to 12°F**. Subcooling **below** target: add refrigerant. Subcooling **above** target: recover some.", "tip": "Still check superheat on a TXV system. It tells you whether the valve is doing its job, even though it does not set the charge." },
+      { "type": "numeric", "prompt": "A TXV system has a liquid saturation (condensing) temperature of 105°F. The liquid line measures 99°F. What is the subcooling?", "answer": 6, "tolerance": 0.5, "unit": "°F", "explain": "Subcooling = saturation temperature − liquid line temperature = 105 − 99 = 6°F." },
+      { "type": "mcq", "prompt": "The data plate on that TXV system lists 10°F subcooling. You measured 6°F with good airflow. What does the system need?", "choices": ["Refrigerant recovered", "Refrigerant added", "A larger TXV", "Nothing; superheat sets the charge on a TXV"], "answer": 1, "explain": "Subcooling below target means not enough liquid is stacked in the condenser. Add refrigerant in small steps until subcooling reaches the listed value." },
+      { "type": "concept", "title": "Blends leave the cylinder as liquid", "body": "Blends such as **R-410A, R-407C and R-454B** are mixtures. If you draw vapor from the cylinder, the components can come out in the wrong proportions. This is **fractionation**. Always take them out as **liquid**.\n\nOn a running system, meter that liquid slowly into the suction side so it flashes to vapor before it reaches the compressor.", "tip": "Check the cylinder. Some have a dip tube and deliver liquid upright; others must be turned upside down." },
+      { "type": "concept", "title": "Cold weather charging", "body": "Superheat and subcooling charts are built for a cooling load. In low outdoor temperatures, many charts stop somewhere around **55 to 65°F**, and readings below that are not trustworthy.\n\nIn cold weather, **weigh in** the charge or use the manufacturer's stated cold-weather procedure. Do not invent one by blocking the condenser unless the manufacturer tells you to." },
+      { "type": "match", "prompt": "Match each situation to the charging method.", "pairs": [["New install, long line set", "Weigh in plus line-set adjustment"], ["Piston system, warm day", "Total superheat chart"], ["TXV system, warm day", "Subcooling to data plate target"], ["45°F outdoors, cooling charge", "Weigh in or manufacturer's method"]], "explain": "The metering device and the conditions pick the method: weigh-in for new or cold-weather work, total superheat for fixed orifice, subcooling for TXV." }
+    ],
+    "flashcards": [
+      { "q": "Charging method for a fixed-orifice system?", "a": "Total superheat, with the target from indoor wet bulb and outdoor dry bulb." },
+      { "q": "Charging method for a TXV system?", "a": "Subcooling, to the target on the data plate." },
+      { "q": "Fixed orifice, superheat above target. Add or remove?", "a": "Add refrigerant (after confirming airflow)." },
+      { "q": "TXV, subcooling above target. Add or remove?", "a": "Recover refrigerant." },
+      { "q": "Why charge blends as liquid?", "a": "Drawing vapor can fractionate the blend and change its composition." },
+      { "q": "Most accurate charging method on a new install?", "a": "Weigh in the data plate charge plus the line-set adjustment." }
+    ]
+  },
+  {
+    "id": "t3-evacuation",
+    "tier": 3,
+    "title": "Recovery and evacuation",
+    "summary": "Get refrigerant out legally, then get air and moisture out completely before you charge.",
+    "minutes": 8,
+    "tags": ["evacuation", "tools"],
+    "why": "Moisture and air left in a system turn into acid, sludge, high head pressure and early compressor failure. A proper vacuum is cheap insurance on every opened system.",
+    "objectives": [
+      "After this lesson you can explain what evacuation removes and why it matters.",
+      "After this lesson you can set up for a fast, deep vacuum and measure it correctly.",
+      "After this lesson you can read a decay test and tell a leak from moisture."
+    ],
+    "cards": [
+      { "type": "concept", "title": "Recover before you open", "body": "Before you cut, unbraze or unscrew anything on the sealed system, **recover** the refrigerant into a recovery cylinder with a recovery machine. Venting is illegal and wastes the customer's refrigerant.\n\nUse a cylinder rated for the refrigerant, never fill it past **80%** of its capacity, and weigh it as you go." },
+      { "type": "concept", "title": "What a vacuum removes", "body": "Evacuation removes two things: **non-condensables** (air and nitrogen) and **moisture**.\n\nAir takes up condenser space and drives head pressure up. Moisture reacts with refrigerant and oil to form acids, and can freeze at the metering device. Pulling a deep vacuum lowers the pressure so far that liquid water **boils** at room temperature and leaves as vapor." },
+      { "type": "mcq", "prompt": "Why does a deep vacuum remove liquid water from inside a system?", "choices": ["The pump sucks the liquid out through the hoses", "Low pressure lowers water's boiling point so it turns to vapor", "The vacuum freezes the water so it cannot cause harm", "Vacuum pump oil absorbs the water inside the piping"], "answer": 1, "explain": "At very low pressure, water boils at ordinary temperatures. The pump then removes it as vapor. A pump cannot move liquid water out of the piping." },
+      { "type": "concept", "title": "The target: 500 microns or lower", "body": "Gauge sets cannot read a deep vacuum. Use a **micron gauge**. Atmospheric pressure is about 760,000 microns. The common target is **500 microns or lower**, and some manufacturers ask for less.\n\nReaching the number is only half the job. The system must also **hold** it, which the decay test proves.", "visual": "micron" },
+      { "type": "tf", "prompt": "A compound gauge reading 30 in. Hg is good enough proof that a system is dry.", "answer": false, "explain": "An analog compound gauge cannot tell 500 microns from 5,000 microns or more. Only a micron gauge can show that the system is deep enough to be dry." },
+      { "type": "concept", "title": "Set up for speed", "body": "Restrictions slow a vacuum far more than pump size does. Remove the **Schrader cores** with a core removal tool, and use **short, large-diameter vacuum hoses** connected straight to the pump, not through a manifold.\n\nStart with **fresh vacuum pump oil**. Oil loaded with moisture cannot pull deep. Change it when it looks cloudy or milky, and while it is still warm.", "tip": "A small pump with big hoses and cores out will usually beat a big pump pulling through 1/4 in. hoses and cores." },
+      { "type": "concept", "title": "Measure at the system, not the pump", "body": "Pressure is lowest at the pump and highest at the far end of the system. Put the micron gauge **on the system**, as far from the pump as practical, such as on a core tool side port at the other service valve.\n\nA gauge mounted at the pump tells you how good the pump is, not how dry the system is." },
+      { "type": "mcq", "prompt": "Where should the micron gauge go for a reading you can trust?", "choices": ["On the vacuum pump inlet", "In the middle of the vacuum hose", "On the system, away from the pump", "On the recovery cylinder"], "answer": 2, "explain": "The reading at the pump is always lower than the pressure deep in the system. Measuring at the system, away from the pump, shows the real condition of the piping and coils." },
+      { "type": "concept", "title": "The decay (standing) test", "body": "At target, **valve off the pump** so the gauge sees only the system, then watch for several minutes.\n\nA small rise that **levels off** means the system is tight and dry enough. A rise that levels off at a higher number points to **moisture** still boiling off: keep pulling. A rise that **keeps climbing** toward atmospheric pressure means a **leak**.", "tip": "Follow the equipment maker's pass limit. A common field standard is staying under 500 microns, or under 1,000 on some specifications, for about 10 minutes." },
+      { "type": "mcq", "prompt": "You isolate the pump at 400 microns. The reading climbs steadily and is still rising past 3,000 microns with no sign of stopping. What is the most likely cause?", "choices": ["A leak in the system or your connections", "Normal behavior for a dry system", "The micron gauge needs a new battery", "Too much oil in the vacuum pump"], "answer": 0, "explain": "A reading that keeps rising without leveling off means air is entering. Check your hose connections and core tools first, then the system. Moisture alone rises and then levels off." },
+      { "type": "concept", "title": "Nitrogen sweep and triple evacuation", "body": "On a wet or contaminated system, a single pull can take hours. A **triple evacuation** speeds it up: pull down to roughly 1,000 to 2,000 microns, **break the vacuum with dry nitrogen**, then repeat. On the final pull go to 500 microns or lower.\n\nThe dry nitrogen mixes with moisture vapor and carries it out on the next pull. A nitrogen **sweep** through the piping before you start does the same job early." },
+      { "type": "order", "prompt": "Put the steps of a repair on an opened system in order.", "items": ["Recover the refrigerant", "Make the repair", "Pressure test with dry nitrogen", "Evacuate to 500 microns or lower", "Pass the decay test", "Charge the system"], "explain": "Recover first, then repair. Prove the system is tight under nitrogen pressure before you spend time on a vacuum, prove the vacuum holds, and only then charge." },
+      { "type": "match", "prompt": "Match each item to what it does for your vacuum.", "pairs": [["Core removal tool", "Removes the biggest restriction"], ["Fresh pump oil", "Lets the pump reach deep vacuum"], ["Micron gauge", "Measures the vacuum accurately"], ["Dry nitrogen break", "Carries moisture out on the next pull"]], "explain": "Each one removes a different obstacle: restriction, pump performance, measurement and stubborn moisture." }
+    ],
+    "flashcards": [
+      { "q": "Common evacuation target?", "a": "500 microns or lower, then pass a decay test." },
+      { "q": "Decay test: reading keeps climbing without stopping?", "a": "A leak." },
+      { "q": "Decay test: reading rises, then levels off high?", "a": "Moisture still in the system. Keep evacuating." },
+      { "q": "Where does the micron gauge go?", "a": "On the system, as far from the pump as practical." },
+      { "q": "Two things evacuation removes?", "a": "Non-condensables (air, nitrogen) and moisture." },
+      { "q": "Biggest restriction in a vacuum setup?", "a": "Schrader cores and small hoses. Pull the cores and use large hoses." }
+    ]
+  },
+  {
+    "id": "t3-brazing",
+    "tier": 3,
+    "title": "Brazing and leak-free piping",
+    "summary": "Make joints that stay clean inside and tight outside, whether brazed, flared or pressed.",
+    "minutes": 8,
+    "tags": ["brazing", "tools"],
+    "why": "Every leak and every plugged filter drier you chase later started as a joint someone made. Clean, tight piping is the difference between an install and a callback.",
+    "objectives": [
+      "After this lesson you can explain why nitrogen flows through the pipe while you braze.",
+      "After this lesson you can choose the right filler metal for copper, brass and steel joints.",
+      "After this lesson you can pressure test and leak check your work."
+    ],
+    "cards": [
+      { "type": "concept", "title": "ACR tubing is sized by outside diameter", "body": "Refrigeration tubing (**ACR**) is named by its actual **outside diameter**: 3/8 in. ACR measures 3/8 in. across the outside.\n\nPlumbing copper is named by a **nominal** size that is 1/8 in. smaller than its real OD. So 1/2 in. nominal plumbing pipe is the same OD as 5/8 in. ACR. ACR tubing also arrives cleaned, dried and capped.", "tip": "Keep the caps on until you are ready to join. Open tubing collects moisture and dirt." },
+      { "type": "mcq", "prompt": "A supply house only has plumbing-style nominal sizes listed. Which nominal size has the same outside diameter as 7/8 in. ACR tubing?", "choices": ["5/8 in. nominal", "3/4 in. nominal", "7/8 in. nominal", "1 in. nominal"], "answer": 1, "explain": "Nominal plumbing sizes run 1/8 in. smaller than actual OD. 3/4 in. nominal has a 7/8 in. OD." },
+      { "type": "concept", "title": "Flow nitrogen while you braze", "body": "Hot copper reacts with oxygen and forms black **oxide scale** on the inside of the pipe. That scale later flakes off and plugs screens, filter driers and metering devices.\n\nThe cure is to **purge** the air out, then let dry nitrogen **trickle** through the pipe while you braze, at only a few cubic feet per hour. Leave an outlet open so pressure cannot build and blow out your filler.", "tip": "You want a whisper of flow you can barely feel on a wet finger, not a blast. Too much flow cools the joint and causes pinholes." },
+      { "type": "tf", "prompt": "Filling the pipe with nitrogen and capping both ends is just as good as flowing nitrogen while brazing.", "answer": false, "explain": "A sealed pipe builds pressure as it heats, which can push filler out of the joint and cause pinholes. You need a low, steady flow with an open outlet." },
+      { "type": "concept", "title": "Choosing filler metal", "body": "For **copper to copper**, phosphorus-copper rod such as **15% silver** is standard. The phosphorus acts as the flux, so no added flux is needed.\n\nFor **copper to brass**, phos-copper works but needs flux. For **copper to steel** or other iron-based metals, do not use phos-copper: it forms a brittle joint. Use a high-silver brazing alloy (often 45% or more) **with flux**, and clean off the flux residue afterward." },
+      { "type": "match", "prompt": "Match each joint to the filler it needs.", "pairs": [["Copper to copper", "Phos-copper, no flux needed"], ["Copper to brass", "Phos-copper with flux, or high silver"], ["Copper to steel", "High-silver alloy with flux"]], "explain": "Phosphorus self-fluxes on copper only. Brass needs flux, and steel needs a phosphorus-free high-silver alloy with flux." },
+      { "type": "concept", "title": "Heat control", "body": "Heat the **fitting and tube**, not the rod. Keep the torch moving and bring the whole joint up to temperature evenly. When the base metal is hot enough, the alloy melts on contact and is drawn into the joint by capillary action.\n\nProtect service valves, TXVs, reversing valves and driers with a **wet rag or heat-blocking paste**, and point the flame away from them. Overheating ruins seals and valve internals." },
+      { "type": "mcq", "prompt": "You are brazing a line set to a service valve. What protects the valve best?", "choices": ["Brazing as fast as possible with the largest tip", "Wrapping the valve body with a wet rag or heat paste", "Flowing nitrogen at high pressure to cool it", "Opening the valve fully before applying heat"], "answer": 1, "explain": "A wet rag or heat-blocking paste absorbs heat before it reaches the seals. Follow the manufacturer's instructions as well; some require the core removed or the valve in a set position." },
+      { "type": "concept", "title": "Pressure test, then leak check", "body": "After the joints cool, pressurize with **dry nitrogen** and let it stand. Do not go above the **test pressure on the equipment nameplate**. Watch the gauge for a drop, and remember that a temperature change will move the reading a little.\n\nFind leaks with **bubble solution** on every joint. An **electronic leak detector** needs refrigerant to sense, so it is used on a charged system or with a small trace amount where rules allow.", "tip": "Never pressurize with oxygen or compressed air. Oxygen and oil can explode, and shop air carries moisture." },
+      { "type": "mcq", "prompt": "Which gas is correct for pressure testing a refrigerant circuit?", "choices": ["Oxygen", "Compressed shop air", "Dry nitrogen", "Acetylene"], "answer": 2, "explain": "Dry nitrogen is inert and dry. Oxygen can explode on contact with oil, shop air adds moisture and oxygen, and acetylene is a fuel gas." },
+      { "type": "concept", "title": "Flares and press fittings", "body": "Flare joints, common on mini-splits, leak when they are under- or over-tightened. Make a clean, burr-free flare and tighten it with a **torque wrench** to the manufacturer's value for that tube size.\n\n**Press fittings** rated for refrigerant seal with an O-ring and a crimp, with no flame. They still demand prep: a square cut, deburred and clean tube, and the **insertion depth marked** so you can see the tube is fully seated." },
+      { "type": "order", "prompt": "Put the steps of a brazed joint in order.", "items": ["Cut square and deburr the tube", "Clean and assemble the joint", "Purge, then trickle nitrogen through", "Heat the joint evenly and feed the alloy", "Let it cool, then pressure test with nitrogen"], "explain": "Prep comes first, nitrogen must be flowing before heat goes on, and the test comes only after the joint has cooled." }
+    ],
+    "flashcards": [
+      { "q": "Why flow nitrogen while brazing?", "a": "It keeps oxygen out so oxide scale does not form inside the pipe." },
+      { "q": "How is ACR tubing sized?", "a": "By actual outside diameter (OD)." },
+      { "q": "Filler for copper to steel?", "a": "High-silver alloy with flux. Not phos-copper." },
+      { "q": "Does phos-copper need flux on copper-to-copper?", "a": "No. The phosphorus is self-fluxing on copper." },
+      { "q": "Pressure test gas?", "a": "Dry nitrogen, never above the nameplate test pressure." },
+      { "q": "How do you tighten a flare nut correctly?", "a": "With a torque wrench, to the manufacturer's value for that size." }
+    ]
+  },
+  {
+    "id": "t3-controls",
+    "tier": 3,
+    "title": "Controls and schematics",
+    "summary": "Follow 24 volts from the transformer through the thermostat and safeties to the loads.",
+    "minutes": 8,
+    "tags": ["controls", "electrical"],
+    "why": "Most no-cool and no-heat calls are electrical. If you can read the diagram and know what each terminal does, you find the fault instead of swapping parts.",
+    "objectives": [
+      "After this lesson you can name the thermostat terminals and what each one controls.",
+      "After this lesson you can tell loads from switches on a ladder diagram.",
+      "After this lesson you can judge a run capacitor against its rating.",
+      "After this lesson you can explain why safeties are wired in series."
+    ],
+    "cards": [
+      { "type": "concept", "title": "The 24 V control circuit", "body": "A **transformer** steps line voltage (120 or 240 V) down to about **24 V AC** for the controls. Its size is given in **VA** (volt-amps); 40 VA is common in residential equipment.\n\nOne side of the secondary is **R** (hot). The other side is **C** (common). Every 24 V load must connect back to C to complete its circuit." },
+      { "type": "numeric", "prompt": "A 40 VA transformer has a 24 V secondary. About how many amps can the control circuit draw before the transformer is overloaded?", "answer": 1.67, "tolerance": 0.05, "unit": "A", "explain": "Amps = VA ÷ volts = 40 ÷ 24 ≈ 1.67 A." },
+      { "type": "concept", "title": "Thermostat terminals", "body": "A thermostat is a set of **switches**. It connects R to other terminals to ask for something:\n\n**Y** cooling (compressor contactor). **G** indoor fan. **W** heat. **O/B** heat pump reversing valve. **C** is common, which powers the thermostat itself.\n\nWire colors usually follow the letters (red, yellow, green, white), but never trust color alone. Check where each wire lands.", "visual": "thermostat" },
+      { "type": "match", "prompt": "Match each thermostat terminal to its job.", "pairs": [["R", "24 V hot from the transformer"], ["C", "24 V common"], ["Y", "Cooling / compressor contactor"], ["G", "Indoor blower"], ["W", "Heat"]], "explain": "R is the supply. The thermostat switches R to Y, G or W to make a call, and C completes the circuit back to the transformer." },
+      { "type": "concept", "title": "Loads and switches", "body": "A **load** uses power to do work: a contactor coil, relay coil, gas valve, motor. A **switch** only passes or blocks power: a thermostat, pressure switch, limit, relay contacts.\n\nOn a **ladder diagram**, the two power lines run down the sides and each rung is one circuit. Read left to right: switches come first, in series, then the load. Each rung should have one load." },
+      { "type": "mcq", "prompt": "Which of these is a load?", "choices": ["High pressure switch", "Contactor coil", "Thermostat cooling contact", "Limit switch"], "answer": 1, "explain": "The contactor coil consumes 24 V to pull the contacts in. The others are switches that only open or close the path to a load." },
+      { "type": "concept", "title": "Contactors and relays", "body": "A **contactor** is a heavy-duty relay. When Y sends 24 V to its **coil**, a magnet pulls the **contacts** closed and line voltage flows to the compressor and outdoor fan.\n\nA **relay** works the same way on smaller loads. Contacts are drawn in their resting state: **normally open (NO)** or **normally closed (NC)**.", "tip": "Many residential contactors are single-pole: one leg of power stays connected to the compressor even when the contactor is open. Shut off the disconnect and test before you touch." },
+      { "type": "concept", "title": "Run capacitors", "body": "A run capacitor is rated in **microfarads (µF)** and volts. Most are marked with a tolerance, commonly **±6%**; go by what is printed on the capacitor.\n\nA **dual run capacitor** serves two motors and has three terminals: **C** (common), **HERM** (compressor) and **FAN** (outdoor fan motor). A 45/5 µF capacitor gives 45 µF to the compressor and 5 µF to the fan.", "tip": "Disconnect power and safely discharge the capacitor before handling or testing it." },
+      { "type": "numeric", "prompt": "A run capacitor is rated 40 µF ±6%. What is the lowest reading that is still within tolerance?", "answer": 37.6, "tolerance": 0.1, "unit": "µF", "explain": "6% of 40 is 2.4. 40 − 2.4 = 37.6 µF. Below that, replace it." },
+      { "type": "mcq", "prompt": "On a dual run capacitor, which terminal connects to the compressor's start winding?", "choices": ["C", "FAN", "HERM", "R"], "answer": 2, "explain": "HERM stands for hermetic compressor. FAN goes to the fan motor's capacitor lead, and C is the common side fed from the contactor." },
+      { "type": "concept", "title": "Safeties in series, and the fuse", "body": "Safety switches such as pressure switches, limits and float switches are wired **in series** with the load they protect. If any one opens, the circuit breaks and the load stops.\n\nMost control boards also carry a small **automotive-style fuse**, usually 3 or 5 amps, to protect the transformer and board. If it blows, there is a short in the low-voltage wiring. Find it before you put in another fuse, and never install a larger one." },
+      { "type": "tf", "prompt": "If three safety switches are wired in series with a contactor coil, all three must be closed for the contactor to pull in.", "answer": true, "explain": "In a series circuit there is only one path. One open switch anywhere in that path stops current to the coil." },
+      { "type": "mcq", "prompt": "The thermostat is calling for cooling. The indoor blower runs but the outdoor unit does nothing. Which 24 V path do you check first?", "choices": ["G to the blower relay", "Y through any safeties to the contactor coil", "W to the heat relay", "R to the thermostat"], "answer": 1, "explain": "The blower running proves R and G are working. The outdoor unit starts when Y delivers 24 V to the contactor coil, so check for 24 V between Y and C at the contactor and work back through any safeties." }
+    ],
+    "flashcards": [
+      { "q": "What does the Y terminal control?", "a": "Cooling: it energizes the compressor contactor." },
+      { "q": "Three terminals on a dual run capacitor?", "a": "C (common), HERM (compressor), FAN (fan motor)." },
+      { "q": "Typical run capacitor tolerance?", "a": "Commonly ±6%. Use the tolerance printed on the capacitor." },
+      { "q": "Load or switch: contactor coil?", "a": "Load." },
+      { "q": "Why are safeties wired in series?", "a": "So any one opening breaks the circuit and stops the load." },
+      { "q": "Low-voltage fuse keeps blowing. What does it mean?", "a": "A short in the 24 V circuit. Find it; never upsize the fuse." }
+    ]
+  },
+  {
+    "id": "t3-heat-pumps",
+    "tier": 3,
+    "title": "Heat pumps",
+    "summary": "Run the cycle backwards: reversing valves, defrost, auxiliary heat and the balance point.",
+    "minutes": 8,
+    "tags": ["heat-pumps", "defrost"],
+    "why": "Heat pumps are replacing furnaces across the country. Techs who understand heating mode and defrost fix them; techs who do not condemn good equipment.",
+    "objectives": [
+      "After this lesson you can trace refrigerant flow in heating mode.",
+      "After this lesson you can explain O and B reversing valve control.",
+      "After this lesson you can describe what happens during a defrost cycle.",
+      "After this lesson you can explain balance point, auxiliary heat and emergency heat."
+    ],
+    "cards": [
+      { "type": "concept", "title": "Same cycle, opposite direction", "body": "A heat pump is an air conditioner that can swap the jobs of its two coils. In **heating mode** the **outdoor coil is the evaporator**: it absorbs heat from outdoor air, even cold air. The **indoor coil is the condenser**: it rejects that heat into the house.\n\nThe compressor always pumps the same direction. A **reversing valve** redirects where the hot discharge gas goes.", "visual": "heat-pump" },
+      { "type": "mcq", "prompt": "In heating mode, which coil is the evaporator?", "choices": ["The indoor coil", "The outdoor coil", "Both coils", "Neither; the compressor makes the heat"], "answer": 1, "explain": "The evaporator is wherever the refrigerant absorbs heat. In heating mode that is the outdoor coil, which runs colder than the outdoor air." },
+      { "type": "concept", "title": "The reversing valve: O or B", "body": "The reversing valve is a four-way valve shifted by a **24 V solenoid**. The thermostat terminal is **O** or **B**.\n\n**O** energizes the valve in **cooling**; with the solenoid off, the system heats. Most brands work this way. **B** energizes the valve in **heating**; a few brands, notably Rheem and Ruud, have used this. The thermostat must be set up to match the equipment.", "tip": "Heats when it should cool, and cools when it should heat? Check the O/B setting in the thermostat before anything else." },
+      { "type": "mcq", "prompt": "A heat pump uses an O-type reversing valve. The solenoid coil burns open. What mode is the system stuck in?", "choices": ["Cooling", "Heating", "Defrost", "Emergency heat"], "answer": 1, "explain": "An O system energizes the valve for cooling. With no power to the solenoid, the valve sits in its resting position, which is heating." },
+      { "type": "order", "prompt": "Trace the refrigerant in heating mode, starting at the compressor discharge.", "items": ["Compressor discharge", "Reversing valve", "Indoor coil (condensing)", "Metering device at the outdoor coil", "Outdoor coil (evaporating)", "Reversing valve, back to the compressor"], "explain": "Hot gas goes indoors first to give up its heat, is metered down in pressure, picks up heat in the outdoor coil, then returns through the reversing valve to the suction side." },
+      { "type": "concept", "title": "Defrost", "body": "In heating mode the outdoor coil often runs below freezing, so **frost** builds on it and blocks airflow. To clear it, the **defrost board** switches the system to **cooling mode** for a few minutes and stops the **outdoor fan**. Hot gas melts the ice.\n\nBecause the indoor coil turns cold during defrost, the board also turns on **auxiliary heat** to temper the supply air." },
+      { "type": "concept", "title": "What starts and stops a defrost", "body": "Most boards use **time and temperature**: after a set run time (often selectable at 30, 60 or 90 minutes), a **coil sensor or defrost thermostat** must show the coil is cold enough to hold frost. **Demand defrost** boards instead compare coil and outdoor temperatures and defrost only when needed.\n\nDefrost ends when the coil sensor warms to its set point, or on a time limit of about 10 minutes, whichever comes first.", "tip": "Steam rising off the outdoor unit and a whoosh from the reversing valve are normal during defrost. Tell the customer before they call it in." },
+      { "type": "mcq", "prompt": "During a normal defrost cycle, what is the outdoor fan doing?", "choices": ["Running at high speed to melt the frost", "Running backwards", "Off, so the coil warms up quickly", "Cycling on and off every few seconds"], "answer": 2, "explain": "The fan stops so cold outdoor air is not blown across the coil while hot gas is trying to melt the ice." },
+      { "type": "concept", "title": "Balance point, auxiliary and emergency heat", "body": "As it gets colder outside, the house loses more heat while the heat pump delivers less. The outdoor temperature where the heat pump's output just equals the home's heat loss is the **balance point**. Below it, the system needs help.\n\n**Auxiliary heat** (usually electric strips, called by W) runs **with** the heat pump to make up the difference. **Emergency heat** is a manual thermostat setting that locks the compressor out and runs the backup heat **alone**." },
+      { "type": "numeric", "prompt": "An air handler has a 10 kW electric heat strip. One kW equals 3,412 BTU/h. How many BTU/h does the strip produce?", "answer": 34120, "tolerance": 50, "unit": "BTU/h", "explain": "10 kW × 3,412 BTU/h per kW = 34,120 BTU/h." },
+      { "type": "tf", "prompt": "Emergency heat runs the compressor and the electric strips together for maximum output.", "answer": false, "explain": "That describes auxiliary heat. Emergency heat locks the heat pump out and runs only the backup heat source, for use when the outdoor unit has failed." },
+      { "type": "concept", "title": "Checking charge in heating mode", "body": "The cooling superheat and subcooling targets do **not** apply in heating mode. Pressures change a great deal with outdoor temperature, and much of the charge sits in different places.\n\nUse the **manufacturer's heating-mode charging chart** or procedure for that model. When in doubt, recover and **weigh in** the correct charge.", "tip": "In heating mode the larger vapor line carries hot discharge gas. It is at high pressure and hot enough to burn you." },
+      { "type": "mcq", "prompt": "It is 35°F outside and you suspect a heat pump is low on charge. What is the right approach?", "choices": ["Use the cooling subcooling target on the data plate", "Add refrigerant until the suction line sweats", "Follow the manufacturer's heating charging method or weigh in the charge", "Switch to cooling and charge by superheat"], "answer": 2, "explain": "Cooling targets are not valid in heating mode, and forcing cooling at 35°F gives readings outside the charts. Use the manufacturer's heating procedure or weigh in the charge." }
+    ],
+    "flashcards": [
+      { "q": "In heating mode, which coil is the evaporator?", "a": "The outdoor coil." },
+      { "q": "O terminal: valve energized in which mode?", "a": "Cooling. (B energizes in heating.)" },
+      { "q": "What does the system do during defrost?", "a": "Switches to cooling mode, stops the outdoor fan, turns on auxiliary heat." },
+      { "q": "What is the balance point?", "a": "The outdoor temperature where heat pump output equals the home's heat loss." },
+      { "q": "Auxiliary heat vs emergency heat?", "a": "Auxiliary runs with the heat pump. Emergency runs backup heat alone." },
+      { "q": "How do you check charge in heating mode?", "a": "The manufacturer's heating chart or procedure, or weigh in." }
+    ]
+  },
+  {
+    "id": "t3-gas-heat",
+    "tier": 3,
+    "title": "Gas furnaces",
+    "summary": "Learn the sequence of operation and the safeties that keep a furnace from hurting anyone.",
+    "minutes": 9,
+    "tags": ["gas-heat", "safety"],
+    "why": "A furnace that will not light is a sequence problem: find the step that did not happen. A furnace that is not safe can put carbon monoxide in a home, and that is on you to catch.",
+    "objectives": [
+      "After this lesson you can list the sequence of operation in order.",
+      "After this lesson you can explain how a flame sensor proves flame.",
+      "After this lesson you can measure and judge temperature rise.",
+      "After this lesson you can state typical manifold pressures for natural gas and LP."
+    ],
+    "cards": [
+      { "type": "concept", "title": "The sequence of operation", "body": "A modern furnace lights in a fixed order, and the board checks each step before allowing the next:\n\nThe thermostat **calls for heat** (W). The **inducer** starts and pulls air through the heat exchanger. The **pressure switch** closes to prove that draft. The **igniter** heats up or sparks. The **gas valve** opens. The **flame sensor** proves flame. After a short delay, the **blower** starts." },
+      { "type": "order", "prompt": "Put the furnace sequence of operation in order.", "items": ["Thermostat calls for heat", "Inducer motor starts", "Pressure switch proves draft", "Igniter energizes", "Gas valve opens and flame is proven", "Blower starts after a delay"], "explain": "Draft is proven before ignition, flame is proven before the gas valve is allowed to stay open, and the blower waits until the heat exchanger is warm." },
+      { "type": "mcq", "prompt": "The inducer runs, but the igniter never glows and the gas valve never opens. Which step should you check first?", "choices": ["The flame sensor", "The blower motor capacitor", "The pressure switch proving draft", "The manifold gas pressure"], "answer": 2, "explain": "The board will not move on to ignition until the pressure switch closes. Check the switch, its hose and port, the vent and the condensate drain. The flame sensor and gas pressure come later in the sequence." },
+      { "type": "concept", "title": "Flame rectification", "body": "The board sends a small AC voltage to the **flame sensor** rod. A flame conducts electricity, and because the grounded burner is so much larger than the rod, the current that flows through the flame is turned into a tiny **DC** signal. This is **flame rectification**.\n\nThe signal is measured in **microamps DC**, with your meter in series with the sensor wire. A few microamps is typical; the board shuts the gas off if the signal falls below its minimum.", "tip": "A dirty rod is the classic cause of 'lights, then goes out after a few seconds.' Clean it gently, and also check the burner ground and the rod's position in the flame." },
+      { "type": "mcq", "prompt": "Burners light, run for a few seconds, then shut off. This repeats several times before lockout. What is the most likely cause?", "choices": ["Weak or missing flame signal", "Failed inducer motor", "Open rollout switch", "Bad blower motor"], "answer": 0, "explain": "The burners lit, so draft, ignition and gas are working. Shutting off seconds later means the board is not seeing enough flame signal: a dirty sensor, poor ground or bad flame contact with the rod." },
+      { "type": "concept", "title": "Limit and rollout switches", "body": "The **high limit** opens if the heat exchanger area overheats, nearly always from **low airflow**: a dirty filter, closed registers or a failed blower. It shuts the burners off and resets itself when things cool.\n\n**Rollout switches** sit near the burners and open if flame comes out of the burner compartment, which points to a blocked heat exchanger or vent, or a cracked exchanger. They are **manual reset** for a reason.", "tip": "Never jumper a safety and leave. A tripped rollout means find out why the flame left the firebox." },
+      { "type": "tf", "prompt": "A furnace that keeps tripping its high limit most likely has an airflow problem.", "answer": true, "explain": "The limit opens when not enough air carries heat away from the heat exchanger. Check the filter, coil, blower speed, ducts and registers, and measure temperature rise." },
+      { "type": "concept", "title": "Temperature rise", "body": "**Temperature rise** is supply air temperature minus return air temperature, measured with the furnace at steady state and the supply probe out of direct sight of the heat exchanger.\n\nThe **rating plate** lists the allowed range, for example 35 to 65°F. Rise **above** the range means too little airflow or too much gas. Rise **below** the range means too much airflow or too little gas." },
+      { "type": "numeric", "prompt": "Return air is 68°F and supply air is 126°F at steady state. What is the temperature rise?", "answer": 58, "tolerance": 0.5, "unit": "°F", "explain": "Rise = supply − return = 126 − 68 = 58°F. Compare it to the range on the rating plate." },
+      { "type": "concept", "title": "Gas pressure", "body": "**Manifold pressure** is the gas pressure after the gas valve, feeding the burners. It is measured with a manometer in **inches of water column (in. w.c.)** while the burners are firing.\n\nTypical values are about **3.5 in. w.c. for natural gas** and about **10 to 11 in. w.c. for LP (propane)**. The **rating plate** has the exact figure. Check inlet pressure too, with other gas appliances running.", "tip": "Converting a furnace between natural gas and LP takes the manufacturer's kit: orifices and a valve spring or valve change. Adjusting pressure alone is not a conversion." },
+      { "type": "numeric", "prompt": "What is the typical manifold pressure for a natural gas furnace, in inches of water column?", "answer": 3.5, "tolerance": 0.2, "unit": "in. w.c.", "explain": "Most natural gas furnaces are set at about 3.5 in. w.c. on high fire. Always confirm against the rating plate." },
+      { "type": "concept", "title": "80% vs 90%+ furnaces", "body": "An **80% furnace** has one heat exchanger and sends hot flue gas up a **metal vent**. A **90%+ condensing furnace** adds a **secondary heat exchanger** that pulls out so much heat the water vapor in the flue gas condenses. It needs a **condensate drain** and vents through plastic pipe as the manufacturer specifies.\n\nOn a condensing furnace, a plugged drain or trap is a common reason the pressure switch will not close." },
+      { "type": "concept", "title": "Carbon monoxide and combustion safety", "body": "**Carbon monoxide (CO)** comes from incomplete combustion. You cannot see or smell it, and it kills. Causes include poor combustion air, wrong gas pressure, dirty burners, a blocked vent or a damaged heat exchanger.\n\nUse a **combustion analyzer** to check the flue gas, and a CO monitor to check the air in the home. If you find a hazard, shut the appliance down, tell the occupants and follow your company's and local code procedures." },
+      { "type": "match", "prompt": "Match each safety to what it protects against.", "pairs": [["Pressure switch", "No draft through the heat exchanger"], ["Flame sensor", "Gas flowing with no flame"], ["High limit", "Overheating from low airflow"], ["Rollout switch", "Flame leaving the burner area"]], "explain": "Each safety watches one hazard: draft, unburned gas, overheating and flame rollout." }
+    ],
+    "flashcards": [
+      { "q": "What proves draft before ignition?", "a": "The pressure switch." },
+      { "q": "How is flame signal measured?", "a": "In microamps DC, meter in series with the flame sensor." },
+      { "q": "Typical natural gas manifold pressure?", "a": "About 3.5 in. w.c. Follow the rating plate." },
+      { "q": "Typical LP manifold pressure?", "a": "About 10 to 11 in. w.c. Follow the rating plate." },
+      { "q": "Temperature rise formula?", "a": "Supply air temperature minus return air temperature." },
+      { "q": "What does a 90%+ furnace have that an 80% does not?", "a": "A secondary heat exchanger and a condensate drain." }
+    ]
+  }
+]

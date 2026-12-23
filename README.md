@@ -67,3 +67,7 @@ cd ../video && npm install && npm run render
 ```
 
 To edit a lesson, change `content/lessons.json`, then regenerate the narration and re-render that video with `npm run render -- <lesson-id>`.
+
+## Also in this repository
+
+**Superheat — HVAC/R Academy** lives in [`hvac/`](hvac/README.md): a separate mobile learning app for HVAC and refrigeration. It is published under `/hvac/` on the same GitHub Pages site.

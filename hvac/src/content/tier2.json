@@ -1,0 +1,629 @@
+[
+  {
+    "id": "t2-superheat-subcool",
+    "tier": 2,
+    "title": "Superheat and subcooling",
+    "summary": "The two measurements that tell you what the refrigerant is doing inside the coils.",
+    "minutes": 9,
+    "tags": ["superheat-subcool", "charging"],
+    "why": "Pressures alone do not tell you whether a system is charged correctly or feeding its evaporator properly. Superheat and subcooling do, and you will measure them on almost every cooling call.",
+    "objectives": [
+      "After this lesson you can define superheat and subcooling.",
+      "After this lesson you can calculate each from a pressure and a line temperature.",
+      "After this lesson you can say what high and low readings suggest.",
+      "After this lesson you can state typical targets for a TXV system."
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "Superheat",
+        "body": "**Superheat** is how many degrees a **vapor** has been heated **above its saturation temperature**.\n\nIn the evaporator, refrigerant boils at saturation. Once the last drop of liquid has boiled off, the vapor keeps picking up heat and its temperature rises. That rise is superheat, and it proves that only vapor is heading to the compressor."
+      },
+      {
+        "type": "concept",
+        "title": "Measuring superheat",
+        "body": "1. Read **suction pressure** and convert it to **saturation temperature** with the P-T chart.\n\n2. Measure the **suction line temperature** with a clamp at the same place.\n\n3. **Superheat = suction line temperature − saturation temperature.**\n\nExample, R-410A: 118 psig is about 40°F saturation. The line reads 52°F. Superheat is 12°F.",
+        "tip": "Measure at the evaporator outlet to judge the metering device. Measure near the outdoor unit to judge what the compressor is receiving."
+      },
+      {
+        "type": "numeric",
+        "prompt": "An R-22 system has 68.5 psig suction pressure (about 40°F saturation). The suction line reads 54°F. What is the superheat?",
+        "answer": 14,
+        "tolerance": 0.5,
+        "unit": "°F",
+        "explain": "Superheat = line temperature − saturation temperature = 54 − 40 = 14°F."
+      },
+      {
+        "type": "concept",
+        "title": "Subcooling",
+        "body": "**Subcooling** is how many degrees a **liquid** has been cooled **below its saturation temperature**.\n\nIn the condenser, vapor condenses at saturation. Once it is all liquid, it keeps giving up heat and its temperature drops. That drop is subcooling, and it shows a solid column of liquid is on its way to the metering device."
+      },
+      {
+        "type": "concept",
+        "title": "Measuring subcooling",
+        "body": "1. Read **liquid line pressure** and convert it to **saturation temperature**.\n\n2. Measure the **liquid line temperature** at the same place.\n\n3. **Subcooling = saturation temperature − liquid line temperature.**\n\nExample: the high-side saturation temperature is 105°F and the liquid line reads 95°F. Subcooling is 10°F."
+      },
+      {
+        "type": "numeric",
+        "prompt": "The liquid line pressure converts to a saturation temperature of 110°F. The liquid line clamp reads 98°F. What is the subcooling?",
+        "answer": 12,
+        "tolerance": 0.5,
+        "unit": "°F",
+        "explain": "Subcooling = saturation temperature − line temperature = 110 − 98 = 12°F."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each measurement to where you take it.",
+        "pairs": [
+          ["Superheat", "Suction line, low side"],
+          ["Subcooling", "Liquid line, high side"],
+          ["Saturation temperature", "From pressure, using the P-T chart"],
+          ["Line temperature", "Pipe clamp on clean copper"]
+        ],
+        "explain": "Superheat is a vapor measurement on the low side. Subcooling is a liquid measurement on the high side. Both need a pressure converted to saturation and an actual pipe temperature."
+      },
+      {
+        "type": "concept",
+        "title": "Reading superheat",
+        "body": "**High superheat** means the evaporator is **starved**: not enough liquid is reaching it. Possible causes include low charge or a restriction. The coil is not fully used and the compressor runs hotter.\n\n**Low superheat** means the evaporator is **flooded**: liquid is making it nearly to the end, or past it. Possible causes include overcharge, low airflow or an overfeeding metering device. Zero superheat risks liquid reaching the compressor."
+      },
+      {
+        "type": "mcq",
+        "prompt": "You measure 1°F of superheat at the compressor. What is the main concern?",
+        "choices": [
+          "The evaporator is starved of refrigerant",
+          "Liquid refrigerant may be returning to the compressor",
+          "The condenser is too clean",
+          "The system has too little oil"
+        ],
+        "answer": 1,
+        "explain": "Very low superheat means the vapor is barely above saturation, so liquid may be coming back. Liquid can wash out oil and damage the compressor."
+      },
+      {
+        "type": "concept",
+        "title": "Reading subcooling",
+        "body": "**Low subcooling** means little liquid is stored in the condenser. The usual cause is **low charge**.\n\n**High subcooling** means liquid is backing up in the condenser. Causes include **overcharge** or a **restriction** in the liquid line or metering device. One number is never the whole story: read superheat and subcooling together."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A TXV system shows high superheat and low subcooling. What is the most likely cause?",
+        "choices": [
+          "Overcharge",
+          "Low refrigerant charge",
+          "Dirty air filter",
+          "Oversized ductwork"
+        ],
+        "answer": 1,
+        "explain": "A starved evaporator (high superheat) together with little liquid stored in the condenser (low subcooling) points to an undercharge. Find and fix the leak before adding refrigerant."
+      },
+      {
+        "type": "concept",
+        "title": "Typical targets",
+        "body": "On a **TXV system**, charge is set by **subcooling**. The target is on the unit's **data plate** or in its instructions and is typically about **8–14°F**. The TXV itself holds superheat at the evaporator outlet, usually about **8–12°F**.\n\nOn a **fixed-orifice (piston) system**, charge is set by **superheat**, and the target changes with indoor and outdoor conditions. Use the manufacturer's charging chart.",
+        "tip": "Let the system run and stabilize, often 10 to 15 minutes, before you trust any reading."
+      },
+      {
+        "type": "tf",
+        "prompt": "On a system with a TXV, you set the refrigerant charge using the subcooling target from the manufacturer.",
+        "answer": true,
+        "explain": "A TXV adjusts itself to hold superheat, so superheat is a poor guide to charge. Subcooling shows how much liquid is stored in the condenser."
+      },
+      {
+        "type": "numeric",
+        "prompt": "R-410A, suction pressure 118 psig (about 40°F saturation). The suction line at the evaporator outlet reads 50°F. What is the superheat?",
+        "answer": 10,
+        "tolerance": 0.5,
+        "unit": "°F",
+        "explain": "50 − 40 = 10°F, which is inside the usual 8–12°F range for a TXV."
+      }
+    ],
+    "flashcards": [
+      { "q": "Superheat formula?", "a": "Suction line temperature minus saturation temperature." },
+      { "q": "Subcooling formula?", "a": "Saturation temperature minus liquid line temperature." },
+      { "q": "High superheat means?", "a": "Starved evaporator: low charge or a restriction are common causes." },
+      { "q": "Low subcooling usually means?", "a": "Low refrigerant charge." },
+      { "q": "How do you charge a TXV system?", "a": "By subcooling, to the data plate target (typically about 8–14°F)." },
+      { "q": "How do you charge a fixed-orifice system?", "a": "By superheat, using the manufacturer's charging chart." }
+    ]
+  },
+  {
+    "id": "t2-electrical",
+    "tier": 2,
+    "title": "Electrical basics",
+    "summary": "Volts, amps, ohms and watts, and how to measure them without getting hurt.",
+    "minutes": 9,
+    "tags": ["electrical", "safety"],
+    "why": "A large share of no-cooling and no-heat calls are electrical. If you can read a meter and understand a simple circuit, you can fix most of them.",
+    "objectives": [
+      "After this lesson you can define volts, amps, ohms and watts.",
+      "After this lesson you can use Ohm's law to find a missing value.",
+      "After this lesson you can tell series from parallel circuits.",
+      "After this lesson you can explain the difference between control voltage and line voltage."
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "Four electrical quantities",
+        "body": "**Volts (V)** are electrical pressure, the push.\n\n**Amps (A)** are current, the flow of electrons.\n\n**Ohms (Ω)** are resistance, the opposition to flow.\n\n**Watts (W)** are power, the rate at which work is done."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each unit to what it measures.",
+        "pairs": [
+          ["Volt", "Electrical pressure"],
+          ["Amp", "Current flow"],
+          ["Ohm", "Resistance"],
+          ["Watt", "Power"]
+        ],
+        "explain": "Think of water in a pipe: volts are the pressure, amps are the flow, and ohms are how narrow the pipe is. Watts are the work being done."
+      },
+      {
+        "type": "concept",
+        "title": "Ohm's law",
+        "body": "**Volts = Amps × Ohms**, written **E = I × R**. Rearranged: **I = E ÷ R** and **R = E ÷ I**.\n\nFor power: **Watts = Volts × Amps**.\n\nThese hold exactly for simple resistive loads such as heat strips. Motors are more complicated, but the relationships still guide your thinking.",
+        "visual": "ohms-law"
+      },
+      {
+        "type": "numeric",
+        "prompt": "A heating element has 20 ohms of resistance and is connected to 240 volts. How many amps does it draw?",
+        "answer": 12,
+        "tolerance": 0.2,
+        "unit": "A",
+        "explain": "I = E ÷ R = 240 ÷ 20 = 12 amps."
+      },
+      {
+        "type": "numeric",
+        "prompt": "That same element draws 12 amps at 240 volts. How many watts is it?",
+        "answer": 2880,
+        "tolerance": 10,
+        "unit": "W",
+        "explain": "W = V × A = 240 × 12 = 2,880 watts."
+      },
+      {
+        "type": "concept",
+        "title": "Series and parallel",
+        "body": "In a **series** circuit there is one path. The same current flows through every part, and if any part opens, everything stops. **Switches and safeties** are wired in series with the load they control.\n\nIn a **parallel** circuit each load has its own path and sees the **full voltage**. **Loads** such as motors are wired in parallel so each one gets full voltage."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A high-pressure switch must shut off the compressor contactor coil when it opens. How is the switch wired relative to the coil?",
+        "choices": [
+          "In parallel with the coil",
+          "In series with the coil",
+          "It is not connected to the coil circuit",
+          "Across the transformer secondary"
+        ],
+        "answer": 1,
+        "explain": "A switch in series breaks the only path. When it opens, current to the coil stops and the contactor drops out."
+      },
+      {
+        "type": "concept",
+        "title": "Control voltage and line voltage",
+        "body": "**Line voltage** powers the big loads. In US homes that is typically **120 V** for a furnace and **240 V** for a condensing unit or air handler with electric heat.\n\n**Control voltage** is typically **24 V AC**, made by a small **transformer**. It runs the thermostat, contactor coil, relays and safeties. 24 V is much safer to handle, but shorting it can blow the fuse or burn out the transformer.",
+        "tip": "A blown 3 A or 5 A fuse on the control board usually means a short in the low-voltage wiring. Find the short before replacing the fuse."
+      },
+      {
+        "type": "tf",
+        "prompt": "The thermostat in a typical US home switches 240 volts directly to the compressor.",
+        "answer": false,
+        "explain": "A typical thermostat switches 24 V control power. That energizes a contactor coil, and the contactor's contacts switch line voltage to the compressor."
+      },
+      {
+        "type": "concept",
+        "title": "Using a meter safely",
+        "body": "Use a meter and leads **rated for the voltage and category** you are testing. Inspect the leads for damage. Select the correct function **before** touching the circuit.\n\n**Voltage** is measured across two points on a live circuit. **Amps** are read with the clamp around one conductor. **Resistance and continuity** are measured only with the **power off** and verified dead."
+      },
+      {
+        "type": "concept",
+        "title": "Continuity",
+        "body": "**Continuity** means there is a complete path for current. With power off, a meter reads very low ohms or beeps across a **closed switch**, a good fuse or an unbroken wire.\n\nAn **open** circuit has a break. The meter shows **OL** (over limit), meaning infinite resistance. A good fuse has continuity; a blown fuse reads OL."
+      },
+      {
+        "type": "mcq",
+        "prompt": "With the power off, you check a fuse and the meter shows OL on the ohms setting. What does that tell you?",
+        "choices": [
+          "The fuse is good",
+          "The fuse is blown (open)",
+          "The fuse is the wrong voltage",
+          "The meter battery is dead"
+        ],
+        "answer": 1,
+        "explain": "OL means there is no path through the fuse. A good fuse reads close to zero ohms."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A contactor coil draws 0.5 amps from a 24-volt control circuit. What is its resistance by Ohm's law?",
+        "answer": 48,
+        "tolerance": 0.5,
+        "unit": "Ω",
+        "explain": "R = E ÷ I = 24 ÷ 0.5 = 48 ohms. On AC, a real coil measured with an ohmmeter reads lower than this, because the coil's AC opposition is more than its plain wire resistance."
+      },
+      {
+        "type": "order",
+        "prompt": "Put these steps in order to check a fuse for continuity.",
+        "items": [
+          "Shut off and lock out power",
+          "Verify zero volts with your meter",
+          "Remove the fuse or isolate it from the circuit",
+          "Set the meter to ohms or continuity",
+          "Touch one lead to each end of the fuse"
+        ],
+        "explain": "Power off and verified first. Isolating the fuse stops other paths in the circuit from giving a false reading."
+      }
+    ],
+    "flashcards": [
+      { "q": "Ohm's law?", "a": "E = I × R (volts = amps × ohms)." },
+      { "q": "Power formula?", "a": "Watts = volts × amps." },
+      { "q": "How are switches wired relative to their load?", "a": "In series." },
+      { "q": "How are loads wired relative to each other?", "a": "In parallel, so each gets full voltage." },
+      { "q": "Typical HVAC control voltage?", "a": "24 V AC from a transformer." },
+      { "q": "What does OL on the ohms setting mean?", "a": "Open circuit: no continuity." }
+    ]
+  },
+  {
+    "id": "t2-components",
+    "tier": 2,
+    "title": "Major components up close",
+    "summary": "A closer look at compressors, metering devices, coils and the accessories around them.",
+    "minutes": 8,
+    "tags": ["components", "cycle"],
+    "why": "You already know the four parts of the cycle. On the job you need to recognize the specific types in front of you, because each behaves and fails differently.",
+    "objectives": [
+      "After this lesson you can describe how scroll and reciprocating compressors differ.",
+      "After this lesson you can compare a piston, a TXV and an EEV.",
+      "After this lesson you can state the job of a filter drier, an accumulator and a sight glass."
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "Reciprocating compressors",
+        "body": "A **reciprocating** compressor uses **pistons** moving up and down in cylinders, with **suction and discharge valves** that open and close on each stroke.\n\nThey are found in older residential units and a great deal of refrigeration equipment. Their valves are easily damaged by liquid refrigerant."
+      },
+      {
+        "type": "concept",
+        "title": "Scroll compressors",
+        "body": "A **scroll** compressor uses two spiral-shaped scrolls. One is fixed and the other **orbits** against it, squeezing pockets of vapor toward the center.\n\nScrolls have fewer moving parts, run quietly, and are the standard in modern residential systems. They tolerate small amounts of liquid better than reciprocating types, but they are not immune to it.",
+        "tip": "A three-phase scroll wired with the phases reversed runs backward: it is noisy and does not pump. Swap any two line leads with the power locked out."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which compressor type compresses vapor between one fixed and one orbiting spiral?",
+        "choices": ["Reciprocating", "Scroll", "Piston", "Centrifugal"],
+        "answer": 1,
+        "explain": "A scroll compressor traps vapor between a fixed scroll and an orbiting scroll and moves it toward the center, where it is discharged."
+      },
+      {
+        "type": "concept",
+        "title": "Fixed orifice (piston)",
+        "body": "A **fixed orifice**, often called a **piston**, is a small brass fitting with a precisely drilled hole. It is cheap and has no moving control parts.\n\nBecause the hole never changes, the flow depends on the pressure difference across it. It feeds the evaporator well at only one set of conditions, so these systems are charged by **superheat**."
+      },
+      {
+        "type": "concept",
+        "title": "TXV and EEV",
+        "body": "A **thermostatic expansion valve (TXV)** opens and closes to hold a steady **superheat**. A **sensing bulb** strapped to the suction line at the evaporator outlet tells the valve how warm the vapor is.\n\nAn **electronic expansion valve (EEV)** does the same job with a small motor driven by a control board, using temperature and pressure sensors. It is more precise and common in inverter and heat pump equipment."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each metering device to its description.",
+        "pairs": [
+          ["Piston", "Fixed hole, no adjustment"],
+          ["TXV", "Sensing bulb controls superheat"],
+          ["EEV", "Motor driven by a control board"]
+        ],
+        "explain": "A piston is fixed. A TXV adjusts mechanically from its sensing bulb. An EEV adjusts electronically from sensor data."
+      },
+      {
+        "type": "tf",
+        "prompt": "A TXV's sensing bulb is mounted on the liquid line near the condenser.",
+        "answer": false,
+        "explain": "The bulb mounts on the suction line at the evaporator outlet, where it senses the temperature of the vapor leaving the coil. It must be clamped tightly and insulated."
+      },
+      {
+        "type": "concept",
+        "title": "Coils",
+        "body": "The **condenser** and **evaporator** are both heat exchangers: tubing with **fins** bonded to it to give the air a large surface to touch.\n\nAnything that blocks air or coats the surface cuts heat transfer. A dirty condenser drives head pressure up. A dirty evaporator or filter drops suction pressure and can freeze the coil."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A condenser coil is packed with cottonwood fluff and dirt. What is the most likely effect?",
+        "choices": [
+          "Lower head pressure and lower power use",
+          "Higher head pressure and higher compressor amp draw",
+          "A frozen outdoor coil in cooling mode",
+          "No effect on the system"
+        ],
+        "answer": 1,
+        "explain": "A blocked condenser cannot reject heat, so the condensing temperature and pressure rise. The compressor works harder and draws more current."
+      },
+      {
+        "type": "concept",
+        "title": "Filter drier",
+        "body": "A **filter drier** sits in the **liquid line**. It traps solid particles and its desiccant absorbs **moisture** and acid.\n\nReplace the drier **any time the system is opened** to the air. Most are marked with a flow direction arrow; heat pump driers are bi-directional.",
+        "tip": "A noticeable temperature drop across a liquid line drier means it is restricted and needs to be replaced."
+      },
+      {
+        "type": "concept",
+        "title": "Accumulator and sight glass",
+        "body": "An **accumulator** is a tank in the **suction line** just before the compressor. It catches liquid refrigerant and lets it boil off, so only vapor reaches the compressor. It is common on heat pumps.\n\nA **sight glass** is a window in the **liquid line**. A clear glass shows solid liquid. Bubbles can suggest low charge or a restriction upstream, but they are not proof on their own. Many include a **moisture indicator** that changes color."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each accessory to its location.",
+        "pairs": [
+          ["Filter drier", "Liquid line"],
+          ["Accumulator", "Suction line before compressor"],
+          ["Sight glass", "Liquid line, after the drier"],
+          ["TXV sensing bulb", "Suction line at evaporator outlet"]
+        ],
+        "explain": "The drier and sight glass serve the liquid line. The accumulator and TXV bulb are on the suction side."
+      },
+      {
+        "type": "mcq",
+        "prompt": "You replaced a compressor and had the system open for an hour. What else should you replace?",
+        "choices": [
+          "The thermostat",
+          "The liquid line filter drier",
+          "The sight glass lens",
+          "Nothing else"
+        ],
+        "answer": 1,
+        "explain": "Whenever a system is opened, air and moisture get in. A new filter drier, together with a proper evacuation, protects the new compressor."
+      }
+    ],
+    "flashcards": [
+      { "q": "How does a scroll compressor compress?", "a": "Vapor is squeezed between a fixed scroll and an orbiting scroll." },
+      { "q": "What does a TXV control?", "a": "Superheat at the evaporator outlet." },
+      { "q": "Where does a TXV sensing bulb go?", "a": "On the suction line at the evaporator outlet." },
+      { "q": "What does a filter drier do?", "a": "Removes moisture, acid and particles from the liquid line." },
+      { "q": "What does an accumulator do?", "a": "Keeps liquid refrigerant from reaching the compressor." },
+      { "q": "When do you replace the filter drier?", "a": "Any time the system has been opened." }
+    ]
+  },
+  {
+    "id": "t2-airflow",
+    "tier": 2,
+    "title": "Airflow basics",
+    "summary": "How much air a system needs, what gets in its way, and how to check it with a thermometer.",
+    "minutes": 8,
+    "tags": ["airflow", "ducts"],
+    "why": "Refrigerant readings mean nothing if the air side is wrong. Many systems blamed on charge actually have a dirty filter, a blocked coil or undersized ducts.",
+    "objectives": [
+      "After this lesson you can estimate the airflow a cooling system needs.",
+      "After this lesson you can explain what static pressure tells you.",
+      "After this lesson you can measure and judge temperature split.",
+      "After this lesson you can use the sensible heat formula."
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "CFM",
+        "body": "Airflow is measured in **cubic feet per minute (CFM)**: the volume of air the blower moves each minute.\n\nThe nominal figure for cooling is about **400 CFM per ton**. In **humid climates** systems are often set nearer **350 CFM per ton**, which makes the coil colder so it removes more moisture. Use the manufacturer's blower tables for the actual setting."
+      },
+      {
+        "type": "numeric",
+        "prompt": "At the nominal 400 CFM per ton, how much airflow does a 3-ton system need?",
+        "answer": 1200,
+        "tolerance": 5,
+        "unit": "CFM",
+        "explain": "3 tons × 400 CFM per ton = 1,200 CFM."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A 4-ton system in a humid climate is set up for 350 CFM per ton. What is the target airflow?",
+        "answer": 1400,
+        "tolerance": 5,
+        "unit": "CFM",
+        "explain": "4 × 350 = 1,400 CFM."
+      },
+      {
+        "type": "concept",
+        "title": "Filters and MERV",
+        "body": "Filters protect the coil and blower and clean the air. They are rated by **MERV**, a scale from **1 to 16**. A higher number catches smaller particles.\n\nA finer filter generally **resists airflow more**, especially a thin 1-inch one, and any filter resists more as it loads with dirt. A filter that is too restrictive for the system starves it of air.",
+        "tip": "Check the filter first on every call. It costs you thirty seconds and solves a surprising number of problems."
+      },
+      {
+        "type": "tf",
+        "prompt": "Swapping to the highest MERV filter available always improves system performance.",
+        "answer": false,
+        "explain": "A higher MERV filter cleans the air better, but if it restricts airflow more than the system can handle, capacity and efficiency drop and the coil can freeze. Match the filter to the system."
+      },
+      {
+        "type": "concept",
+        "title": "Static pressure",
+        "body": "**Static pressure** is the resistance the blower pushes and pulls against, measured in **inches of water column (in. w.c.)** with a manometer.\n\n**Total external static pressure** is the supply reading plus the return reading taken at the air handler or furnace, ignoring the signs. Many residential units are rated for a maximum around **0.5 in. w.c.**, but check the data plate. High static means restriction: dirty filter, dirty coil, or ducts that are too small."
+      },
+      {
+        "type": "numeric",
+        "prompt": "You measure +0.30 in. w.c. in the supply and -0.25 in. w.c. in the return at a furnace. What is the total external static pressure?",
+        "answer": 0.55,
+        "tolerance": 0.01,
+        "unit": "in. w.c.",
+        "explain": "Add the two readings ignoring the signs: 0.30 + 0.25 = 0.55 in. w.c."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which of these would raise total external static pressure?",
+        "choices": [
+          "Installing a clean filter",
+          "A filter clogged with dust",
+          "Opening closed supply registers",
+          "Adding a second return duct"
+        ],
+        "answer": 1,
+        "explain": "A clogged filter adds restriction, so static pressure rises and airflow falls. The other choices all reduce restriction."
+      },
+      {
+        "type": "concept",
+        "title": "Temperature split",
+        "body": "**Temperature split** (delta T) is **return air temperature minus supply air temperature** across the cooling coil. A typical range is roughly **16–22°F**.\n\nHumidity shifts it. In humid air more of the coil's work goes into removing moisture, so the split is **lower**. In dry air the split is **higher**. Measure close to the coil, out of direct line with it, after the system has run long enough to settle."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A system with correct charge shows a 28°F temperature split. What is the most likely air-side cause?",
+        "choices": [
+          "Airflow is too low",
+          "Airflow is too high",
+          "The house is too humid",
+          "The return duct is leaking outdoor air"
+        ],
+        "answer": 0,
+        "explain": "With too little air crossing the coil, each cubic foot gives up more heat, so the split grows. Look for a dirty filter, dirty coil, wrong blower speed or duct restriction."
+      },
+      {
+        "type": "concept",
+        "title": "The sensible heat formula",
+        "body": "**BTU/h = 1.08 × CFM × ΔT**\n\nThis gives the **sensible** heat added to or removed from an airstream. ΔT is the temperature change of the air in °F. The 1.08 constant applies to standard air near sea level.\n\nYou can also turn it around to estimate airflow: **CFM = BTU/h ÷ (1.08 × ΔT)**."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A coil cools 1,000 CFM of air by 20°F. How much sensible heat is it removing?",
+        "answer": 21600,
+        "tolerance": 100,
+        "unit": "BTU/h",
+        "explain": "1.08 × 1,000 × 20 = 21,600 BTU/h of sensible heat."
+      },
+      {
+        "type": "numeric",
+        "prompt": "An electric heater adds 10,800 BTU/h to the air, and the air temperature rises 25°F. What is the airflow?",
+        "answer": 400,
+        "tolerance": 5,
+        "unit": "CFM",
+        "explain": "CFM = BTU/h ÷ (1.08 × ΔT) = 10,800 ÷ (1.08 × 25) = 10,800 ÷ 27 = 400 CFM."
+      }
+    ],
+    "flashcards": [
+      { "q": "Nominal cooling airflow?", "a": "About 400 CFM per ton; about 350 in humid climates." },
+      { "q": "What does MERV rate?", "a": "Filter efficiency, on a scale of 1 to 16. Higher catches smaller particles." },
+      { "q": "What is total external static pressure?", "a": "Supply plus return static at the unit, signs ignored, in in. w.c." },
+      { "q": "Typical cooling temperature split?", "a": "Roughly 16–22°F, lower in humid conditions." },
+      { "q": "Sensible heat formula?", "a": "BTU/h = 1.08 × CFM × ΔT." },
+      { "q": "High temperature split usually points to?", "a": "Low airflow." }
+    ]
+  },
+  {
+    "id": "t2-refrigerants",
+    "tier": 2,
+    "title": "Refrigerants and the rules",
+    "summary": "The refrigerant families, why the industry keeps changing them, and the laws you work under.",
+    "minutes": 9,
+    "tags": ["refrigerants", "epa608", "a2l"],
+    "why": "You will meet several refrigerants in a single week, each with its own pressures, oil and safety class. Handling them wrongly can damage equipment, hurt someone, or bring a federal fine.",
+    "objectives": [
+      "After this lesson you can name the refrigerant families and an example of each.",
+      "After this lesson you can explain the difference between ozone depletion and global warming potential.",
+      "After this lesson you can read an ASHRAE safety class such as A2L.",
+      "After this lesson you can describe the EPA Section 608 certification types."
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "Four families",
+        "body": "**CFCs** (such as R-12) contain chlorine and do the most damage to the ozone layer. They are long phased out.\n\n**HCFCs** (such as R-22) contain chlorine too, but do less ozone damage.\n\n**HFCs** (such as R-410A, R-134a and R-32) contain no chlorine and do not harm ozone, but many have a high global warming potential.\n\n**HFOs** (such as R-1234yf) have no ozone impact and a very low global warming potential."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each refrigerant to its family.",
+        "pairs": [
+          ["R-12", "CFC"],
+          ["R-22", "HCFC"],
+          ["R-410A", "HFC"],
+          ["R-1234yf", "HFO"]
+        ],
+        "explain": "R-12 is a CFC, R-22 an HCFC, R-410A an HFC blend, and R-1234yf an HFO."
+      },
+      {
+        "type": "concept",
+        "title": "Ozone depletion and GWP",
+        "body": "**Ozone depletion potential (ODP)** measures harm to the ozone layer high in the atmosphere. **Chlorine** is the culprit, so CFCs and HCFCs have an ODP and HFCs and HFOs do not.\n\n**Global warming potential (GWP)** measures how much heat a gas traps compared with carbon dioxide, which is 1. R-410A has a GWP of about **2,088**. These are two separate problems, and a refrigerant can be fine on one and poor on the other."
+      },
+      {
+        "type": "mcq",
+        "prompt": "R-410A does not deplete the ozone layer. Why is it being phased down anyway?",
+        "choices": [
+          "It contains chlorine",
+          "It has a high global warming potential",
+          "It is highly toxic",
+          "It cannot be recovered"
+        ],
+        "answer": 1,
+        "explain": "R-410A has zero ozone depletion potential but a GWP of about 2,088, so US law is phasing down its production and use in new equipment."
+      },
+      {
+        "type": "concept",
+        "title": "From R-22 to R-410A to A2Ls",
+        "body": "**R-22** was the residential standard for decades. US production and import ended on **January 1, 2020**; existing systems can still be serviced with recovered or stockpiled refrigerant.\n\n**R-410A** replaced it and runs at much higher pressures. New residential equipment is now moving to lower-GWP refrigerants: **R-454B** (GWP about 466) and **R-32** (GWP about 675). Both are classed **A2L**, meaning mildly flammable."
+      },
+      {
+        "type": "order",
+        "prompt": "Put these refrigerants in order from the earliest in common use to the newest.",
+        "items": ["R-12", "R-22", "R-410A", "R-454B"],
+        "explain": "R-12 (a CFC, used mainly in refrigeration and auto AC) came first, then R-22, then R-410A, and now lower-GWP A2Ls such as R-454B and R-32."
+      },
+      {
+        "type": "concept",
+        "title": "ASHRAE safety classes",
+        "body": "Each refrigerant has a safety class made of a letter and a number.\n\nThe **letter** is toxicity: **A** is lower toxicity, **B** is higher toxicity.\n\nThe **number** is flammability: **1** no flame propagation, **2L** lower flammability and slow burning, **2** flammable, **3** higher flammability.\n\nR-410A and R-22 are **A1**. R-454B and R-32 are **A2L**. Propane (R-290) is **A3**.",
+        "tip": "A2L work calls for tools rated for flammable refrigerants, good ventilation, and no ignition sources nearby. Follow the equipment manufacturer's instructions."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each refrigerant to its safety class.",
+        "pairs": [
+          ["R-410A", "A1"],
+          ["R-32", "A2L"],
+          ["R-290 (propane)", "A3"],
+          ["R-717 (ammonia)", "B2L"]
+        ],
+        "explain": "A1 is lower toxicity and non-flammable, A2L is lower toxicity and mildly flammable, A3 is lower toxicity and highly flammable. Ammonia is higher toxicity, so it carries a B."
+      },
+      {
+        "type": "concept",
+        "title": "Never vent",
+        "body": "Under **Section 608 of the Clean Air Act**, it is illegal to knowingly release refrigerant to the atmosphere while servicing or disposing of equipment. This covers CFCs, HCFCs and HFCs and their substitute blends.\n\nRefrigerant must be **recovered** with approved equipment. Fines can be very large, per day and per violation."
+      },
+      {
+        "type": "concept",
+        "title": "EPA 608 certification",
+        "body": "Anyone who opens a refrigerant circuit or buys regulated refrigerant must hold **EPA Section 608 certification**.\n\n**Type I**: small appliances, factory sealed with 5 lb or less.\n\n**Type II**: high-pressure equipment, which includes residential and commercial AC and most refrigeration.\n\n**Type III**: low-pressure equipment such as some chillers.\n\n**Universal**: all three. Every type also requires passing the **Core** section."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which EPA 608 certification type covers servicing a residential split-system air conditioner?",
+        "choices": ["Type I", "Type II", "Type III", "No certification is needed"],
+        "answer": 1,
+        "explain": "Residential split systems are high-pressure equipment and hold more than 5 lb of refrigerant, so Type II (or Universal) is required."
+      },
+      {
+        "type": "concept",
+        "title": "Do not mix; match the oil",
+        "body": "**Never mix refrigerants** in a system or a recovery cylinder. A mix has unknown pressures, performs unpredictably, and usually cannot be reclaimed. Use a dedicated recovery cylinder for each refrigerant.\n\nOil matters too. R-22 systems generally use **mineral oil** (or alkylbenzene). HFC systems such as R-410A use **POE oil**. POE absorbs moisture from the air very quickly, so keep containers sealed and systems closed."
+      },
+      {
+        "type": "tf",
+        "prompt": "If an R-22 system is low, it is acceptable to top it off with R-410A since both are used in air conditioners.",
+        "answer": false,
+        "explain": "Never mix refrigerants. R-410A runs at far higher pressures and uses a different oil. It cannot be added to R-22 equipment."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Why must POE oil containers be kept tightly sealed?",
+        "choices": [
+          "POE evaporates quickly",
+          "POE readily absorbs moisture from the air",
+          "POE is flammable at room temperature",
+          "POE turns solid in sunlight"
+        ],
+        "answer": 1,
+        "explain": "POE is hygroscopic: it pulls moisture out of the air. Moisture in a system forms acid and damages the compressor."
+      }
+    ],
+    "flashcards": [
+      { "q": "Which element in refrigerants damages ozone?", "a": "Chlorine, found in CFCs and HCFCs." },
+      { "q": "What does GWP compare a gas to?", "a": "Carbon dioxide, which has a GWP of 1." },
+      { "q": "What does A2L mean?", "a": "Lower toxicity, lower flammability (mildly flammable)." },
+      { "q": "Two A2L replacements for R-410A?", "a": "R-454B and R-32." },
+      { "q": "EPA 608 type for residential split AC?", "a": "Type II (or Universal)." },
+      { "q": "Oil for R-410A vs R-22?", "a": "R-410A uses POE. R-22 generally uses mineral oil." }
+    ]
+  }
+]

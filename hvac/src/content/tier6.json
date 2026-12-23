@@ -1,0 +1,657 @@
+[
+  {
+    "id": "t6-ph-diagram",
+    "tier": 6,
+    "title": "The pressure-enthalpy diagram",
+    "summary": "Plot the refrigeration cycle on a P-H chart and read capacity, compressor work and mass flow from it.",
+    "minutes": 9,
+    "tags": ["cycle", "heat", "pressure"],
+    "why": "The P-H diagram turns gauge and thermometer readings into BTUs. It shows exactly why a change in subcooling, superheat or head pressure changes capacity and power.",
+    "objectives": [
+      "Identify the regions and lines of a P-H diagram",
+      "Plot the four processes of the cycle",
+      "Calculate net refrigeration effect, heat of compression and heat of rejection",
+      "Calculate mass flow per ton from net refrigeration effect"
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "Reading the chart",
+        "body": "A **pressure-enthalpy (P-H) diagram** plots absolute pressure up the side and **enthalpy**, the heat content in BTU per pound, along the bottom.\n\nThe curve in the middle is the **saturation dome**. Left of the dome the refrigerant is **subcooled liquid**. Right of it is **superheated vapor**. Inside the dome it is a mix of liquid and vapor. The top of the dome is the critical point.",
+        "visual": "saturation"
+      },
+      {
+        "type": "match",
+        "prompt": "Match each region of the P-H diagram to the state of the refrigerant.",
+        "pairs": [
+          ["Left of the dome", "Subcooled liquid"],
+          ["Inside the dome", "Liquid and vapor mix"],
+          ["Right of the dome", "Superheated vapor"],
+          ["Left edge of the dome", "Saturated liquid"]
+        ],
+        "explain": "The dome's left edge is the saturated liquid line and its right edge is the saturated vapor line. Subcooled liquid lies to the left and superheated vapor to the right."
+      },
+      {
+        "type": "concept",
+        "title": "Plotting the cycle",
+        "body": "The cycle is a four-sided loop. **Compression** runs up and to the right: pressure and enthalpy both rise. **Heat rejection** runs left along the high pressure line: desuperheat, condense, then subcool.\n\n**Expansion** drops straight down, because the metering device changes pressure but adds or removes no heat: **enthalpy stays constant**. **Evaporation** runs right along the low pressure line, through the dome and out into superheat.",
+        "visual": "cycle"
+      },
+      {
+        "type": "order",
+        "prompt": "Starting at the compressor outlet, put what happens along the high pressure line in order.",
+        "items": [
+          "Hot gas desuperheats",
+          "Vapor condenses to liquid",
+          "Liquid subcools",
+          "Liquid expands at constant enthalpy"
+        ],
+        "explain": "Discharge gas first loses its superheat, then condenses across the dome, then subcools to the left of the dome before dropping straight down through the metering device."
+      },
+      {
+        "type": "tf",
+        "prompt": "On a P-H diagram, the expansion process is drawn as a vertical line.",
+        "answer": true,
+        "explain": "Expansion happens at constant enthalpy. Pressure falls while enthalpy stays the same, so the line goes straight down. Some liquid flashes to vapor to cool the rest."
+      },
+      {
+        "type": "concept",
+        "title": "Three key numbers",
+        "body": "**Net refrigeration effect (NRE)** is the heat each pound picks up in the evaporator: enthalpy leaving the evaporator minus enthalpy entering it.\n\n**Heat of compression** is the energy the compressor adds: enthalpy leaving the compressor minus enthalpy entering it.\n\n**Heat of rejection** is what the condenser must remove. It equals **NRE + heat of compression**, because everything picked up has to be thrown away."
+      },
+      {
+        "type": "numeric",
+        "prompt": "Refrigerant enters the evaporator at 45 BTU/lb and leaves at 110 BTU/lb. What is the net refrigeration effect?",
+        "answer": 65,
+        "tolerance": 0.5,
+        "unit": "BTU/lb",
+        "explain": "NRE = enthalpy out − enthalpy in = 110 − 45 = 65 BTU/lb."
+      },
+      {
+        "type": "numeric",
+        "prompt": "In the same system, vapor enters the compressor at 110 BTU/lb and leaves at 125 BTU/lb. With an NRE of 65 BTU/lb, what is the heat of rejection?",
+        "answer": 80,
+        "tolerance": 0.5,
+        "unit": "BTU/lb",
+        "explain": "Heat of compression = 125 − 110 = 15 BTU/lb. Heat of rejection = NRE + heat of compression = 65 + 15 = 80 BTU/lb. That matches 125 − 45 across the condenser."
+      },
+      {
+        "type": "concept",
+        "title": "Mass flow per ton",
+        "body": "One ton is 12,000 BTU/h, which is **200 BTU per minute**. So the refrigerant flow needed for each ton is:\n\n**lb/min per ton = 200 ÷ NRE**\n\nA bigger NRE means each pound does more work, so the compressor has to move fewer pounds for the same capacity."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A system has a net refrigeration effect of 50 BTU/lb. How many pounds per minute must circulate for each ton?",
+        "answer": 4,
+        "tolerance": 0.05,
+        "unit": "lb/min",
+        "explain": "200 ÷ 50 = 4 lb/min per ton."
+      },
+      {
+        "type": "concept",
+        "title": "What changes capacity",
+        "body": "**More subcooling** moves the expansion line to the left. The refrigerant enters the evaporator with less flash gas, so NRE grows and capacity goes up for the same mass flow.\n\nA **higher compression ratio** hurts twice. The compression line gets longer, so the compressor uses more energy per pound and discharge runs hotter. The compressor also pumps fewer pounds per minute, so capacity falls.",
+        "tip": "This is why a dirty condenser or a low suction pressure costs both capacity and power at the same time."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Liquid subcooling increases from 5°F to 15°F with nothing else changed. What happens on the P-H diagram?",
+        "choices": [
+          "The expansion line moves left and net refrigeration effect increases",
+          "The expansion line moves right and net refrigeration effect decreases",
+          "The compression line gets longer",
+          "Nothing changes because subcooling is outside the dome"
+        ],
+        "answer": 0,
+        "explain": "Colder liquid has less enthalpy, so the refrigerant enters the evaporator further left with less flash gas. Each pound can absorb more heat."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Head pressure rises while suction pressure stays the same. What does the P-H diagram show?",
+        "choices": [
+          "More heat of compression per pound and less net refrigeration effect",
+          "Less heat of compression and more net refrigeration effect",
+          "No change, because the evaporator pressure is the same",
+          "A shorter compression line"
+        ],
+        "answer": 0,
+        "explain": "The compression line reaches higher, so work per pound rises. Liquid leaves the condenser warmer, so the expansion line moves right and NRE shrinks. The compressor also moves less mass."
+      }
+    ],
+    "flashcards": [
+      { "q": "What are the axes of a P-H diagram?", "a": "Absolute pressure (vertical) and enthalpy in BTU/lb (horizontal)." },
+      { "q": "How is expansion drawn on a P-H diagram?", "a": "A vertical line down: constant enthalpy." },
+      { "q": "Net refrigeration effect?", "a": "Enthalpy leaving the evaporator minus enthalpy entering it, in BTU/lb." },
+      { "q": "Heat of rejection equals?", "a": "Net refrigeration effect + heat of compression." },
+      { "q": "Mass flow per ton?", "a": "lb/min per ton = 200 ÷ NRE." },
+      { "q": "How does subcooling affect capacity?", "a": "More subcooling means less flash gas and a larger refrigeration effect per pound." }
+    ]
+  },
+  {
+    "id": "t6-inverter-vrf",
+    "tier": 6,
+    "title": "Inverter and VRF systems",
+    "summary": "How variable speed and VRF systems control themselves, and why they are charged and diagnosed differently.",
+    "minutes": 8,
+    "tags": ["vrf", "controls", "charging"],
+    "why": "Inverter and VRF equipment changes its own operating point every few seconds. The rules of thumb for fixed speed systems give wrong answers here, and the manufacturer's data is the only reliable guide.",
+    "objectives": [
+      "Explain how an inverter compressor and EEVs match capacity to load",
+      "Tell heat pump VRF from heat recovery VRF",
+      "Calculate additional charge from liquid line length",
+      "Use manufacturer service tools and fault codes instead of rules of thumb"
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "Variable speed compressors",
+        "body": "An **inverter** drive converts incoming AC power to DC, then builds a new variable-frequency output for the compressor motor. Changing the frequency changes compressor speed, so capacity follows the load instead of cycling on and off.\n\nThe result is long, steady run times, tighter temperature control and better part-load efficiency.",
+        "tip": "Inverter boards hold a DC charge after power is removed. Wait the time stated on the unit and verify with a meter before touching the drive."
+      },
+      {
+        "type": "mcq",
+        "prompt": "How does an inverter system reduce capacity at light load?",
+        "choices": [
+          "It slows the compressor by lowering the frequency sent to the motor",
+          "It cycles the compressor on and off more often",
+          "It closes a damper on the outdoor coil",
+          "It raises head pressure"
+        ],
+        "answer": 0,
+        "explain": "The drive changes output frequency to change motor speed. A slower compressor moves less refrigerant, which lowers capacity without stopping."
+      },
+      {
+        "type": "concept",
+        "title": "EEVs and sensors",
+        "body": "An **electronic expansion valve (EEV)** is opened and closed in small steps by a stepper motor under control of the board. The board decides the position from **thermistors**, which change resistance with temperature, and **pressure transducers**, which send a voltage signal that follows pressure.\n\nA wrong sensor reading gives a wrong valve position. Check sensors against the manufacturer's resistance and voltage tables before condemning a valve or board."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each component to what it does.",
+        "pairs": [
+          ["Inverter drive", "Varies compressor speed"],
+          ["EEV", "Meters refrigerant in small steps"],
+          ["Thermistor", "Changes resistance with temperature"],
+          ["Pressure transducer", "Sends a voltage that follows pressure"]
+        ],
+        "explain": "The drive sets speed, the EEV meters refrigerant, and the thermistors and transducers tell the board what is happening."
+      },
+      {
+        "type": "concept",
+        "title": "Heat pump and heat recovery VRF",
+        "body": "A **VRF** (variable refrigerant flow) system connects many indoor units to one outdoor unit or bank. In a **heat pump** VRF, all indoor units are in the same mode at one time: all cooling or all heating.\n\nA **heat recovery** VRF can heat some zones while cooling others. **Branch selector boxes** route hot gas or liquid to each zone, and heat taken from the cooling zones is moved to the heating zones instead of being rejected outdoors."
+      },
+      {
+        "type": "mcq",
+        "prompt": "An office needs cooling in its server room while perimeter offices need heating. Which system can do both at once from one outdoor unit?",
+        "choices": [
+          "Heat recovery VRF with branch selector boxes",
+          "Heat pump VRF",
+          "Any inverter mini-split",
+          "A single-zone heat pump"
+        ],
+        "answer": 0,
+        "explain": "Heat recovery systems use branch selector boxes to give each zone heating or cooling independently. A heat pump VRF runs all zones in one mode."
+      },
+      {
+        "type": "concept",
+        "title": "Communication wiring",
+        "body": "VRF units talk to each other over low voltage **communication wiring**. A wiring fault is as serious as a piping fault.\n\nUse the cable type the manufacturer specifies, often two-conductor shielded. Follow the allowed layout, usually a daisy chain from unit to unit, and ground the shield only where instructed. Keep it away from line voltage wiring, and set each unit's address as the manual directs.",
+        "tip": "Many startup problems on VRF jobs are communication wiring or addressing errors. Check them before suspecting refrigerant."
+      },
+      {
+        "type": "concept",
+        "title": "Charge by weight",
+        "body": "These systems are **charged by weight**. The outdoor unit ships with a factory charge for a stated line length. You add refrigerant for the extra liquid line, using the manufacturer's ounces per foot for each pipe size, plus any additions listed for indoor units.\n\nMeasure and record the actual pipe lengths, do the calculation, weigh the charge in and write the total on the unit label."
+      },
+      {
+        "type": "numeric",
+        "prompt": "The installation manual calls for 0.6 oz of additional refrigerant per foot of liquid line beyond what the factory charge covers. You have 120 ft of additional liquid line. How much do you add?",
+        "answer": 72,
+        "tolerance": 0.5,
+        "unit": "oz",
+        "explain": "120 ft × 0.6 oz/ft = 72 oz, which is 4.5 lb. Use the manual's figure for each pipe size on a real job."
+      },
+      {
+        "type": "tf",
+        "prompt": "You can confirm the charge on an inverter system by checking for a cold, sweating suction line at the outdoor unit.",
+        "answer": false,
+        "explain": "The system changes compressor speed and EEV position constantly, so suction temperature and pressure move with it. \"Beer-can cold\" and fixed superheat or subcooling targets do not apply. Weigh the charge and use the manufacturer's check procedure."
+      },
+      {
+        "type": "concept",
+        "title": "Oil return and service tools",
+        "body": "At low speed, refrigerant moves too slowly to carry oil back through long pipe runs. The system periodically runs an **oil return cycle**: it speeds up and opens valves to sweep oil back to the compressor. Noises and brief temperature changes during this cycle are normal.\n\nFor diagnosis, use the **fault codes** and the **manufacturer's service tool** or app. They show sensor readings, valve positions and compressor speed that gauges alone cannot."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A customer reports that their VRF system makes a rushing sound for a few minutes every several hours, then returns to normal. No fault codes are stored. What is the most likely explanation?",
+        "choices": [
+          "A normal oil return cycle",
+          "A failed compressor",
+          "A refrigerant leak",
+          "A communication wiring fault"
+        ],
+        "answer": 0,
+        "explain": "Oil return cycles are part of normal operation. Confirm with the service tool or the operation data in the manual before looking for a fault."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A VRF outdoor unit shows a fault code. What is the best first step?",
+        "choices": [
+          "Look the code up in the manufacturer's service information and read the system data with the service tool",
+          "Connect gauges and add refrigerant until pressures look normal",
+          "Power cycle the unit until the code clears",
+          "Replace the main board"
+        ],
+        "answer": 0,
+        "explain": "The code and the stored data point to a specific circuit or sensor. Guessing, or clearing the code without recording it, loses the evidence."
+      }
+    ],
+    "flashcards": [
+      { "q": "How does an inverter change capacity?", "a": "It varies the frequency to the compressor motor, which changes its speed." },
+      { "q": "Heat pump VRF vs heat recovery VRF?", "a": "Heat pump: all zones in one mode. Heat recovery: heating and cooling at the same time." },
+      { "q": "What does a branch selector box do?", "a": "Routes refrigerant so each zone on a heat recovery system can heat or cool." },
+      { "q": "How are VRF systems charged?", "a": "By weight: factory charge plus additions calculated from liquid line length and size." },
+      { "q": "What is an oil return cycle?", "a": "A periodic high-flow run that sweeps oil back to the compressor. It is normal." },
+      { "q": "What does an EEV use to position itself?", "a": "A stepper motor, driven by the board from thermistor and transducer readings." }
+    ]
+  },
+  {
+    "id": "t6-commissioning",
+    "tier": 6,
+    "title": "Commissioning and measured performance",
+    "summary": "Prove a system delivers its rated capacity and efficiency, and leave a record others can use.",
+    "minutes": 9,
+    "tags": ["commissioning", "airflow", "gas-heat"],
+    "why": "A system that runs is not the same as a system that performs. Measuring delivered capacity and recording it protects the customer, the equipment and your reputation.",
+    "objectives": [
+      "List what to verify at commissioning",
+      "Calculate delivered capacity from airflow and enthalpy change",
+      "Explain EER, SEER2, COP and HSPF2 and calculate COP",
+      "Interpret basic combustion analysis readings"
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "What commissioning verifies",
+        "body": "**Commissioning** means measuring that the installed system does what it was designed to do. The core checks are **airflow**, **static pressure**, **refrigerant charge** and, on fuel-burning equipment, **combustion**.\n\nOrder matters. Airflow comes first, because charge readings and temperature rise mean nothing if airflow is wrong."
+      },
+      {
+        "type": "order",
+        "prompt": "Put these cooling commissioning steps in a sensible order.",
+        "items": [
+          "Confirm filters, coil and ducts are clean and open",
+          "Measure static pressure and set airflow",
+          "Check refrigerant charge",
+          "Measure delivered capacity",
+          "Record the readings as a baseline"
+        ],
+        "explain": "Fix the air side first, then set charge with correct airflow, then measure what the system delivers, then document it."
+      },
+      {
+        "type": "concept",
+        "title": "Delivered capacity",
+        "body": "Total cooling capacity can be measured on the air side:\n\n**BTU/h = 4.5 × CFM × Δh**\n\nΔh is the change in air **enthalpy** across the coil in BTU per pound of dry air. You get enthalpy from the wet-bulb temperature of the return and supply air using a psychrometric chart or app. The 4.5 factor is for standard air, so it shifts at high altitude.",
+        "tip": "The result is only as good as your airflow number. Measure CFM. Do not assume 400 per ton."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A system moves 1,200 CFM. Return air enthalpy is 28.5 BTU/lb and supply air enthalpy is 22.5 BTU/lb. What is the delivered total capacity?",
+        "answer": 32400,
+        "tolerance": 100,
+        "unit": "BTU/h",
+        "explain": "Δh = 28.5 − 22.5 = 6 BTU/lb. 4.5 × 1,200 × 6 = 32,400 BTU/h, or 2.7 tons."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A 3-ton system (36,000 BTU/h nominal) measures 27,000 BTU/h delivered in mild weather with correct airflow and charge. What is the best next step?",
+        "choices": [
+          "Compare the result with the manufacturer's expanded performance data for the measured conditions",
+          "Add refrigerant until capacity reaches 36,000 BTU/h",
+          "Replace the compressor",
+          "Increase the blower speed to maximum"
+        ],
+        "answer": 0,
+        "explain": "Nominal capacity applies only at rating conditions. Real capacity changes with outdoor temperature and indoor wet bulb, so judge the measurement against the manufacturer's data for those conditions."
+      },
+      {
+        "type": "concept",
+        "title": "Efficiency ratings",
+        "body": "**EER** is cooling output in BTU/h divided by input in watts at one fixed condition. **SEER2** is a seasonal cooling rating in BTU per watt-hour, tested under the current procedure with a higher external static pressure than the old SEER test.\n\n**HSPF2** is the seasonal heating rating for heat pumps, also in BTU per watt-hour. **COP** is output divided by input **in the same units**, so it has no units. To convert, 1 kW = 3,412 BTU/h."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each rating to what it describes.",
+        "pairs": [
+          ["EER", "Cooling BTU/h per watt at one condition"],
+          ["SEER2", "Seasonal cooling efficiency"],
+          ["HSPF2", "Seasonal heat pump heating efficiency"],
+          ["COP", "Output ÷ input in the same units"]
+        ],
+        "explain": "EER is a single-point cooling rating, SEER2 and HSPF2 are seasonal ratings, and COP is a unitless ratio."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A heat pump delivers 36,000 BTU/h of heat while drawing 3 kW. What is its COP?",
+        "answer": 3.52,
+        "tolerance": 0.05,
+        "unit": "",
+        "explain": "Input = 3 kW × 3,412 = 10,236 BTU/h. COP = 36,000 ÷ 10,236 = about 3.52."
+      },
+      {
+        "type": "tf",
+        "prompt": "A heat pump with a COP of 3 delivers three times as much heat energy as the electrical energy it uses.",
+        "answer": true,
+        "explain": "COP is output divided by input. The extra heat is moved from outdoors, not created. Electric resistance heat has a COP of 1."
+      },
+      {
+        "type": "concept",
+        "title": "Combustion analysis basics",
+        "body": "A combustion analyzer reads the flue gas. **O2** shows how much excess air the burner has. **CO air-free** is the carbon monoxide reading corrected to remove dilution from excess air, so readings can be compared fairly. **Stack temperature** shows how much heat is leaving up the flue.\n\nAcceptable ranges depend on the appliance type. Use the manufacturer's values. High or rising CO means stop and find the cause.",
+        "tip": "Watch the trend as well as the number. CO that keeps climbing as the appliance warms up is a warning even if it starts low."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What is the point of the CO air-free reading?",
+        "choices": [
+          "It corrects CO for excess air dilution so readings can be compared",
+          "It measures CO in the room air",
+          "It shows how much oxygen the burner uses",
+          "It is the CO reading with the burner off"
+        ],
+        "answer": 0,
+        "explain": "Excess air dilutes the flue sample and makes raw CO look lower. The air-free value removes that effect by calculation, using the O2 reading."
+      },
+      {
+        "type": "concept",
+        "title": "Document the baseline",
+        "body": "Write the readings down: static pressures, airflow, temperatures, pressures, superheat and subcooling, amp draws, combustion numbers and the conditions on the day.\n\nThis **baseline** is what the next technician compares against. A change from baseline finds a developing problem far faster than starting from nothing. Leave a copy with the equipment and one in the job file."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Why record indoor and outdoor conditions along with the system readings?",
+        "choices": [
+          "Pressures, capacity and efficiency all change with conditions, so readings cannot be compared without them",
+          "It is only needed for warranty paperwork",
+          "Conditions do not affect the readings, but it looks thorough",
+          "So the thermostat can be recalibrated"
+        ],
+        "answer": 0,
+        "explain": "A suction pressure or capacity number means little without the outdoor temperature and indoor wet bulb it was taken at."
+      }
+    ],
+    "flashcards": [
+      { "q": "Total capacity from the air side?", "a": "BTU/h = 4.5 × CFM × Δh (enthalpy change in BTU/lb)." },
+      { "q": "What is COP?", "a": "Output ÷ input in the same units. It has no units." },
+      { "q": "kW to BTU/h?", "a": "1 kW = 3,412 BTU/h." },
+      { "q": "What is EER?", "a": "Cooling BTU/h ÷ watts at one fixed test condition." },
+      { "q": "What comes first at commissioning?", "a": "Airflow. Charge and temperature readings depend on it." },
+      { "q": "What is CO air-free?", "a": "CO corrected for excess air dilution, so readings can be compared." }
+    ]
+  },
+  {
+    "id": "t6-load-design",
+    "tier": 6,
+    "title": "Load calculation and system design",
+    "summary": "How loads are calculated, how equipment and ducts are selected, and why bigger is not better.",
+    "minutes": 9,
+    "tags": ["load-calc", "ducts", "psychrometrics"],
+    "why": "Most comfort complaints trace back to design: equipment sized by rule of thumb and ducts sized by habit. Knowing the design process lets you spot the real cause and quote the right replacement.",
+    "objectives": [
+      "Name what each ACCA manual is for",
+      "Explain why oversized equipment short cycles and controls humidity poorly",
+      "Calculate sensible heat ratio and latent capacity",
+      "Calculate a duct friction rate and a basic ventilation rate"
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "The design manuals",
+        "body": "Residential design follows a set of ACCA manuals. **Manual J** calculates the heating and cooling **load** of the house. **Manual S** selects **equipment** to match that load. **Manual D** sizes the **ducts**. **Manual T** selects the **registers and grilles**.\n\nEach step uses the one before it. A duct design based on a guessed load is still a guess."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each ACCA manual to its purpose.",
+        "pairs": [
+          ["Manual J", "Heating and cooling load"],
+          ["Manual S", "Equipment selection"],
+          ["Manual D", "Duct design"],
+          ["Manual T", "Registers, grilles and diffusers"]
+        ],
+        "explain": "J is the load, S is the equipment selection, D is the ducts and T is the air terminals."
+      },
+      {
+        "type": "concept",
+        "title": "What drives the load",
+        "body": "A load calculation adds up heat moving through the building at **design conditions**: outdoor temperatures that are exceeded only a small part of the year, not record extremes, and standard indoor setpoints.\n\nThe main drivers are **windows** (size, type, direction and shading), **insulation** levels, and **infiltration** of outdoor air. Duct losses, people and appliances add to it. Square feet per ton ignores all of these.",
+        "tip": "Two houses of the same size can differ by a ton or more. Window area facing west and air leakage are the usual reasons."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which change usually reduces a home's cooling load the most?",
+        "choices": [
+          "Shading or upgrading large west-facing windows and sealing air leaks",
+          "Painting the interior walls a lighter color",
+          "Installing a larger return grille",
+          "Raising the blower speed"
+        ],
+        "answer": 0,
+        "explain": "Solar gain through glass and infiltration are major load drivers. Grilles and blower speed affect delivery, not the load itself."
+      },
+      {
+        "type": "concept",
+        "title": "Why oversizing hurts",
+        "body": "Oversized cooling equipment satisfies the thermostat quickly and shuts off. These **short cycles** end before the coil has been cold and wet long enough to remove much moisture, so the house feels cool but clammy.\n\nShort cycling also adds wear, noise and temperature swings. Manual S limits how far above the calculated load you may select. For single-speed cooling the limit is modest, with more allowance for multi-stage, variable speed and heat pump equipment."
+      },
+      {
+        "type": "tf",
+        "prompt": "Installing an air conditioner one size larger than the load improves humidity control.",
+        "answer": false,
+        "explain": "It makes humidity control worse. The larger unit runs shorter cycles, and moisture removal needs run time. Much of the water on the coil re-evaporates when the unit stops."
+      },
+      {
+        "type": "concept",
+        "title": "Sensible heat ratio",
+        "body": "Total cooling capacity has two parts. **Sensible** capacity lowers air temperature. **Latent** capacity removes moisture.\n\n**Sensible heat ratio (SHR)** = sensible capacity ÷ total capacity. The equipment's SHR at your design conditions has to suit the house: a humid climate needs more latent capacity, which means a lower SHR. Manual S checks sensible and latent capacity separately against the load."
+      },
+      {
+        "type": "numeric",
+        "prompt": "At design conditions a system delivers 36,000 BTU/h total, of which 27,000 BTU/h is sensible. What is its sensible heat ratio?",
+        "answer": 0.75,
+        "tolerance": 0.01,
+        "unit": "",
+        "explain": "SHR = sensible ÷ total = 27,000 ÷ 36,000 = 0.75."
+      },
+      {
+        "type": "numeric",
+        "prompt": "For the same system (36,000 BTU/h total, 27,000 BTU/h sensible), what is the latent capacity?",
+        "answer": 9000,
+        "tolerance": 50,
+        "unit": "BTU/h",
+        "explain": "Latent = total − sensible = 36,000 − 27,000 = 9,000 BTU/h."
+      },
+      {
+        "type": "concept",
+        "title": "Duct friction rate",
+        "body": "Manual D starts from the blower's external static pressure. Subtract the pressure drops of the coil, filter, registers and other components. What is left is the **available static pressure** for the duct itself.\n\n**Friction rate** = available static pressure × 100 ÷ **total effective length**. Total effective length is the longest supply run plus the longest return run, with fittings counted as equivalent feet of straight duct. The friction rate then sets each duct size for its CFM."
+      },
+      {
+        "type": "numeric",
+        "prompt": "Available static pressure is 0.20 in. w.c. and total effective length is 250 ft. What is the design friction rate per 100 ft?",
+        "answer": 0.08,
+        "tolerance": 0.005,
+        "unit": "in. w.c.",
+        "explain": "Friction rate = 0.20 × 100 ÷ 250 = 0.08 in. w.c. per 100 ft."
+      },
+      {
+        "type": "concept",
+        "title": "Ventilation and ASHRAE 62.2",
+        "body": "Tight houses need planned fresh air. **ASHRAE 62.2** is the residential ventilation standard. Its basic whole-house rate is:\n\n**CFM = 0.03 × floor area + 7.5 × (bedrooms + 1)**\n\nThe standard allows credit for measured infiltration and also sets local exhaust rates for kitchens and bathrooms. Local code decides which edition applies. Ventilation air is part of the load, so it belongs in the Manual J calculation."
+      },
+      {
+        "type": "numeric",
+        "prompt": "Using the basic ASHRAE 62.2 formula, what whole-house ventilation rate does a 2,000 sq ft, 3-bedroom house need before any infiltration credit?",
+        "answer": 90,
+        "tolerance": 1,
+        "unit": "CFM",
+        "explain": "0.03 × 2,000 = 60. 7.5 × (3 + 1) = 30. Total = 90 CFM."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A homeowner wants to replace a 4-ton unit with a 5-ton unit because two rooms are always hot. What is the best response?",
+        "choices": [
+          "Calculate the load and check duct airflow to those rooms before deciding on size",
+          "Install the 5-ton unit, since more capacity fixes hot rooms",
+          "Install a 5-ton unit and lower the blower speed",
+          "Add refrigerant to the existing unit"
+        ],
+        "answer": 0,
+        "explain": "Hot rooms are usually an air delivery or load problem in those rooms. A larger unit on the same ducts raises static pressure, short cycles and often leaves the same rooms hot."
+      }
+    ],
+    "flashcards": [
+      { "q": "Manual J?", "a": "Calculates the heating and cooling load of the building." },
+      { "q": "Manual S?", "a": "Selects equipment to match the calculated load." },
+      { "q": "Manual D?", "a": "Sizes the duct system." },
+      { "q": "Sensible heat ratio?", "a": "Sensible capacity ÷ total capacity." },
+      { "q": "Friction rate formula?", "a": "Available static pressure × 100 ÷ total effective length." },
+      { "q": "ASHRAE 62.2 basic whole-house rate?", "a": "CFM = 0.03 × floor area + 7.5 × (bedrooms + 1)." }
+    ]
+  },
+  {
+    "id": "t6-chillers-hydronics",
+    "tier": 6,
+    "title": "Chillers and hydronics",
+    "summary": "Chilled water loops, the water-side capacity formula, cooling towers, chiller types and key safeties.",
+    "minutes": 9,
+    "tags": ["chillers", "heat", "commercial-refrigeration"],
+    "why": "Large buildings move heat with water, not refrigerant lines. A few numbers, GPM and temperature difference, tell you the load on a chiller and whether its heat exchangers are clean.",
+    "objectives": [
+      "Trace the chilled water and condenser water loops",
+      "Calculate capacity from GPM and water temperature difference",
+      "Use approach temperature to judge heat exchanger condition",
+      "Describe chiller compressor types, purge units and freeze protection"
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "The chilled water loop",
+        "body": "A **chiller** cools water instead of air. In the **evaporator barrel**, refrigerant absorbs heat from the **chilled water**. Pumps send that water to air handlers and fan coils, where it picks up building heat and returns.\n\nA common design is **44°F supply** and **54°F return**, a **10°F ΔT**. In a water-cooled chiller, the **condenser barrel** passes the heat to a second loop, the condenser water, which goes to a cooling tower."
+      },
+      {
+        "type": "order",
+        "prompt": "Follow the heat out of a building served by a water-cooled chiller.",
+        "items": [
+          "Room air gives heat to chilled water at the air handler",
+          "Chilled water carries the heat to the evaporator barrel",
+          "Refrigerant absorbs the heat and is compressed",
+          "Refrigerant gives the heat to condenser water",
+          "The cooling tower rejects the heat outdoors"
+        ],
+        "explain": "Heat moves from air to chilled water, to refrigerant, to condenser water, and finally to the outdoor air at the tower."
+      },
+      {
+        "type": "concept",
+        "title": "The water-side formula",
+        "body": "For water, capacity is:\n\n**BTU/h = 500 × GPM × ΔT**\n\nThe 500 comes from 8.33 lb per gallon × 60 minutes per hour × 1 BTU per lb per °F. It applies to plain water. Glycol mixes use a lower factor.\n\nAt a 10°F ΔT, one ton needs 12,000 ÷ (500 × 10) = **2.4 GPM per ton**.",
+        "tip": "Quick version for plain water: GPM per ton = 24 ÷ ΔT."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A chiller has 240 GPM of chilled water entering at 54°F and leaving at 44°F. What is the load in tons?",
+        "answer": 100,
+        "tolerance": 1,
+        "unit": "tons",
+        "explain": "BTU/h = 500 × 240 × 10 = 1,200,000. 1,200,000 ÷ 12,000 = 100 tons."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A fan coil has 6 GPM of chilled water with an 8°F temperature rise. How much heat is it removing?",
+        "answer": 24000,
+        "tolerance": 100,
+        "unit": "BTU/h",
+        "explain": "500 × 6 × 8 = 24,000 BTU/h, or 2 tons."
+      },
+      {
+        "type": "concept",
+        "title": "Condenser water and towers",
+        "body": "The condenser must reject the building heat **plus the heat of compression**, roughly 15,000 BTU/h per ton. That is why condenser water flow is typically about **3 GPM per ton** at about a 10°F rise, with 85°F water from the tower as a common design point.\n\nA **cooling tower** cools water mostly by evaporating a small part of it. It can only approach the outdoor **wet-bulb** temperature, never go below it. Towers need water treatment and bleed-off to control scale and biological growth."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Why is condenser water flow per ton higher than chilled water flow per ton?",
+        "choices": [
+          "The condenser rejects the cooling load plus the heat of compression",
+          "Condenser water is colder than chilled water",
+          "Condenser pipes are always smaller",
+          "Cooling towers lose most of the flow to evaporation"
+        ],
+        "answer": 0,
+        "explain": "Heat rejected equals heat absorbed plus compressor work. At about 15,000 BTU/h per ton and a 10°F rise, flow works out to 3 GPM per ton."
+      },
+      {
+        "type": "concept",
+        "title": "Approach temperature",
+        "body": "**Approach** is how close two fluids in a heat exchanger get. **Evaporator approach** = leaving chilled water temperature − refrigerant saturation temperature. **Condenser approach** = refrigerant condensing temperature − leaving condenser water temperature.\n\nA clean barrel has a small approach, often just a few degrees. An approach that **grows over time** at the same load points to fouled or scaled tubes, low flow or, in the evaporator, low charge. Compare with the logged baseline."
+      },
+      {
+        "type": "numeric",
+        "prompt": "Chilled water leaves the evaporator at 44°F. Evaporator refrigerant saturation temperature is 40°F. What is the evaporator approach?",
+        "answer": 4,
+        "tolerance": 0.5,
+        "unit": "°F",
+        "explain": "Approach = leaving water temperature − saturation temperature = 44 − 40 = 4°F."
+      },
+      {
+        "type": "mcq",
+        "prompt": "At the same load, a chiller's condenser approach has risen from 3°F at startup to 9°F a year later. What is the most likely cause?",
+        "choices": [
+          "Fouled or scaled condenser tubes",
+          "Cleaner tubes than at startup",
+          "Lower outdoor wet-bulb temperature",
+          "Chilled water setpoint set too high"
+        ],
+        "answer": 0,
+        "explain": "Dirt and scale on the tubes resist heat transfer, so the refrigerant must run hotter than the water to reject the same heat. Non-condensables can raise it too."
+      },
+      {
+        "type": "concept",
+        "title": "Chiller compressor types",
+        "body": "**Scroll** chillers are the smallest and use several compressors that stage on and off. **Screw** chillers cover the middle range and unload with a slide valve or a variable speed drive. **Centrifugal** chillers handle the largest loads. They use a high-speed impeller and can **surge** if asked to lift too much pressure at low load.\n\nSome centrifugals are **low-pressure** machines whose evaporator runs in a vacuum. A leak pulls **air in** instead of letting refrigerant out, so they have a **purge unit** to remove air and moisture."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each term to its description.",
+        "pairs": [
+          ["Scroll chiller", "Small, stages multiple compressors"],
+          ["Screw chiller", "Mid-size, slide valve or VFD"],
+          ["Centrifugal chiller", "Largest loads, high-speed impeller"],
+          ["Purge unit", "Removes air from a low-pressure chiller"]
+        ],
+        "explain": "Scroll, screw and centrifugal cover small, medium and large capacities. Purge units remove non-condensables from machines that operate below atmospheric pressure."
+      },
+      {
+        "type": "concept",
+        "title": "Flow proof and freeze protection",
+        "body": "Water that stops moving in an evaporator barrel can freeze in seconds, and ice **splits tubes**. That puts water into the refrigerant circuit, one of the most expensive failures there is.\n\nChillers therefore prove flow with **flow switches** or differential pressure switches before they start, and they shut down on low leaving water temperature or low refrigerant temperature. Never bypass a flow switch to get a chiller running.",
+        "tip": "A purge unit that runs often is telling you there is a leak. Find it."
+      },
+      {
+        "type": "tf",
+        "prompt": "On a low-pressure chiller, a leak on the evaporator side usually draws air into the machine.",
+        "answer": true,
+        "explain": "The low side runs below atmospheric pressure, so air and moisture leak in. Air collects in the condenser and raises head pressure, which is why these machines have purge units."
+      }
+    ],
+    "flashcards": [
+      { "q": "Water-side capacity formula?", "a": "BTU/h = 500 × GPM × ΔT (plain water)." },
+      { "q": "Chilled water GPM per ton at 10°F ΔT?", "a": "About 2.4 GPM per ton." },
+      { "q": "Typical condenser water flow?", "a": "About 3 GPM per ton, because it also carries the heat of compression." },
+      { "q": "Evaporator approach?", "a": "Leaving chilled water temperature minus refrigerant saturation temperature." },
+      { "q": "What does a purge unit do?", "a": "Removes air and moisture that leak into a low-pressure chiller." },
+      { "q": "Why prove water flow before starting a chiller?", "a": "Without flow the evaporator can freeze and split tubes." }
+    ]
+  }
+]

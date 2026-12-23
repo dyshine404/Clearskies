@@ -1,0 +1,593 @@
+[
+  {
+    "id": "t1-safety",
+    "tier": 1,
+    "title": "Safety first",
+    "summary": "The hazards that hurt new techs most, and the habits that keep you going home in one piece.",
+    "minutes": 8,
+    "tags": ["safety"],
+    "why": "HVAC work puts you next to live electricity, pressurized refrigerant, ladders and hot attics every day. Good habits built now protect you for a whole career.",
+    "objectives": [
+      "After this lesson you can describe the steps of lockout/tagout and why you test before you touch.",
+      "After this lesson you can explain how refrigerant can cause frostbite and suffocation.",
+      "After this lesson you can choose basic PPE for common tasks.",
+      "After this lesson you can explain why a capacitor is dangerous with the power off."
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "Electricity is the big one",
+        "body": "Most serious HVAC injuries involve **electric shock**. It is the **current** passing through your body that does the damage, and far less than one amp across the chest can stop a heart.\n\nResidential equipment commonly runs on 120 V and 240 V. Either can kill. Wet hands, sweat and standing on damp ground all make a shock worse.",
+        "tip": "Treat every wire as live until your own meter proves it is dead."
+      },
+      {
+        "type": "concept",
+        "title": "Lockout/tagout",
+        "body": "**Lockout/tagout (LOTO)** means you shut off the power, put **your own lock** on the disconnect or breaker so nobody can turn it back on, and hang a **tag** saying who locked it and why.\n\nThen you **verify**: check your meter on a known live source, test the equipment, then check the meter on the live source again. This is often called **live-dead-live**."
+      },
+      {
+        "type": "order",
+        "prompt": "Put the lockout/tagout steps in order before working on a condensing unit.",
+        "items": [
+          "Shut off power at the disconnect or breaker",
+          "Apply your lock and tag",
+          "Prove your meter works on a known live source",
+          "Test the equipment terminals for voltage",
+          "Begin work once it reads zero"
+        ],
+        "explain": "Power off, lock and tag, then verify with a meter you know is working. Only a zero reading from a proven meter tells you it is safe to touch."
+      },
+      {
+        "type": "tf",
+        "prompt": "If the thermostat is set to OFF, the outdoor unit is safe to work on without checking for voltage.",
+        "answer": false,
+        "explain": "The thermostat only switches the low-voltage control circuit. Line voltage is still present at the unit until the disconnect or breaker is open, and you must still verify with a meter."
+      },
+      {
+        "type": "concept",
+        "title": "Capacitors hold a charge",
+        "body": "A **capacitor** stores electrical energy to help motors start and run. It can stay charged **after the power is off** and shock you when you touch its terminals.\n\nAfter lockout, discharge it with a proper resistor-type discharge tool, then confirm with your meter that the voltage across the terminals is zero. Do not short it with a screwdriver.",
+        "tip": "A swollen or leaking capacitor has failed. Replace it with one of the same microfarad rating and an equal or higher voltage rating."
+      },
+      {
+        "type": "mcq",
+        "prompt": "You have opened the disconnect and locked it out. What should you do before handling the run capacitor?",
+        "choices": [
+          "Discharge it safely and confirm zero volts with a meter",
+          "Nothing, it is safe once the power is off",
+          "Short the terminals with a screwdriver",
+          "Wait ten seconds, then pull the wires"
+        ],
+        "answer": 0,
+        "explain": "A capacitor can hold a charge with the power off. Discharge it through a suitable resistor tool and verify with a meter. Shorting it with a screwdriver can damage the capacitor and injure you."
+      },
+      {
+        "type": "concept",
+        "title": "Refrigerant: frostbite and suffocation",
+        "body": "Liquid refrigerant released to the open air boils instantly at a very low temperature. R-410A boils at about **-60°F** at atmospheric pressure, so liquid on skin or in an eye causes **frostbite** in a moment.\n\nRefrigerant vapor is **heavier than air**. In a pit, crawlspace or closed mechanical room it can push out the oxygen and cause **asphyxiation**, often with little warning.",
+        "tip": "Refrigerant exposed to an open flame or very hot surface can break down into toxic, corrosive gases. Ventilate and clear the area before brazing."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Why is a large refrigerant leak in a basement mechanical room especially dangerous?",
+        "choices": [
+          "The vapor rises and collects at the ceiling",
+          "The vapor is heavier than air and displaces oxygen near the floor",
+          "The vapor reacts with concrete",
+          "The vapor makes the room hotter"
+        ],
+        "answer": 1,
+        "explain": "Refrigerant vapor is heavier than air, so it settles in low spaces and pushes the oxygen out. Leave the space, ventilate it, and do not go back in until it is safe."
+      },
+      {
+        "type": "concept",
+        "title": "PPE for the job",
+        "body": "**Personal protective equipment (PPE)** is your last line of defense. At a minimum wear **safety glasses** any time you connect hoses or work near refrigerant, and **gloves** that protect against cold liquid.\n\nAdd insulated electrical gloves and tools for live testing, cut-resistant gloves for sheet metal, hearing protection near loud equipment, and a respirator or dust mask in dusty attics and crawlspaces."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each hazard to the protection that fits it.",
+        "pairs": [
+          ["Liquid refrigerant spray", "Safety glasses and gloves"],
+          ["Sharp sheet metal edges", "Cut-resistant gloves"],
+          ["Live voltage testing", "Insulated tools and rated meter"],
+          ["Dusty attic insulation", "Dust mask or respirator"]
+        ],
+        "explain": "Pick PPE for the hazard in front of you. Glasses and gloves for refrigerant, cut protection for metal, insulated gear for electricity, breathing protection for dust."
+      },
+      {
+        "type": "concept",
+        "title": "Ladders and heat",
+        "body": "Falls are a leading cause of jobsite injury. Set an extension ladder about **1 foot out for every 4 feet up**, extend it about **3 feet above** the roof edge, and keep **three points of contact** while climbing.\n\nAttics and rooftops get dangerously hot. Drink water before you are thirsty, take breaks, and watch for dizziness, cramps or confusion. Confusion or hot, dry skin can mean **heat stroke**, which is a medical emergency."
+      },
+      {
+        "type": "numeric",
+        "prompt": "Using the 4-to-1 rule, how far from the wall should the base of a ladder be if it touches the wall 16 feet up?",
+        "answer": 4,
+        "tolerance": 0.25,
+        "unit": "ft",
+        "explain": "One foot out for every four feet up: 16 ÷ 4 = 4 feet."
+      },
+      {
+        "type": "tf",
+        "prompt": "A coworker in a hot attic becomes confused and stops making sense. You should treat this as a medical emergency.",
+        "answer": true,
+        "explain": "Confusion in the heat is a warning sign of heat stroke. Get the person out of the heat, call emergency services, and cool them down while you wait."
+      }
+    ],
+    "flashcards": [
+      { "q": "What does lockout/tagout do?", "a": "Shuts power off, locks it off with your own lock, and tags it so no one re-energizes it." },
+      { "q": "What is live-dead-live?", "a": "Test the meter on a live source, test the equipment, then test the meter on the live source again." },
+      { "q": "Why is a capacitor dangerous with power off?", "a": "It can hold a stored charge and shock you until it is safely discharged." },
+      { "q": "Two main refrigerant hazards to your body?", "a": "Frostbite from cold liquid and suffocation from vapor displacing oxygen." },
+      { "q": "Ladder setup rule?", "a": "1 foot out per 4 feet up, about 3 feet above the roof edge, three points of contact." },
+      { "q": "Minimum PPE when connecting gauges?", "a": "Safety glasses and gloves." }
+    ]
+  },
+  {
+    "id": "t1-heat",
+    "tier": 1,
+    "title": "Heat and temperature",
+    "summary": "What heat is, how it moves, and the units techs use to measure it.",
+    "minutes": 7,
+    "tags": ["heat"],
+    "why": "Air conditioning does not make cold. It moves heat from where it is not wanted to somewhere else. Every diagnosis you ever make rests on this idea.",
+    "objectives": [
+      "After this lesson you can explain that heat always moves from warmer to cooler.",
+      "After this lesson you can define a BTU and a ton of cooling.",
+      "After this lesson you can tell sensible heat from latent heat.",
+      "After this lesson you can name the three ways heat travels."
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "Heat moves from hot to cold",
+        "body": "**Heat** is energy. **Temperature** is how intense that energy is, measured in °F. Heat always flows from a **warmer** thing to a **cooler** thing, and never the other way on its own.\n\nThere is no such thing as adding cold. An air conditioner cools a room by giving the room's heat a colder place to flow into: the evaporator coil.",
+        "visual": "heat-flow"
+      },
+      {
+        "type": "tf",
+        "prompt": "An air conditioner works by pumping cold into the house.",
+        "answer": false,
+        "explain": "Cooling is the removal of heat. The system absorbs heat from indoor air and rejects it outdoors."
+      },
+      {
+        "type": "concept",
+        "title": "The BTU",
+        "body": "Heat quantity is measured in **BTUs** (British thermal units). One BTU is the heat needed to raise **1 pound of water by 1°F**.\n\nEquipment is rated by how fast it moves heat, in **BTU per hour (BTU/h)**. A furnace might be 80,000 BTU/h; a window unit might be 8,000 BTU/h."
+      },
+      {
+        "type": "numeric",
+        "prompt": "How many BTUs does it take to heat 10 pounds of water from 60°F to 80°F?",
+        "answer": 200,
+        "tolerance": 1,
+        "unit": "BTU",
+        "explain": "1 BTU per pound per degree: 10 lb × 20°F = 200 BTU."
+      },
+      {
+        "type": "concept",
+        "title": "Sensible heat",
+        "body": "**Sensible heat** is heat that changes **temperature**. You can sense it and read it on a thermometer.\n\nWhen air passes over a cooling coil and drops from 75°F to 55°F, the coil has removed sensible heat."
+      },
+      {
+        "type": "concept",
+        "title": "Latent heat",
+        "body": "**Latent heat** is heat that changes **state** (solid, liquid, vapor) with **no change in temperature**. Water at 212°F at sea level takes in about **970 BTU per pound** to become steam, and it is still 212°F.\n\nThis hidden heat is the workhorse of refrigeration. Refrigerant boiling in the evaporator soaks up large amounts of heat, and in a home, pulling moisture out of the air is latent heat removal too."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A pot of water is boiling steadily at 212°F and the burner stays on. Where is the added heat going?",
+        "choices": [
+          "Into raising the water temperature",
+          "Into changing the water to steam (latent heat)",
+          "It is being destroyed",
+          "Into the thermometer"
+        ],
+        "answer": 1,
+        "explain": "During a change of state the temperature holds steady. The added heat is latent heat turning liquid into vapor."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each example to the type of heat.",
+        "pairs": [
+          ["Air cools from 78°F to 58°F", "Sensible heat removed"],
+          ["Water vapor condenses on a coil", "Latent heat removed"],
+          ["Ice melts at 32°F", "Latent heat added"],
+          ["Furnace warms air to 120°F", "Sensible heat added"]
+        ],
+        "explain": "If the temperature changes, it is sensible. If the state changes at a constant temperature, it is latent."
+      },
+      {
+        "type": "concept",
+        "title": "Three ways heat travels",
+        "body": "**Conduction**: heat moves through solid contact, like through a copper tube wall.\n\n**Convection**: heat is carried by a moving fluid such as air or water, like a blower pushing air across a coil.\n\n**Radiation**: heat travels as rays with no contact needed, like sun on a roof."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A blower pushes room air across a cold evaporator coil. Which type of heat transfer carries heat from the room to the coil surface?",
+        "choices": ["Radiation", "Convection", "Friction", "Insulation"],
+        "answer": 1,
+        "explain": "Moving air carrying heat is convection. Once the heat reaches the fin and tube, conduction carries it through the metal to the refrigerant."
+      },
+      {
+        "type": "concept",
+        "title": "The ton",
+        "body": "Cooling capacity is often stated in **tons**. One ton equals **12,000 BTU/h**. The name comes from the heat needed to melt one ton of ice in 24 hours.\n\nA 3-ton air conditioner moves about 36,000 BTU/h. Model numbers often hide the size: a \"36\" in the number usually means 36,000 BTU/h.",
+        "tip": "Always confirm capacity on the data plate or the manufacturer's literature rather than guessing from the cabinet size."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A unit is rated at 48,000 BTU/h. How many tons is that?",
+        "answer": 4,
+        "tolerance": 0.05,
+        "unit": "tons",
+        "explain": "48,000 ÷ 12,000 = 4 tons."
+      }
+    ],
+    "flashcards": [
+      { "q": "Which way does heat flow?", "a": "From warmer to cooler, always." },
+      { "q": "What is one BTU?", "a": "The heat needed to raise 1 lb of water 1°F." },
+      { "q": "Sensible heat vs latent heat?", "a": "Sensible changes temperature. Latent changes state with no temperature change." },
+      { "q": "One ton of cooling equals?", "a": "12,000 BTU/h." },
+      { "q": "Three methods of heat transfer?", "a": "Conduction, convection, radiation." }
+    ]
+  },
+  {
+    "id": "t1-pressure",
+    "tier": 1,
+    "title": "Pressure and boiling point",
+    "summary": "How pressure sets the temperature at which refrigerant boils, and how to read it on a gauge.",
+    "minutes": 8,
+    "tags": ["pressure"],
+    "why": "Your gauges read pressure, but what you really want to know is temperature inside the coil. The pressure-temperature relationship is the bridge between the two.",
+    "objectives": [
+      "After this lesson you can convert between psig and psia.",
+      "After this lesson you can explain what saturation means.",
+      "After this lesson you can use a pressure reading to find a saturation temperature.",
+      "After this lesson you can explain why refrigerant boils at a low temperature in the evaporator."
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "Atmospheric pressure",
+        "body": "The air around us has weight. At sea level it presses on everything with about **14.7 pounds per square inch**. We do not feel it because it pushes equally from all sides.\n\nThis pressure drops as you go up in elevation, which is why things behave a little differently in the mountains."
+      },
+      {
+        "type": "concept",
+        "title": "psig and psia",
+        "body": "**psig** (gauge pressure) reads **zero at atmospheric pressure**. It is what your manifold gauges show.\n\n**psia** (absolute pressure) starts from a perfect vacuum. At sea level: **psia = psig + 14.7**. A gauge open to the air reads 0 psig, which is 14.7 psia."
+      },
+      {
+        "type": "numeric",
+        "prompt": "Your gauge reads 100 psig at sea level. What is the absolute pressure?",
+        "answer": 114.7,
+        "tolerance": 0.5,
+        "unit": "psia",
+        "explain": "psia = psig + 14.7, so 100 + 14.7 = 114.7 psia."
+      },
+      {
+        "type": "tf",
+        "prompt": "A reading of 0 psig means there is no pressure at all inside the system.",
+        "answer": false,
+        "explain": "0 psig means the system is at atmospheric pressure, about 14.7 psia at sea level. Anything below that is a vacuum."
+      },
+      {
+        "type": "concept",
+        "title": "Pressure sets the boiling point",
+        "body": "Water boils at **212°F** at sea level. Lower the pressure and it boils at a **lower** temperature. Raise the pressure, as in a pressure cooker, and it boils at a **higher** temperature.\n\nEvery liquid behaves this way, including refrigerant. Control the pressure and you control the boiling temperature.",
+        "visual": "saturation"
+      },
+      {
+        "type": "mcq",
+        "prompt": "What happens to the boiling point of a liquid when the pressure on it is lowered?",
+        "choices": [
+          "It goes down",
+          "It goes up",
+          "It stays the same",
+          "The liquid can no longer boil"
+        ],
+        "answer": 0,
+        "explain": "Lower pressure means a lower boiling point. This is exactly how an evaporator gets refrigerant to boil at a cold temperature."
+      },
+      {
+        "type": "concept",
+        "title": "Saturation",
+        "body": "**Saturation** is the condition where liquid and vapor exist **together**, as in a boiling pot or inside a refrigerant cylinder. At saturation, every pressure has **one matching temperature** for a given refrigerant.\n\nThat matching temperature is the **saturation temperature**. It is the boiling point and also the condensing point at that pressure."
+      },
+      {
+        "type": "concept",
+        "title": "The P-T chart",
+        "body": "A **pressure-temperature (P-T) chart** lists the saturation temperature for each pressure. Each refrigerant has its own column.\n\nExamples: **R-410A at about 118 psig** is saturated at **40°F**. **R-22 at about 68.5 psig** is also saturated at **40°F**. Same coil temperature, very different pressures.",
+        "tip": "Digital gauges and phone apps do the chart lookup for you, but only if you select the correct refrigerant."
+      },
+      {
+        "type": "mcq",
+        "prompt": "An R-410A system shows about 118 psig on the low side. Roughly what temperature is the refrigerant boiling at in the evaporator?",
+        "choices": ["0°F", "40°F", "68°F", "118°F"],
+        "answer": 1,
+        "explain": "On the R-410A P-T chart, about 118 psig corresponds to a 40°F saturation temperature."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each 40°F saturation pressure and term.",
+        "pairs": [
+          ["R-410A at 40°F saturation", "About 118 psig"],
+          ["R-22 at 40°F saturation", "About 68.5 psig"],
+          ["Atmospheric pressure, sea level", "14.7 psia"],
+          ["Gauge open to the air", "0 psig"]
+        ],
+        "explain": "Different refrigerants reach the same saturation temperature at different pressures. Always read the chart for the refrigerant in the system."
+      },
+      {
+        "type": "concept",
+        "title": "Why refrigerant boils cold",
+        "body": "Room air at 75°F cannot give up heat to something warmer than itself. So the system holds the evaporator at a **low pressure**, where refrigerant boils at around **40°F**.\n\nNow the 75°F air is the hot side. Heat flows from the air into the boiling refrigerant, and the air leaves cooler. Outdoors, the system holds a **high pressure** so the refrigerant condenses at a temperature **above** outdoor air and can dump that heat."
+      },
+      {
+        "type": "tf",
+        "prompt": "A P-T chart gives the actual refrigerant temperature anywhere in the system, including where it is all vapor.",
+        "answer": false,
+        "explain": "The chart is only true at saturation, where liquid and vapor are present together. Vapor that has been heated past saturation, or liquid cooled below it, will be at a different temperature than the chart shows."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A recovery tank gauge reads 68.5 psig at sea level. What is that in psia?",
+        "answer": 83.2,
+        "tolerance": 0.5,
+        "unit": "psia",
+        "explain": "68.5 + 14.7 = 83.2 psia."
+      }
+    ],
+    "flashcards": [
+      { "q": "psia from psig at sea level?", "a": "psia = psig + 14.7." },
+      { "q": "What is saturation?", "a": "Liquid and vapor present together; each pressure has one matching temperature." },
+      { "q": "R-410A pressure at 40°F saturation?", "a": "About 118 psig." },
+      { "q": "R-22 pressure at 40°F saturation?", "a": "About 68.5 psig." },
+      { "q": "Lower the pressure on a liquid and its boiling point...", "a": "Goes down." },
+      { "q": "When is a P-T chart valid?", "a": "Only at saturation, where liquid and vapor exist together." }
+    ]
+  },
+  {
+    "id": "t1-cycle",
+    "tier": 1,
+    "title": "The refrigeration cycle",
+    "summary": "Four components, four lines, and what the refrigerant is doing in each one.",
+    "minutes": 8,
+    "tags": ["cycle", "components"],
+    "why": "Every air conditioner, heat pump, refrigerator and walk-in cooler runs on the same loop. Know the loop and you can make sense of any system you open.",
+    "objectives": [
+      "After this lesson you can name the four main components in order.",
+      "After this lesson you can state the condition of the refrigerant in each line.",
+      "After this lesson you can identify the high side and low side of a system."
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "A loop that moves heat",
+        "body": "The refrigeration cycle is a sealed loop. The same refrigerant goes around again and again, **absorbing heat** in one place and **rejecting it** in another.\n\nFour components do the work: **compressor**, **condenser**, **metering device** and **evaporator**.",
+        "visual": "cycle"
+      },
+      {
+        "type": "concept",
+        "title": "Compressor",
+        "body": "The **compressor** is the pump of the system. It draws in **low-pressure vapor** from the evaporator and squeezes it into **high-pressure, high-temperature vapor**.\n\nA compressor is built to pump **vapor only**. Liquid entering it can cause serious damage.",
+        "tip": "The compressor is usually the most expensive part in the system. Much of good service work is about protecting it."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What should be entering the compressor during normal operation?",
+        "choices": [
+          "High-pressure liquid",
+          "Low-pressure vapor",
+          "Low-pressure liquid",
+          "A mix of oil and water"
+        ],
+        "answer": 1,
+        "explain": "The compressor takes in low-pressure vapor from the suction line. Liquid cannot be compressed and can wreck the compressor."
+      },
+      {
+        "type": "concept",
+        "title": "Condenser",
+        "body": "The hot, high-pressure vapor flows to the **condenser**, the outdoor coil on a typical split air conditioner. The refrigerant is hotter than outdoor air, so heat flows **out** of it.\n\nThe vapor first cools down, then **condenses into liquid**, then cools a few degrees more. It leaves as **high-pressure liquid**."
+      },
+      {
+        "type": "concept",
+        "title": "Metering device",
+        "body": "The **metering device** is a restriction between the high side and low side. Common types are a fixed orifice (piston) and a thermostatic expansion valve (TXV).\n\nAs liquid passes through, its **pressure drops sharply**. Some of it flashes to vapor, and the result is a **cold, low-pressure mix of liquid and vapor** headed into the evaporator."
+      },
+      {
+        "type": "tf",
+        "prompt": "The metering device raises the pressure of the refrigerant before it enters the evaporator.",
+        "answer": false,
+        "explain": "It does the opposite. The metering device drops the pressure, which lowers the boiling point so the refrigerant can absorb heat in the evaporator."
+      },
+      {
+        "type": "concept",
+        "title": "Evaporator",
+        "body": "In the **evaporator**, the indoor coil in cooling mode, the cold low-pressure refrigerant **boils** as it absorbs heat from the air blown across it.\n\nBy the outlet, all the liquid should have boiled away. The refrigerant leaves as **low-pressure vapor** and heads back to the compressor."
+      },
+      {
+        "type": "order",
+        "prompt": "Starting at the compressor, put the components in the order refrigerant flows through them.",
+        "items": ["Compressor", "Condenser", "Metering device", "Evaporator"],
+        "explain": "Compress, condense, meter, evaporate, then back to the compressor."
+      },
+      {
+        "type": "concept",
+        "title": "The lines",
+        "body": "**Discharge line**: compressor to condenser. Hot, high-pressure vapor.\n\n**Liquid line**: condenser to metering device. Warm, high-pressure liquid. On a split system it is the small, uninsulated copper line.\n\n**Suction line**: evaporator to compressor. Cool, low-pressure vapor. It is the larger, insulated line."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each line to the refrigerant inside it.",
+        "pairs": [
+          ["Discharge line", "High-pressure hot vapor"],
+          ["Liquid line", "High-pressure liquid"],
+          ["Suction line", "Low-pressure cool vapor"],
+          ["Evaporator inlet", "Low-pressure liquid-vapor mix"]
+        ],
+        "explain": "Vapor leaves the compressor hot and at high pressure, becomes liquid in the condenser, drops in pressure at the metering device, and returns as cool vapor through the suction line."
+      },
+      {
+        "type": "concept",
+        "title": "High side and low side",
+        "body": "The **compressor** and the **metering device** are the two dividing points of the system.\n\nThe **high side** runs from the compressor outlet through the condenser to the metering device inlet. The **low side** runs from the metering device outlet through the evaporator to the compressor inlet.",
+        "tip": "On a running split system in cooling, the large insulated line should feel cool and the small line should feel warm. If they do not, something is off."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which two components separate the high side from the low side?",
+        "choices": [
+          "Condenser and evaporator",
+          "Compressor and metering device",
+          "Compressor and condenser",
+          "Evaporator and metering device"
+        ],
+        "answer": 1,
+        "explain": "The compressor raises the pressure and the metering device drops it. Everything between them on the condenser side is high side; everything on the evaporator side is low side."
+      },
+      {
+        "type": "mcq",
+        "prompt": "In which component does the refrigerant absorb heat from the indoor air in cooling mode?",
+        "choices": ["Condenser", "Compressor", "Evaporator", "Liquid line"],
+        "answer": 2,
+        "explain": "The evaporator is where refrigerant boils at low pressure and absorbs heat from the air passing over the coil."
+      }
+    ],
+    "flashcards": [
+      { "q": "Four main components in order?", "a": "Compressor, condenser, metering device, evaporator." },
+      { "q": "What is in the suction line?", "a": "Low-pressure, cool vapor returning to the compressor." },
+      { "q": "What is in the liquid line?", "a": "High-pressure liquid going to the metering device." },
+      { "q": "What is in the discharge line?", "a": "High-pressure, hot vapor leaving the compressor." },
+      { "q": "What divides high side from low side?", "a": "The compressor and the metering device." },
+      { "q": "Where is heat rejected?", "a": "In the condenser." }
+    ]
+  },
+  {
+    "id": "t1-tools",
+    "tier": 1,
+    "title": "Tools of the trade",
+    "summary": "The core instruments a tech carries and what each one actually tells you.",
+    "minutes": 8,
+    "tags": ["tools"],
+    "why": "You cannot see refrigerant or electricity. Your instruments are your eyes, and using the wrong one, or the right one badly, leads to wrong diagnoses and callbacks.",
+    "objectives": [
+      "After this lesson you can identify the main refrigerant and electrical test instruments.",
+      "After this lesson you can say which tool to use for a given measurement.",
+      "After this lesson you can explain why a micron gauge is needed during evacuation."
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "Manifold gauges and probes",
+        "body": "A **manifold gauge set** reads system pressures. By convention the **blue** gauge and hose are for the **low side**, the **red** for the **high side**, and the **yellow** center hose connects to a cylinder, recovery machine or vacuum pump.\n\nMany techs now use **wireless pressure probes** that clip straight onto the service ports and send readings to a phone. Shorter or no hoses means less refrigerant lost on each connection."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each manifold color to its usual job.",
+        "pairs": [
+          ["Blue", "Low side (suction)"],
+          ["Red", "High side (liquid or discharge)"],
+          ["Yellow", "Service hose to tank, pump or machine"]
+        ],
+        "explain": "Blue low, red high, yellow utility. Keeping to the convention avoids connecting the low-side gauge to high-side pressure."
+      },
+      {
+        "type": "concept",
+        "title": "Temperature clamps",
+        "body": "A **pipe temperature clamp** measures the surface temperature of a refrigerant line. Paired with a pressure reading, it lets you work out superheat and subcooling, which you will learn in the next tier.\n\nFor a true reading the clamp needs clean, bare copper and good contact. On the suction line, insulate over the sensor if it sits in the sun or hot air.",
+        "tip": "A dirty or oxidized pipe can throw a clamp reading off by several degrees. Clean the spot first."
+      },
+      {
+        "type": "concept",
+        "title": "Multimeter and clamp meter",
+        "body": "A **multimeter** measures **voltage**, **resistance** and continuity through its test leads. A **clamp meter** adds a jaw that measures **current (amps)** without breaking the circuit.\n\nTo read amps, close the jaw around **one conductor only**. Clamp around two wires of the same circuit and the reading cancels toward zero."
+      },
+      {
+        "type": "mcq",
+        "prompt": "You want to know how many amps a compressor is drawing. What do you do?",
+        "choices": [
+          "Touch the meter leads across the two line terminals",
+          "Clamp the meter jaw around one wire feeding the compressor",
+          "Clamp the jaw around the whole cable bundle",
+          "Set the meter to ohms with the unit running"
+        ],
+        "answer": 1,
+        "explain": "Current is read with the jaw around a single conductor. Leads across the line read voltage, and resistance is only measured with the power off."
+      },
+      {
+        "type": "tf",
+        "prompt": "It is acceptable to measure resistance (ohms) on a circuit while it is energized.",
+        "answer": false,
+        "explain": "Resistance and continuity are measured only with power off and verified dead. Measuring ohms on a live circuit gives false readings and can damage the meter or injure you."
+      },
+      {
+        "type": "concept",
+        "title": "Vacuum pump and micron gauge",
+        "body": "Before charging a new or opened system, a **vacuum pump** pulls out air and moisture. This is called **evacuation**.\n\nA manifold gauge cannot show how deep the vacuum really is. A **micron gauge** can. A common target is **500 microns or lower**, holding steady when the pump is valved off, but follow the equipment manufacturer's instructions.",
+        "visual": "micron"
+      },
+      {
+        "type": "mcq",
+        "prompt": "Why do you need a micron gauge during evacuation?",
+        "choices": [
+          "It makes the pump run faster",
+          "A compound gauge is not precise enough to show a deep vacuum",
+          "It measures the refrigerant charge",
+          "It replaces the vacuum pump oil"
+        ],
+        "answer": 1,
+        "explain": "The difference between a poor vacuum and a good one is far too small to see on an analog compound gauge. A micron gauge measures it directly."
+      },
+      {
+        "type": "concept",
+        "title": "Recovery machine and cylinder",
+        "body": "Refrigerant must never be released to the air on purpose. A **recovery machine** pumps it out of the system into a **recovery cylinder**, which in the US is gray with a yellow top.\n\nNever fill a recovery cylinder past **80%** of its capacity. Liquid expands as it warms, and an overfilled cylinder can rupture."
+      },
+      {
+        "type": "concept",
+        "title": "Leak detector and scale",
+        "body": "An **electronic leak detector** sniffs out refrigerant escaping from joints and coils. **Bubble solution** then pinpoints the exact spot.\n\nA **refrigerant scale** weighs the cylinder so you know exactly how much refrigerant you add or recover. Charging by weight is the most accurate method when the factory charge and line length are known."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each job to the tool.",
+        "pairs": [
+          ["Measure compressor amp draw", "Clamp meter"],
+          ["Confirm a deep vacuum", "Micron gauge"],
+          ["Weigh in a refrigerant charge", "Scale"],
+          ["Remove refrigerant from a system", "Recovery machine"],
+          ["Find where refrigerant is escaping", "Leak detector"]
+        ],
+        "explain": "Each instrument answers one question. Picking the right one is the first step to a correct diagnosis."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A recovery cylinder can hold 50 lb of refrigerant when completely full. Using the 80% rule, what is the most you should put in it?",
+        "answer": 40,
+        "tolerance": 0.5,
+        "unit": "lb",
+        "explain": "50 lb × 0.80 = 40 lb. In practice you track this on a scale, and the allowed weight also depends on the refrigerant, so check the cylinder markings."
+      },
+      {
+        "type": "order",
+        "prompt": "Put these steps in order for replacing a leaking coil.",
+        "items": [
+          "Recover the refrigerant",
+          "Replace the coil and pressure test",
+          "Evacuate with a vacuum pump and micron gauge",
+          "Weigh in the correct charge"
+        ],
+        "explain": "Recover first so nothing is vented, make the repair and prove it is tight, pull a deep vacuum to remove air and moisture, then charge by weight."
+      }
+    ],
+    "flashcards": [
+      { "q": "Manifold hose colors?", "a": "Blue low side, red high side, yellow service hose." },
+      { "q": "How do you measure amps with a clamp meter?", "a": "Close the jaw around one conductor only." },
+      { "q": "Common evacuation target?", "a": "500 microns or lower, holding steady; follow the manufacturer." },
+      { "q": "Maximum fill for a recovery cylinder?", "a": "80% of its capacity." },
+      { "q": "What tool confirms a deep vacuum?", "a": "A micron gauge." },
+      { "q": "When can you measure ohms?", "a": "Only with power off and verified dead." }
+    ]
+  }
+]

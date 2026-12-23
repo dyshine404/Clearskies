@@ -30,6 +30,9 @@ jobs:
         working-directory: app
       - run: npm run build
         working-directory: app
+      # Superheat (HVAC/R Academy) is published under /hvac/
+      - run: npm ci && npm run build && cp -r dist ../app/dist/hvac
+        working-directory: hvac
       - uses: actions/upload-pages-artifact@v3
         with:
           path: app/dist

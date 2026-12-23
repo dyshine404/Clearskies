@@ -1,0 +1,547 @@
+[
+  {
+    "title": "HVAC/R Refrigerant Cycle Basics",
+    "source": "HVAC School",
+    "url": "https://www.hvacrschool.com/hvacr-refrigerant-cycle-basics/",
+    "kind": "article",
+    "tags": [
+      "cycle",
+      "components"
+    ],
+    "note": "Walks through the compressor, condenser, metering device and evaporator and what the refrigerant is doing in each."
+  },
+  {
+    "title": "Saturation and the Pressure-Temperature Relationship",
+    "source": "HVAC School",
+    "url": "https://www.hvacrschool.com/saturation-and-the-pressure-temperature-relationship/",
+    "kind": "article",
+    "tags": [
+      "pressure",
+      "refrigerants"
+    ],
+    "note": "Explains saturation and why a PT chart lets you turn a gauge pressure into a boiling or condensing temperature."
+  },
+  {
+    "title": "Heat and Comfort Basics 3D",
+    "source": "HVAC School",
+    "url": "https://www.hvacrschool.com/videos/heat-and-comfort-basics-3d/",
+    "kind": "video",
+    "tags": [
+      "heat"
+    ],
+    "note": "An animated primer on how heat moves and what that means for human comfort."
+  },
+  {
+    "title": "What Should My Subcooling Be?",
+    "source": "HVAC School",
+    "url": "https://www.hvacrschool.com/what-should-my-subcooling-be/",
+    "kind": "article",
+    "tags": [
+      "superheat-subcool",
+      "charging"
+    ],
+    "note": "Gives practical subcooling targets for TXV and fixed-orifice systems and what high or zero readings point to."
+  },
+  {
+    "title": "Negative Superheat? Time to Check Your Tools",
+    "source": "HVAC School",
+    "url": "https://www.hvacrschool.com/negative-superheat-time-check-tools/",
+    "kind": "article",
+    "tags": [
+      "superheat-subcool",
+      "tools",
+      "diagnostics"
+    ],
+    "note": "Teaches you to suspect instruments, the wrong PT scale or glide when a reading is physically impossible."
+  },
+  {
+    "title": "Refrigerant Charging Basics for Air Conditioners and Heat Pumps",
+    "source": "HVAC School",
+    "url": "https://www.hvacrschool.com/refrigerant-charging-basics-for-air-conditioning-heat-pump-systems/",
+    "kind": "article",
+    "tags": [
+      "charging",
+      "superheat-subcool"
+    ],
+    "note": "Covers when to charge by superheat, by subcooling or by weight, and the checks to make before adding refrigerant."
+  },
+  {
+    "title": "How Long Should I Evacuate a System?",
+    "source": "HVAC School",
+    "url": "https://www.hvacrschool.com/long-evacuate-system/",
+    "kind": "article",
+    "tags": [
+      "evacuation"
+    ],
+    "note": "Explains micron targets and decay tests so you judge a vacuum by measurement rather than by the clock."
+  },
+  {
+    "title": "How to Evacuate an AC System: Full Vacuum Procedure",
+    "source": "HVAC School",
+    "url": "https://www.hvacrschool.com/videos/evac/",
+    "kind": "video",
+    "tags": [
+      "evacuation",
+      "tools"
+    ],
+    "note": "A start-to-finish demonstration of pulling and proving a deep vacuum with core tools and a micron gauge."
+  },
+  {
+    "title": "How (and Why) to Flow Nitrogen While Brazing",
+    "source": "HVAC School",
+    "url": "https://www.hvacrschool.com/how-and-why-to-flow-nitrogen-while-brazing/",
+    "kind": "article",
+    "tags": [
+      "brazing"
+    ],
+    "note": "Explains purging then trickling nitrogen during brazing so oxide scale never forms inside the tubing."
+  },
+  {
+    "title": "Static Pressure - Why Measure It?",
+    "source": "HVAC School",
+    "url": "https://www.hvacrschool.com/static-pressure-why-measure-it/",
+    "kind": "article",
+    "tags": [
+      "airflow",
+      "ducts"
+    ],
+    "note": "Makes the case for total external static pressure as a fast health check of the duct system and blower."
+  },
+  {
+    "title": "When Ducts Get Too Big",
+    "source": "HVAC School",
+    "url": "https://www.hvacrschool.com/when-ducts-get-too-big/",
+    "kind": "article",
+    "tags": [
+      "ducts",
+      "airflow"
+    ],
+    "note": "Looks at friction rate, velocity and equivalent length to show that duct sizing is a calculation, not a rule of thumb."
+  },
+  {
+    "title": "Testing Run Capacitors the Smart (and Easy) Way",
+    "source": "HVAC School",
+    "url": "https://www.hvacrschool.com/testing-run-capacitors-smart-easy-way/",
+    "kind": "article",
+    "tags": [
+      "electrical",
+      "diagnostics"
+    ],
+    "note": "Teaches the under-load method of calculating microfarads from start-winding amps and capacitor voltage."
+  },
+  {
+    "title": "HVAC Multimeter Skills: Continuity vs Resistance & Diode Testing",
+    "source": "HVAC School",
+    "url": "https://www.hvacrschool.com/videos/hvac-multimeter-skills-continuity-vs-resistance-diode-testing/",
+    "kind": "video",
+    "tags": [
+      "electrical",
+      "tools"
+    ],
+    "note": "Shows which meter function to use for which electrical check, with live examples."
+  },
+  {
+    "title": "HVAC Motor Types (RSES NATE Prep)",
+    "source": "HVAC School",
+    "url": "https://www.hvacrschool.com/videos/hvac-motor-types-rses-nate-prep/",
+    "kind": "video",
+    "tags": [
+      "motors",
+      "electrical"
+    ],
+    "note": "Reviews shaded-pole, PSC, ECM and three-phase motors and where each shows up in equipment."
+  },
+  {
+    "title": "Low-Voltage Wiring for Heat Pumps",
+    "source": "HVAC School",
+    "url": "https://www.hvacrschool.com/low-voltage-wiring-for-heat-pumps/",
+    "kind": "article",
+    "tags": [
+      "controls",
+      "heat-pumps",
+      "electrical"
+    ],
+    "note": "Decodes thermostat terminals such as R, C, Y, G, O/B and W2 and what each control wire does."
+  },
+  {
+    "title": "Psychrometric Basics (podcast)",
+    "source": "HVAC School",
+    "url": "https://www.hvacrschool.com/podcasts/psychrometric-basics-2/",
+    "kind": "podcast",
+    "tags": [
+      "psychrometrics"
+    ],
+    "note": "Talks through dry bulb, wet bulb, dew point and enthalpy and how to find your way around the chart."
+  },
+  {
+    "title": "Understand Heat Pumps",
+    "source": "HVAC School",
+    "url": "https://www.hvacrschool.com/understand-heat-pumps/",
+    "kind": "article",
+    "tags": [
+      "heat-pumps"
+    ],
+    "note": "Explains how a reversing valve swaps the roles of the two coils so one system both heats and cools."
+  },
+  {
+    "title": "Heat Pump Defrost Troubleshooting Tips",
+    "source": "HVAC School",
+    "url": "https://www.hvacrschool.com/heat-pump-defrost-troubleshooting-tips/",
+    "kind": "article",
+    "tags": [
+      "defrost",
+      "heat-pumps",
+      "diagnostics"
+    ],
+    "note": "Compares time-temperature and demand defrost and gives sensor and board checks for a unit that will not defrost."
+  },
+  {
+    "title": "Commissioning a Residential Split Heat Pump",
+    "source": "HVAC School",
+    "url": "https://www.hvacrschool.com/commissioning-a-residential-split-heat-pump/",
+    "kind": "article",
+    "tags": [
+      "commissioning",
+      "heat-pumps"
+    ],
+    "note": "A start-up checklist covering wiring, airflow, charge and defrost verification on a new install."
+  },
+  {
+    "title": "Gas Furnaces - What a Tech Needs to Know",
+    "source": "HVAC School",
+    "url": "https://www.hvacrschool.com/gas-furnaces-what-a-tech-needs-to-know/",
+    "kind": "article",
+    "tags": [
+      "gas-heat"
+    ],
+    "note": "An overview of furnace components, sequence of operation and the measurements a technician should take."
+  },
+  {
+    "title": "\"Flammable\" Refrigerant Facts for Residential HVAC",
+    "source": "HVAC School",
+    "url": "https://www.hvacrschool.com/videos/flammable-refrigerant-facts-for-residential-hvac/",
+    "kind": "video",
+    "tags": [
+      "a2l",
+      "refrigerants",
+      "safety"
+    ],
+    "note": "Separates fact from rumour about mildly flammable A2L refrigerants such as R-32 and R-454B."
+  },
+  {
+    "title": "CO2 101 (with Don Gillis)",
+    "source": "HVAC School",
+    "url": "https://www.hvacrschool.com/videos/co2-101-with-don-gillis/",
+    "kind": "video",
+    "tags": [
+      "co2",
+      "commercial-refrigeration"
+    ],
+    "note": "An introduction to R-744: high pressures, the critical and triple points, and how transcritical systems differ."
+  },
+  {
+    "title": "Rack Refrigeration Intro & Discussion",
+    "source": "HVAC School",
+    "url": "https://www.hvacrschool.com/videos/rack-refrigeration-intro-discussion/",
+    "kind": "video",
+    "tags": [
+      "commercial-refrigeration"
+    ],
+    "note": "Introduces parallel-compressor supermarket racks for technicians coming from residential or light commercial work."
+  },
+  {
+    "title": "VRV Basics",
+    "source": "HVAC School",
+    "url": "https://www.hvacrschool.com/vrv-basics/",
+    "kind": "article",
+    "tags": [
+      "vrf"
+    ],
+    "note": "Explains variable refrigerant flow, heat pump versus heat recovery layouts and how the inverter and EEVs match load."
+  },
+  {
+    "title": "HVAC School Podcast",
+    "source": "HVAC School",
+    "url": "https://www.hvacrschool.com/podcast/",
+    "kind": "podcast",
+    "tags": [
+      "diagnostics",
+      "cycle",
+      "electrical"
+    ],
+    "note": "The full archive of free episodes: short tech tips, class recordings and interviews with industry specialists."
+  },
+  {
+    "title": "HVAC School Calculators",
+    "source": "HVAC School",
+    "url": "https://www.hvacrschool.com/calculators/",
+    "kind": "tool",
+    "tags": [
+      "tools",
+      "charging",
+      "airflow"
+    ],
+    "note": "Free web calculators for common field maths such as airflow, capacitor and superheat checks."
+  },
+  {
+    "title": "HVAC School Mobile App",
+    "source": "HVAC School",
+    "url": "https://www.hvacrschool.com/apps-page/",
+    "kind": "tool",
+    "tags": [
+      "tools"
+    ],
+    "note": "A free phone app that bundles the site's tech tips, podcasts and calculators for use in the field."
+  },
+  {
+    "title": "AC/Refrigeration Diagnosis Chart (PDF)",
+    "source": "HVAC School",
+    "url": "https://www.hvacrschool.com/wp-content/uploads/2017/12/Diagnosis_Chart.pdf",
+    "kind": "reference",
+    "tags": [
+      "diagnostics",
+      "superheat-subcool"
+    ],
+    "note": "A one-page table matching patterns of pressures, superheat and subcooling to likely faults."
+  },
+  {
+    "title": "SkillCat: EPA 608 and HVAC Training",
+    "source": "SkillCat",
+    "url": "https://www.skillcatapp.com/",
+    "kind": "course",
+    "tags": [
+      "epa608"
+    ],
+    "note": "Mobile-first EPA 608 prep with practice tests and an in-app proctored exam; advertised as free or very low cost, so check the current price."
+  },
+  {
+    "title": "Section 608 Technician Certification",
+    "source": "US EPA",
+    "url": "https://www.epa.gov/section608/section-608-technician-certification",
+    "kind": "reference",
+    "tags": [
+      "epa608"
+    ],
+    "note": "The official explanation of who must be certified and the Type I, II, III and Universal categories."
+  },
+  {
+    "title": "Section 608 Technician Certification Requirements",
+    "source": "US EPA",
+    "url": "https://www.epa.gov/section608/section-608-technician-certification-requirements",
+    "kind": "reference",
+    "tags": [
+      "epa608"
+    ],
+    "note": "The official rules on testing, approved certifying organisations and keeping proof of certification."
+  },
+  {
+    "title": "Stationary Refrigeration Leak Repair Requirements",
+    "source": "US EPA",
+    "url": "https://www.epa.gov/section608/stationary-refrigeration-leak-repair-requirements",
+    "kind": "reference",
+    "tags": [
+      "epa608",
+      "commercial-refrigeration"
+    ],
+    "note": "The official leak-rate thresholds, repair deadlines and verification tests for larger appliances."
+  },
+  {
+    "title": "Frequent Questions on the Phasedown of Hydrofluorocarbons",
+    "source": "US EPA",
+    "url": "https://www.epa.gov/hfcs/frequent-questions-phasedown-hydrofluorocarbons",
+    "kind": "reference",
+    "tags": [
+      "refrigerants",
+      "a2l"
+    ],
+    "note": "EPA's own answers on the HFC phasedown, including what can still be serviced and repaired."
+  },
+  {
+    "title": "AC Service Tech Training Videos",
+    "source": "AC Service Tech",
+    "url": "https://www.acservicetech.com/videos",
+    "kind": "video",
+    "tags": [
+      "charging",
+      "electrical",
+      "diagnostics"
+    ],
+    "note": "A large free library of step-by-step videos on charging, wiring, troubleshooting and tool use."
+  },
+  {
+    "title": "Manual J Residential Load Calculation",
+    "source": "ACCA",
+    "url": "https://www.acca.org/standards/technical-manuals/manual-j",
+    "kind": "reference",
+    "tags": [
+      "load-calc"
+    ],
+    "note": "ACCA's overview of the ANSI-recognised method for calculating a home's heating and cooling loads."
+  },
+  {
+    "title": "ACCA Manuals J, S, & D",
+    "source": "ACCA",
+    "url": "https://hvac-blog.acca.org/when-to-consider-j-d-and-s/",
+    "kind": "article",
+    "tags": [
+      "load-calc",
+      "ducts"
+    ],
+    "note": "Explains how load calculation, equipment selection and duct design fit together and when each is needed."
+  },
+  {
+    "title": "Strategy Guideline: Accurate Heating and Cooling Load Calculations (PDF)",
+    "source": "US DOE Building America",
+    "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/hvac_load_calc.pdf",
+    "kind": "reference",
+    "tags": [
+      "load-calc"
+    ],
+    "note": "A free federal guide showing how to do a careful load calculation and how small fudge factors compound into oversizing."
+  },
+  {
+    "title": "ASHRAE Free Resources",
+    "source": "ASHRAE",
+    "url": "https://ashrae.org/freeresources",
+    "kind": "reference",
+    "tags": [
+      "refrigerants",
+      "safety"
+    ],
+    "note": "A collection of no-cost ASHRAE material, including the refrigerant designation and safety classification list."
+  },
+  {
+    "title": "Read-Only Versions of ASHRAE Standards",
+    "source": "ASHRAE",
+    "url": "https://www.ashrae.org/technical-resources/standards-and-guidelines/read-only-versions-of-ashrae-standards",
+    "kind": "reference",
+    "tags": [
+      "safety",
+      "refrigerants"
+    ],
+    "note": "Free on-screen access to key standards such as 15 and 34 on refrigeration safety and refrigerant classification."
+  },
+  {
+    "title": "Copeland HVACR Online Training",
+    "source": "Copeland",
+    "url": "https://www.copeland.com/en-us/training-support/hvacr-training/online",
+    "kind": "course",
+    "tags": [
+      "components",
+      "commercial-refrigeration"
+    ],
+    "note": "Self-paced compressor and refrigeration courses from the manufacturer; some are free, so check each listing."
+  },
+  {
+    "title": "Danfoss Learning",
+    "source": "Danfoss",
+    "url": "https://www.danfoss.com/en-us/service-and-support/learning/",
+    "kind": "course",
+    "tags": [
+      "commercial-refrigeration",
+      "components",
+      "chillers"
+    ],
+    "note": "Free account gives access to short self-paced eLessons on refrigeration fundamentals, valves, controls and compressors."
+  },
+  {
+    "title": "Danfoss Ref Tools",
+    "source": "Danfoss",
+    "url": "https://reftools.danfoss.com/spa/tools",
+    "kind": "tool",
+    "tags": [
+      "tools",
+      "refrigerants",
+      "pressure"
+    ],
+    "note": "Free web and phone toolkit with a pressure-temperature refrigerant slider, superheat tuner and troubleshooter."
+  },
+  {
+    "title": "Parker Sporlan Educational Material",
+    "source": "Parker Sporlan",
+    "url": "https://discover.parker.com/literature-educational",
+    "kind": "reference",
+    "tags": [
+      "components",
+      "commercial-refrigeration"
+    ],
+    "note": "The index of free Sporlan bulletins, including Bulletin 10-9 on how thermostatic expansion valves work and are selected."
+  },
+  {
+    "title": "Sporlan Bulletin 90-51: Defrost Differential Pressure Regulating Valves (PDF)",
+    "source": "Parker Sporlan",
+    "url": "https://parker.com/content/dam/Parker-com/Literature/Sporlan/Sporlan-pdf-files/Sporlan-pdf-090/90-51.pdf",
+    "kind": "reference",
+    "tags": [
+      "defrost",
+      "commercial-refrigeration"
+    ],
+    "note": "Manufacturer guidance on the valves used to create the pressure difference that drives gas defrost in refrigeration systems."
+  },
+  {
+    "title": "Knowledge Areas of Technician Expertise (KATEs)",
+    "source": "NATE",
+    "url": "https://natex.org/technician/take-an-exam/kate",
+    "kind": "reference",
+    "tags": [
+      "diagnostics",
+      "gas-heat",
+      "heat-pumps"
+    ],
+    "note": "Free downloadable outlines of exactly which topics each NATE exam covers, useful as a study checklist."
+  },
+  {
+    "title": "Control of Hazardous Energy (Lockout/Tagout) - Standards",
+    "source": "OSHA",
+    "url": "https://www.osha.gov/control-hazardous-energy/standards",
+    "kind": "reference",
+    "tags": [
+      "safety",
+      "electrical"
+    ],
+    "note": "The official lockout/tagout rules for isolating energy before servicing equipment."
+  },
+  {
+    "title": "Lockout/Tagout Fact Sheet (PDF)",
+    "source": "OSHA",
+    "url": "https://www.osha.gov/sites/default/files/publications/OSHAFS3529.pdf",
+    "kind": "reference",
+    "tags": [
+      "safety"
+    ],
+    "note": "A short plain-language summary of what lockout/tagout requires and why it prevents injuries."
+  },
+  {
+    "title": "Chiller Basics - How They Work",
+    "source": "SMACNA / The Engineering Mindset",
+    "url": "https://smacna.org/news/video-library/video/chiller-basics---how-they-work",
+    "kind": "video",
+    "tags": [
+      "chillers"
+    ],
+    "note": "An animated explanation of the chilled-water and condenser-water loops and the main parts of a chiller."
+  },
+  {
+    "title": "measureQuick",
+    "source": "measureQuick",
+    "url": "https://measurequick.com/",
+    "kind": "tool",
+    "tags": [
+      "commissioning",
+      "diagnostics",
+      "tools"
+    ],
+    "note": "A phone app with a free tier that reads wireless probes and scores system performance during start-up and service."
+  },
+  {
+    "title": "Compound and Digital Manifolds, Test Gauges, Wireless Probes",
+    "source": "US DOE Building Science Education",
+    "url": "https://bsesc.energy.gov/teaching-materials/compound-and-digital-manifolds-test-gauges-wireless-probes-purpose-history-use",
+    "kind": "reference",
+    "tags": [
+      "tools",
+      "pressure"
+    ],
+    "note": "Free teaching material on the purpose, history and use of refrigerant gauges and wireless probes."
+  }
+]

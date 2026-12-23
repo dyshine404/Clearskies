@@ -1,0 +1,62 @@
+[
+  {
+    "principle": "Retrieval practice (the testing effect)",
+    "summary": "Pulling an answer out of memory strengthens it far more than reading the material again. Re-reading feels better in the moment and wins on a test five minutes later, but people who quizzed themselves remember much more days and weeks afterwards.",
+    "evidence": "Roediger & Karpicke, 2006, Test-enhanced learning (Psychological Science 17:249-255) — students who took recall tests instead of restudying a passage forgot far less after two days and one week.",
+    "url": "https://doi.org/10.1111/j.1467-9280.2006.01693.x"
+  },
+  {
+    "principle": "Spaced repetition (distributed practice)",
+    "summary": "The same amount of study produces better long-term memory when it is spread over several sessions instead of crammed into one. The best gap grows with how long you need to remember: the further off the goal, the wider the spacing should be.",
+    "evidence": "Cepeda, Pashler, Vul, Wixted & Rohrer, 2006, Distributed practice in verbal recall tasks (Psychological Bulletin 132:354-380) — a quantitative review of hundreds of experiments found spaced study beat massed study, with the ideal gap increasing with the retention interval.",
+    "url": "https://doi.org/10.1037/0033-2909.132.3.354"
+  },
+  {
+    "principle": "Interleaving",
+    "summary": "Mixing different kinds of problems in one practice set makes practice feel harder and slower, yet it produces much better performance on a later test. Mixed sets force learners to work out which method applies, which is the skill a real job demands.",
+    "evidence": "Rohrer & Taylor, 2007, The shuffling of mathematics problems improves learning (Instructional Science 35:481-498) — students who practised mixed problem types scored far higher on a test a week later than those who practised one type at a time.",
+    "url": "https://doi.org/10.1007/s11251-007-9015-8"
+  },
+  {
+    "principle": "Immediate explanatory feedback",
+    "summary": "Multiple-choice quizzes help learning, but wrong options can stick in memory if nobody corrects them. Showing the right answer after each question increases what is learned and largely removes the harm from the tempting wrong choices.",
+    "evidence": "Butler & Roediger, 2008, Feedback enhances the positive effects and reduces the negative effects of multiple-choice testing (Memory & Cognition 36:604-616) — feedback raised later recall and cut the number of lures reproduced as answers.",
+    "url": "https://doi.org/10.3758/MC.36.3.604"
+  },
+  {
+    "principle": "Worked examples and cognitive load",
+    "summary": "Beginners learn a procedure faster by studying fully worked solutions than by struggling through the same problems unaided, because working memory is small and unguided problem solving uses it up. As skill grows the support should fade so the learner does more of each step.",
+    "evidence": "Sweller & Cooper, 1985, The use of worked examples as a substitute for problem solving in learning algebra (Cognition and Instruction 2:59-89) — novices who studied worked examples learned faster and made fewer errors on similar problems than those who solved problems.",
+    "url": "https://doi.org/10.1207/s1532690xci0201_3"
+  },
+  {
+    "principle": "Dual coding, multimedia and segmenting (microlearning)",
+    "summary": "People understand a system better from words and pictures together than from words alone, provided the two are closely linked and nothing decorative competes for attention. Splitting an explanation into short pieces that the learner starts when ready reduces overload further and improves understanding.",
+    "evidence": "Mayer & Moreno, 2003, Nine ways to reduce cognitive load in multimedia learning (Educational Psychologist 38:43-52) — a research review of tested methods including narration with pictures, segmenting, weeding out extras and placing words next to the graphic; the segmenting result comes from Mayer & Chandler, 2001 (Journal of Educational Psychology 93:390-397).",
+    "url": "https://doi.org/10.1207/S15326985EP3801_6"
+  },
+  {
+    "principle": "Andragogy (how adults learn)",
+    "summary": "Knowles describes adult learners as self-directed people who want to know why something matters, bring experience to it, and learn best when the content is organised around real problems they face now. This is an influential framework drawn from practice more than a finding from controlled experiments, so treat it as design guidance.",
+    "evidence": "Knowles, Holton, Swanson & Robinson, 2020, The Adult Learner, 9th ed. (Routledge) — sets out six assumptions: need to know, self-concept, experience, readiness, problem-centred orientation and internal motivation.",
+    "url": "https://doi.org/10.4324/9780429299612"
+  },
+  {
+    "principle": "Scenario-based learning and deliberate practice",
+    "summary": "Starting from a realistic problem makes learners call up what they already know, raises interest and gives new facts something to attach to, as long as guidance adapts to the learner. Skill then grows from practice aimed at a specific weakness with immediate feedback, not from repeating what is already comfortable.",
+    "evidence": "Schmidt, Rotgans & Yew, 2011, The process of problem-based learning: what works and why (Medical Education 45:792-806) — a review concluding that problems activate prior knowledge and spark interest and that flexible scaffolding helps; on practice see Ericsson, Krampe & Tesch-Römer, 1993 (Psychological Review 100:363-406), where experts had accumulated far more effortful, feedback-rich practice.",
+    "url": "https://doi.org/10.1111/j.1365-2923.2011.04035.x"
+  },
+  {
+    "principle": "Mastery learning",
+    "summary": "Requiring learners to show they have a unit before moving on, with extra help and a retest for those who have not, raises final achievement, and the weakest learners gain the most. The price is more time on each unit.",
+    "evidence": "Kulik, Kulik & Bangert-Drowns, 1990, Effectiveness of mastery learning programs: a meta-analysis (Review of Educational Research 60:265-299) — across 108 controlled studies mastery programmes raised exam scores by about half a standard deviation on average.",
+    "url": "https://doi.org/10.3102/00346543060002265"
+  },
+  {
+    "principle": "Confidence calibration (metacognition)",
+    "summary": "Asking learners how sure they are before showing the answer exposes the gap between what they think they know and what they do know. Mistakes made with high confidence are the ones most likely to be fixed once feedback arrives, because the surprise captures attention.",
+    "evidence": "Butterfield & Metcalfe, 2001, Errors committed with high confidence are hypercorrected (Journal of Experimental Psychology: Learning, Memory, and Cognition 27:1491-1494) — after feedback, high-confidence errors were corrected on a retest more often than low-confidence errors.",
+    "url": "https://doi.org/10.1037/0278-7393.27.6.1491"
+  }
+]

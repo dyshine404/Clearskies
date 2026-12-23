@@ -1,0 +1,1202 @@
+[
+  {
+    "section": "core",
+    "prompt": "Where is the ozone layer that shields the earth from harmful ultraviolet radiation?",
+    "choices": [
+      "In the troposphere, near ground level",
+      "In the stratosphere",
+      "In the ionosphere",
+      "Dissolved in the oceans"
+    ],
+    "answer": 1,
+    "explain": "The protective ozone layer sits in the stratosphere, roughly 10 to 30 miles up. Ozone at ground level is a pollutant, not a shield."
+  },
+  {
+    "section": "core",
+    "prompt": "Which element in CFC and HCFC refrigerants breaks down stratospheric ozone?",
+    "choices": [
+      "Chlorine",
+      "Fluorine",
+      "Hydrogen",
+      "Carbon"
+    ],
+    "answer": 0,
+    "explain": "Chlorine atoms released from CFCs and HCFCs destroy ozone. A single chlorine atom can break apart many thousands of ozone molecules."
+  },
+  {
+    "section": "core",
+    "prompt": "Which refrigerant family has the highest ozone depletion potential?",
+    "choices": [
+      "HFCs such as R-134a",
+      "HFOs such as R-1234yf",
+      "HCFCs such as R-22",
+      "CFCs such as R-12"
+    ],
+    "answer": 3,
+    "explain": "CFCs contain chlorine and no hydrogen, so they are very stable and reach the stratosphere intact. HCFCs deplete ozone less, and HFCs and HFOs contain no chlorine."
+  },
+  {
+    "section": "core",
+    "prompt": "R-134a and R-410A are HFC refrigerants. What is true of HFCs?",
+    "choices": [
+      "They contain chlorine and deplete ozone",
+      "They have zero ozone depletion potential but still contribute to global warming",
+      "They have no environmental impact and may be vented",
+      "They are flammable hydrocarbons"
+    ],
+    "answer": 1,
+    "explain": "HFCs contain no chlorine, so their ODP is zero. Most have a high global warming potential, which is why venting them is still illegal."
+  },
+  {
+    "section": "core",
+    "prompt": "R-22 belongs to which refrigerant family?",
+    "choices": [
+      "CFC",
+      "HFC",
+      "HCFC",
+      "HFO"
+    ],
+    "answer": 2,
+    "explain": "R-22 is a hydrochlorofluorocarbon. It contains hydrogen, chlorine, fluorine and carbon and has a lower ODP than CFCs."
+  },
+  {
+    "section": "core",
+    "prompt": "What is a likely human health effect of a thinner stratospheric ozone layer?",
+    "choices": [
+      "More cases of skin cancer and cataracts",
+      "More frostbite injuries",
+      "Lower blood oxygen levels",
+      "More carbon monoxide poisoning"
+    ],
+    "answer": 0,
+    "explain": "Less ozone lets more UV-B radiation reach the surface. That raises rates of skin cancer and cataracts and also harms crops and marine life."
+  },
+  {
+    "section": "core",
+    "prompt": "Which international treaty set the schedule for phasing out ozone-depleting substances?",
+    "choices": [
+      "The Kyoto Protocol",
+      "The Paris Agreement",
+      "The Clean Water Act",
+      "The Montreal Protocol"
+    ],
+    "answer": 3,
+    "explain": "The Montreal Protocol is the international agreement that phases out production of ozone-depleting substances. In the US it is carried out through the Clean Air Act."
+  },
+  {
+    "section": "core",
+    "prompt": "Under Section 608 of the Clean Air Act, what may a technician NOT do while servicing or disposing of an appliance?",
+    "choices": [
+      "Recover refrigerant into an approved cylinder",
+      "Knowingly vent CFC, HCFC or HFC refrigerant to the atmosphere",
+      "Recharge a system with recycled refrigerant",
+      "Use nitrogen to pressurize a system for leak testing"
+    ],
+    "answer": 1,
+    "explain": "Knowingly releasing these refrigerants during service, maintenance, repair or disposal is prohibited. Small de minimis releases that happen during good-faith recovery are not violations."
+  },
+  {
+    "section": "core",
+    "prompt": "A technician pulls refrigerant out of a system and stores it in a cylinder without testing or cleaning it. What is this called?",
+    "choices": [
+      "Reclaiming",
+      "Recycling",
+      "Recovery",
+      "Restoring"
+    ],
+    "answer": 2,
+    "explain": "Recovery means removing refrigerant in any condition and storing it in an external container. No cleaning or testing is implied."
+  },
+  {
+    "section": "core",
+    "prompt": "What does it mean to recycle refrigerant?",
+    "choices": [
+      "Reprocess it to virgin specifications and verify by lab analysis",
+      "Clean it for reuse by separating oil and passing it through devices such as filter-driers",
+      "Send it to a landfill in an approved cylinder",
+      "Mix it with new refrigerant to dilute contaminants"
+    ],
+    "answer": 1,
+    "explain": "Recycling reduces contaminants with oil separation and filter-driers, usually on the job site. It does not bring the refrigerant to a verified purity standard."
+  },
+  {
+    "section": "core",
+    "prompt": "What makes refrigerant reclaimed rather than recycled?",
+    "choices": [
+      "It is filtered once through a recovery machine",
+      "It is stored for at least 30 days",
+      "It is used only in the equipment it came from",
+      "It is reprocessed to the purity of new product and verified by chemical analysis"
+    ],
+    "answer": 3,
+    "explain": "Reclaimed refrigerant must meet the AHRI 700 purity standard, confirmed by laboratory analysis. Only an EPA-certified reclaimer can do this."
+  },
+  {
+    "section": "core",
+    "prompt": "You recover refrigerant from one customer's unit and want to sell it for use in another owner's equipment. What must happen first?",
+    "choices": [
+      "It must be reclaimed by an EPA-certified reclaimer",
+      "Nothing, as long as the cylinder is labeled",
+      "It must sit in the cylinder for 24 hours",
+      "It must be passed through a filter-drier once"
+    ],
+    "answer": 0,
+    "explain": "Used refrigerant that changes ownership must first be reclaimed to the AHRI 700 standard. It can go back into equipment of the same owner without reclaiming."
+  },
+  {
+    "section": "core",
+    "prompt": "How are refillable recovery cylinders identified by color?",
+    "choices": [
+      "Light blue body with a white top",
+      "Solid green",
+      "Gray body with a yellow top",
+      "Solid orange"
+    ],
+    "answer": 2,
+    "explain": "Recovery cylinders are gray with a yellow shoulder. Always confirm the label too, because color alone does not tell you which refrigerant is inside."
+  },
+  {
+    "section": "core",
+    "prompt": "What is the maximum liquid fill for a refillable recovery cylinder?",
+    "choices": [
+      "60% of capacity",
+      "80% of capacity",
+      "95% of capacity",
+      "100% of capacity"
+    ],
+    "answer": 1,
+    "explain": "Liquid refrigerant expands as it warms. Leaving at least 20% vapor space keeps a warming cylinder from going liquid-full and rupturing."
+  },
+  {
+    "section": "core",
+    "prompt": "Why must a disposable (non-refillable) refrigerant cylinder never be used to hold recovered refrigerant?",
+    "choices": [
+      "It is built for one use and is not approved for refilling, so it can fail",
+      "It holds too little refrigerant to be worth the time",
+      "It has no pressure rating at all",
+      "It would make the refrigerant flammable"
+    ],
+    "answer": 0,
+    "explain": "Disposable cylinders are single-use containers and refilling them is prohibited. Recover only into DOT-approved refillable cylinders."
+  },
+  {
+    "section": "core",
+    "prompt": "Before filling a refillable recovery cylinder, what should you check on the cylinder itself?",
+    "choices": [
+      "That it has been painted within the last year",
+      "That its hydrostatic test date is current and it is DOT approved",
+      "That it is completely full of nitrogen",
+      "That the valve has been removed"
+    ],
+    "answer": 1,
+    "explain": "Refillable cylinders must be DOT approved and retested on schedule, which is every five years for typical recovery cylinders. Do not fill one that is out of date or damaged."
+  },
+  {
+    "section": "core",
+    "prompt": "Why is it dangerous to pressurize a refrigeration system with oxygen or compressed air for leak testing?",
+    "choices": [
+      "It makes the refrigerant more toxic",
+      "It freezes the metering device",
+      "It lowers the system pressure too far",
+      "Oxygen mixed with oil under pressure can explode"
+    ],
+    "answer": 3,
+    "explain": "Oxygen or compressed air combined with refrigerant oil can ignite or explode. Use dry nitrogen instead."
+  },
+  {
+    "section": "core",
+    "prompt": "When using nitrogen from a high-pressure cylinder to pressure test a system, what must be in place?",
+    "choices": [
+      "A pressure regulator on the cylinder and a relief valve downstream of it",
+      "Only a hose with a shutoff valve",
+      "A vacuum pump connected in series",
+      "An open flame to check for leaks"
+    ],
+    "answer": 0,
+    "explain": "Nitrogen cylinders hold well over 2,000 psi. A regulator limits test pressure and a relief valve protects the system if the regulator fails."
+  },
+  {
+    "section": "core",
+    "prompt": "A large refrigerant release occurs in a closed mechanical room. What is the main hazard and the right response?",
+    "choices": [
+      "Fire; spray water on the leak",
+      "Oxygen deprivation; leave the area and ventilate, or use self-contained breathing apparatus",
+      "Electric shock; turn off the lights",
+      "Hearing damage; put in ear plugs"
+    ],
+    "answer": 1,
+    "explain": "Refrigerant vapor is heavier than air and displaces oxygen, which can cause suffocation. Evacuate and ventilate; only enter with SCBA."
+  },
+  {
+    "section": "core",
+    "prompt": "What protects you from frostbite when connecting and removing hoses that contain liquid refrigerant?",
+    "choices": [
+      "A dust mask",
+      "Ear protection",
+      "Gloves and safety glasses or goggles",
+      "Steel-toed boots"
+    ],
+    "answer": 2,
+    "explain": "Liquid refrigerant flashing at atmospheric pressure is extremely cold and freezes skin and eyes on contact. Wear gloves and eye protection."
+  },
+  {
+    "section": "core",
+    "prompt": "Who may purchase refrigerants such as R-22 or R-410A in cylinders for use in stationary equipment?",
+    "choices": [
+      "Anyone over 18",
+      "Only building owners",
+      "Only licensed electricians",
+      "Section 608 certified technicians, or employers of certified technicians"
+    ],
+    "answer": 3,
+    "explain": "Sales of ODS and HFC refrigerants for stationary equipment are restricted to certified technicians or their employers. Wholesalers must verify certification."
+  },
+  {
+    "section": "core",
+    "prompt": "Why are hoses and system volume dehydrated to a deep vacuum before charging?",
+    "choices": [
+      "To remove oil from the compressor",
+      "To remove moisture and non-condensables such as air",
+      "To cool the compressor windings",
+      "To test the reversing valve"
+    ],
+    "answer": 1,
+    "explain": "Evacuation boils off moisture and removes air. Moisture left in the system forms acids and can freeze at the metering device."
+  },
+  {
+    "section": "core",
+    "prompt": "A polyolester (POE) oil container is left open on the truck. Why is that a problem?",
+    "choices": [
+      "POE oil absorbs moisture from the air very readily",
+      "POE oil evaporates within minutes",
+      "POE oil becomes flammable in air",
+      "POE oil turns into mineral oil"
+    ],
+    "answer": 0,
+    "explain": "POE oil is hygroscopic and pulls moisture out of the air. Keep containers sealed and use what you open."
+  },
+  {
+    "section": "core",
+    "prompt": "Which statement about a refrigerant at saturation is correct?",
+    "choices": [
+      "Its pressure does not depend on temperature",
+      "Liquid and vapor cannot exist together",
+      "For a given pressure there is one matching saturation temperature",
+      "Its temperature rises as it boils at constant pressure"
+    ],
+    "answer": 2,
+    "explain": "At saturation, liquid and vapor exist together and pressure and temperature are tied to each other. That relationship is what a pressure-temperature chart shows."
+  },
+  {
+    "section": "core",
+    "prompt": "What must be on a cylinder of used refrigerant before it is shipped?",
+    "choices": [
+      "Only the technician's initials",
+      "A DOT classification label and identification of the refrigerant",
+      "A statement that the cylinder is empty",
+      "Nothing if it weighs under 50 lb"
+    ],
+    "answer": 1,
+    "explain": "Cylinders in transport must be properly labeled with the DOT hazard classification and the contents. They should also be secured upright."
+  },
+  {
+    "section": "type1",
+    "prompt": "Which appliance fits the EPA definition of a small appliance?",
+    "choices": [
+      "A 10 lb split system charged in the field",
+      "A 4 lb packaged terminal air conditioner charged and sealed at the factory",
+      "A walk-in cooler with a remote condensing unit",
+      "A car air conditioner"
+    ],
+    "answer": 1,
+    "explain": "A small appliance is fully manufactured, charged and hermetically sealed in a factory and holds 5 lb or less of refrigerant."
+  },
+  {
+    "section": "type1",
+    "prompt": "What is the maximum refrigerant charge for a small appliance under Section 608?",
+    "choices": [
+      "5 lb",
+      "2 lb",
+      "15 lb",
+      "50 lb"
+    ],
+    "answer": 0,
+    "explain": "The definition covers factory-sealed products with 5 lb or less, such as household refrigerators, freezers, window units, dehumidifiers and water coolers."
+  },
+  {
+    "section": "type1",
+    "prompt": "Which item is NOT a small appliance under Section 608?",
+    "choices": [
+      "A household freezer",
+      "A window air conditioner",
+      "A vending machine",
+      "A residential split system with a field-installed line set"
+    ],
+    "answer": 3,
+    "explain": "Split systems are assembled and charged or adjusted in the field, so they fall under Type II even if the charge is small."
+  },
+  {
+    "section": "type1",
+    "prompt": "Your recovery machine was made after November 15, 1993. The refrigerator's compressor runs. What portion of the charge must you recover?",
+    "choices": [
+      "70%",
+      "80%",
+      "90%",
+      "100%"
+    ],
+    "answer": 2,
+    "explain": "With an operating compressor, recovery equipment made on or after November 15, 1993 must recover 90% of the charge, or reach a 4 in. Hg vacuum."
+  },
+  {
+    "section": "type1",
+    "prompt": "Your recovery machine was made after November 15, 1993. The freezer's compressor does not run. What portion of the charge must you recover?",
+    "choices": [
+      "80%",
+      "90%",
+      "95%",
+      "60%"
+    ],
+    "answer": 0,
+    "explain": "With a non-operating compressor the requirement is 80% of the charge, or a 4 in. Hg vacuum."
+  },
+  {
+    "section": "type1",
+    "prompt": "Instead of meeting the percentage requirement, a small appliance may be evacuated to what level?",
+    "choices": [
+      "0 psig",
+      "4 in. Hg vacuum",
+      "15 in. Hg vacuum",
+      "500 microns"
+    ],
+    "answer": 1,
+    "explain": "Evacuating the small appliance to 4 inches of mercury vacuum satisfies the recovery requirement."
+  },
+  {
+    "section": "type1",
+    "prompt": "What describes system-dependent (passive) recovery?",
+    "choices": [
+      "The recovery machine has its own compressor",
+      "Refrigerant is flushed out with nitrogen",
+      "Refrigerant is vented and then replaced",
+      "Recovery relies on the appliance's compressor or the system's own pressure"
+    ],
+    "answer": 3,
+    "explain": "Passive recovery uses the appliance compressor or pressure difference to move refrigerant, often into a non-pressurized bag or a cold cylinder."
+  },
+  {
+    "section": "type1",
+    "prompt": "What describes self-contained (active) recovery equipment?",
+    "choices": [
+      "It has its own means, such as a compressor, to draw refrigerant out",
+      "It only works when the appliance compressor runs",
+      "It needs no cylinder",
+      "It is used only for flammable refrigerants"
+    ],
+    "answer": 0,
+    "explain": "Active recovery machines do not depend on the appliance to move refrigerant. They pump it into a recovery cylinder."
+  },
+  {
+    "section": "type1",
+    "prompt": "A refrigerator has a compressor that will not run and you are recovering with a passive device. What is the best approach?",
+    "choices": [
+      "Access the low side only",
+      "Access the high side only",
+      "Access both the high and low sides",
+      "Cut the tubing and let it drain"
+    ],
+    "answer": 2,
+    "explain": "With a dead compressor, refrigerant is trapped on both sides. Tapping both sides lets you reach the required recovery level."
+  },
+  {
+    "section": "type1",
+    "prompt": "During passive recovery from a unit with an inoperative compressor, what helps release refrigerant trapped in the compressor oil?",
+    "choices": [
+      "Cooling the compressor with ice",
+      "Heating the compressor and striking it with a rubber mallet",
+      "Running a vacuum pump on the cylinder",
+      "Adding nitrogen to the system"
+    ],
+    "answer": 1,
+    "explain": "Warming and gently striking the compressor shakes dissolved refrigerant out of the oil so it can be recovered."
+  },
+  {
+    "section": "type1",
+    "prompt": "When you use the appliance's own working compressor to recover refrigerant, where should you connect?",
+    "choices": [
+      "The low side only",
+      "Both sides at once",
+      "The condensate drain",
+      "The high side of the system"
+    ],
+    "answer": 3,
+    "explain": "A running compressor pumps refrigerant to the high side, so the charge is taken from a high-side access point."
+  },
+  {
+    "section": "type1",
+    "prompt": "Most small appliances have no service ports. How do you gain access to recover refrigerant?",
+    "choices": [
+      "Install a piercing-type access valve on the tubing",
+      "Loosen a flare nut",
+      "Drill the compressor shell",
+      "Cut the capillary tube"
+    ],
+    "answer": 0,
+    "explain": "Piercing valves clamp on and puncture the tube to provide access. Check that the valve seals before opening the system to your hoses."
+  },
+  {
+    "section": "type1",
+    "prompt": "After the repair, what should be done with a clamp-on (solderless) piercing valve?",
+    "choices": [
+      "Leave it as a permanent service port",
+      "Paint it red",
+      "Remove it, because these valves tend to leak over time",
+      "Tighten it another full turn"
+    ],
+    "answer": 2,
+    "explain": "Clamp-on piercing valves are for temporary access. Leaving them on invites a slow leak."
+  },
+  {
+    "section": "type1",
+    "prompt": "You install an access valve on a small appliance and the system pressure reads 0 psig. What should you do?",
+    "choices": [
+      "Start recovery anyway and run it for an hour",
+      "Do not start recovery; the charge has likely leaked out and air may be in the system",
+      "Add refrigerant to bring up the pressure",
+      "Pressurize it with oxygen to find the leak"
+    ],
+    "answer": 1,
+    "explain": "A reading of 0 psig suggests a leak has emptied the system. Recovering would only pull air into your cylinder."
+  },
+  {
+    "section": "type1",
+    "prompt": "You smell a strong, pungent odor while opening a small appliance sealed system. What does this suggest?",
+    "choices": [
+      "A compressor burnout has contaminated the system",
+      "The refrigerant is brand new",
+      "The evaporator fan failed",
+      "The door gasket is leaking"
+    ],
+    "answer": 0,
+    "explain": "A sharp acid smell points to a burnout. Expect acid and contaminated oil and take care not to cross-contaminate your equipment."
+  },
+  {
+    "section": "type1",
+    "prompt": "Refrigerators built before about 1950 may contain sulfur dioxide or methyl formate. What applies to them?",
+    "choices": [
+      "Recover into the same cylinder as R-12",
+      "Vent them indoors",
+      "Mix with nitrogen and recover",
+      "Do not recover them with modern recovery equipment"
+    ],
+    "answer": 3,
+    "explain": "These older refrigerants are not compatible with current recovery machines and cylinders. They need separate, special handling."
+  },
+  {
+    "section": "type1",
+    "prompt": "Recovery equipment used on small appliances must meet which requirement?",
+    "choices": [
+      "It must be made by the appliance manufacturer",
+      "It must be water cooled",
+      "It must be certified to EPA standards by an approved testing organization",
+      "It must hold at least 50 lb"
+    ],
+    "answer": 2,
+    "explain": "Recovery equipment made after November 15, 1993 has to be tested and certified by an EPA-approved lab to meet the recovery standards."
+  },
+  {
+    "section": "type1",
+    "prompt": "Many newer household refrigerators use R-600a (isobutane). What is the main added hazard?",
+    "choices": [
+      "It is highly toxic at low levels",
+      "It is flammable",
+      "It is corrosive to copper",
+      "It runs at extremely high pressure"
+    ],
+    "answer": 1,
+    "explain": "R-600a and R-290 are hydrocarbon refrigerants with an A3 flammability rating. Control ignition sources and ventilate."
+  },
+  {
+    "section": "type1",
+    "prompt": "What recovery equipment should be used on an appliance charged with R-290 or R-600a if you recover the charge?",
+    "choices": [
+      "Equipment specifically rated for flammable refrigerants",
+      "Any machine made after 1993",
+      "A machine designed only for R-12",
+      "A standard vacuum pump discharging indoors"
+    ],
+    "answer": 0,
+    "explain": "Ordinary recovery machines have switches and motors that can ignite hydrocarbons. Use equipment designed and labeled for flammable refrigerants."
+  },
+  {
+    "section": "type1",
+    "prompt": "How can you often recognize a small appliance that contains a flammable hydrocarbon refrigerant?",
+    "choices": [
+      "A blue compressor",
+      "A sight glass on the door",
+      "A larger power cord",
+      "Red markings on the tubing and a flammable refrigerant label"
+    ],
+    "answer": 3,
+    "explain": "Appliances using hydrocarbon refrigerants carry warning labels and red-marked process tubes or pipes at service points."
+  },
+  {
+    "section": "type1",
+    "prompt": "Who is responsible for making sure refrigerant has been recovered before a discarded refrigerator is scrapped?",
+    "choices": [
+      "The original manufacturer",
+      "The last owner only",
+      "The final person in the disposal chain, such as the scrap recycler or landfill operator",
+      "No one, if the unit is over 20 years old"
+    ],
+    "answer": 2,
+    "explain": "The final processor must either recover the refrigerant or verify, with a signed statement, that it was properly recovered earlier."
+  },
+  {
+    "section": "type1",
+    "prompt": "A scrap yard accepts refrigerators that were already evacuated by the supplier. What must the yard have?",
+    "choices": [
+      "Nothing if the units look empty",
+      "A signed statement verifying that the refrigerant was properly recovered",
+      "A Type III certified employee on site",
+      "A photo of each unit"
+    ],
+    "answer": 1,
+    "explain": "The final disposer needs signed documentation of prior recovery, including who recovered the refrigerant and when."
+  },
+  {
+    "section": "type1",
+    "prompt": "A technician holds only Type I certification. What may they service?",
+    "choices": [
+      "Small appliances only",
+      "Any system under 50 lb",
+      "Low-pressure chillers",
+      "Residential split systems"
+    ],
+    "answer": 0,
+    "explain": "Type I covers small appliances. Other equipment requires Type II, Type III or Universal certification."
+  },
+  {
+    "section": "type1",
+    "prompt": "When should you check a recovery cylinder or passive recovery container for small appliance work?",
+    "choices": [
+      "Only at the end of the year",
+      "Only when it is full",
+      "Never, they are maintenance-free",
+      "Before each use, to confirm it is the right type, has room and is not damaged"
+    ],
+    "answer": 3,
+    "explain": "Confirm the container is approved, in date, has capacity and holds the same refrigerant. Never mix refrigerants in one cylinder."
+  },
+  {
+    "section": "type1",
+    "prompt": "Why should you leak check the hoses and fittings of your recovery setup before recovering from a small appliance?",
+    "choices": [
+      "To warm up the machine",
+      "To calibrate the scale",
+      "To avoid releasing refrigerant and pulling air into the cylinder",
+      "To raise the cylinder pressure"
+    ],
+    "answer": 2,
+    "explain": "A leaking setup vents refrigerant and draws in air. With only a few ounces to pounds in the appliance, a small leak matters."
+  },
+  {
+    "section": "type2",
+    "prompt": "Under Section 608, the leak repair trigger rates apply to appliances with a full charge of at least how much ozone-depleting refrigerant?",
+    "choices": [
+      "5 lb",
+      "15 lb",
+      "50 lb",
+      "200 lb"
+    ],
+    "answer": 2,
+    "explain": "The Section 608 leak repair rules cover appliances with a full charge of 50 lb or more of ozone-depleting refrigerant."
+  },
+  {
+    "section": "type2",
+    "prompt": "A comfort cooling chiller holds 300 lb of R-22. Above what annual leak rate must the owner repair it?",
+    "choices": [
+      "10%",
+      "20%",
+      "30%",
+      "35%"
+    ],
+    "answer": 0,
+    "explain": "The trigger rate for comfort cooling appliances is 10% of the full charge per year."
+  },
+  {
+    "section": "type2",
+    "prompt": "A supermarket rack holds 1,200 lb of R-22. Above what annual leak rate must the owner take corrective action?",
+    "choices": [
+      "10%",
+      "20%",
+      "30%",
+      "5%"
+    ],
+    "answer": 1,
+    "explain": "Commercial refrigeration has a 20% annual leak rate threshold."
+  },
+  {
+    "section": "type2",
+    "prompt": "What is the annual leak rate threshold for industrial process refrigeration with 50 lb or more of ozone-depleting refrigerant?",
+    "choices": [
+      "10%",
+      "15%",
+      "20%",
+      "30%"
+    ],
+    "answer": 3,
+    "explain": "Industrial process refrigeration has the highest trigger rate, 30% per year."
+  },
+  {
+    "section": "type2",
+    "prompt": "An appliance exceeds its leak rate threshold. How long does the owner generally have to repair the leak?",
+    "choices": [
+      "30 days",
+      "7 days",
+      "90 days",
+      "One year"
+    ],
+    "answer": 0,
+    "explain": "Leaks must generally be repaired within 30 days of discovery, or the owner must prepare a retrofit or retirement plan. Longer periods apply in limited cases such as an industrial process shutdown."
+  },
+  {
+    "section": "type2",
+    "prompt": "After repairing a leak on an appliance that exceeded its threshold, what testing is required?",
+    "choices": [
+      "None if the leak was small",
+      "Only an oil analysis",
+      "An initial and a follow-up verification test",
+      "A hydrostatic test of the receiver"
+    ],
+    "answer": 2,
+    "explain": "The repair must be confirmed with an initial verification test and a follow-up verification test once the system is back at normal operating conditions."
+  },
+  {
+    "section": "type2",
+    "prompt": "EPA has also adopted leak repair rules for certain HFC appliances under the AIM Act. What is the most accurate statement for a technician?",
+    "choices": [
+      "HFC systems have never been covered by any federal leak rule",
+      "HFC rules are separate from the Section 608 ozone-depleting refrigerant rules and use a lower charge-size threshold, so check current EPA requirements",
+      "HFC rules apply only to systems over 2,000 lb",
+      "HFC systems may be topped off indefinitely without records"
+    ],
+    "answer": 1,
+    "explain": "The AIM Act leak repair provisions took effect in 2026 for many appliances with 15 lb or more of covered HFC refrigerant. The details are still being revised, so confirm the current rule."
+  },
+  {
+    "section": "type2",
+    "prompt": "R-22 is recovered from a system holding 150 lb using a recovery machine made after November 15, 1993. What level must be reached?",
+    "choices": [
+      "10 in. Hg vacuum",
+      "15 in. Hg vacuum",
+      "4 in. Hg vacuum",
+      "0 in. Hg vacuum (0 psig)"
+    ],
+    "answer": 3,
+    "explain": "For a high-pressure appliance such as R-22 with under 200 lb of charge, the required level is 0 in. Hg."
+  },
+  {
+    "section": "type2",
+    "prompt": "R-22 is recovered from a system holding 400 lb using a recovery machine made after November 15, 1993. What level must be reached?",
+    "choices": [
+      "10 in. Hg vacuum",
+      "0 in. Hg vacuum",
+      "4 in. Hg vacuum",
+      "25 mm Hg absolute"
+    ],
+    "answer": 0,
+    "explain": "For a high-pressure appliance with 200 lb or more, the required level is 10 in. Hg vacuum with post-1993 equipment."
+  },
+  {
+    "section": "type2",
+    "prompt": "An R-134a system with 250 lb of charge is opened using a recovery machine made after November 15, 1993. What recovery level is required?",
+    "choices": [
+      "0 in. Hg vacuum",
+      "4 in. Hg vacuum",
+      "15 in. Hg vacuum",
+      "10 in. Hg vacuum"
+    ],
+    "answer": 2,
+    "explain": "R-134a falls in the medium-pressure group in EPA's table. With 200 lb or more, the requirement is 15 in. Hg vacuum."
+  },
+  {
+    "section": "type2",
+    "prompt": "What recovery level is required for a very-high-pressure appliance, such as one using R-23?",
+    "choices": [
+      "15 in. Hg vacuum",
+      "0 in. Hg vacuum (0 psig)",
+      "10 in. Hg vacuum",
+      "29 in. Hg vacuum"
+    ],
+    "answer": 1,
+    "explain": "Very-high-pressure appliances only need to be brought down to 0 in. Hg, which is atmospheric pressure."
+  },
+  {
+    "section": "type2",
+    "prompt": "A system has a leak that makes the required recovery vacuum impossible to reach. What may the technician do?",
+    "choices": [
+      "Vent the remaining charge",
+      "Add nitrogen and vent the mixture",
+      "Skip recovery entirely",
+      "Recover to the lowest level attainable without drawing in air, which is 0 psig"
+    ],
+    "answer": 3,
+    "explain": "When leaks prevent reaching the required level, the system is evacuated to atmospheric pressure so air is not pulled into the recovered refrigerant."
+  },
+  {
+    "section": "type2",
+    "prompt": "System-dependent recovery equipment may not be used on appliances holding more than how much refrigerant?",
+    "choices": [
+      "15 lb",
+      "5 lb",
+      "50 lb",
+      "200 lb"
+    ],
+    "answer": 0,
+    "explain": "System-dependent equipment is limited to appliances with a full charge of 15 lb or less, unless it is a permanently attached pump-out unit."
+  },
+  {
+    "section": "type2",
+    "prompt": "Which job counts as a major repair under Section 608?",
+    "choices": [
+      "Replacing a filter-drier",
+      "Replacing a pressure switch",
+      "Replacing the compressor",
+      "Tightening a Schrader core"
+    ],
+    "answer": 2,
+    "explain": "A major repair involves removing the compressor, condenser, evaporator or an auxiliary heat exchanger coil."
+  },
+  {
+    "section": "type2",
+    "prompt": "To speed up recovery and reduce contamination of the recovery machine, what is the usual order?",
+    "choices": [
+      "Vapor first, then liquid",
+      "Liquid first, then the remaining vapor",
+      "Oil first, then liquid",
+      "Only vapor, never liquid"
+    ],
+    "answer": 1,
+    "explain": "Removing liquid first moves most of the charge quickly. The remaining vapor is then pulled down to the required level."
+  },
+  {
+    "section": "type2",
+    "prompt": "What is the push-pull recovery method used for?",
+    "choices": [
+      "Moving large amounts of liquid refrigerant quickly",
+      "Recovering the last traces of vapor",
+      "Dehydrating a system",
+      "Charging small appliances"
+    ],
+    "answer": 0,
+    "explain": "Push-pull uses the recovery machine to pull vapor from the cylinder and push it into the system, forcing liquid out. A vapor recovery step still follows."
+  },
+  {
+    "section": "type2",
+    "prompt": "A system has a receiver and service valves. How can you isolate the charge to work on the low side?",
+    "choices": [
+      "Open the system and vent the low side",
+      "Run the vacuum pump on the suction line",
+      "Remove the receiver",
+      "Pump the system down, storing refrigerant in the receiver and condenser"
+    ],
+    "answer": 3,
+    "explain": "Front-seating the liquid line or king valve and running the compressor pumps the charge into the high side so the low side can be opened."
+  },
+  {
+    "section": "type2",
+    "prompt": "What helps a recovery machine work faster on a hot day?",
+    "choices": [
+      "Wrapping the cylinder in insulation",
+      "Using the longest hoses available",
+      "Keeping the recovery cylinder cool, for example in the shade or with cooling",
+      "Leaving valve cores in every hose"
+    ],
+    "answer": 2,
+    "explain": "A cooler cylinder has lower pressure, so the recovery machine pushes against less head. Short, large-diameter hoses also help."
+  },
+  {
+    "section": "type2",
+    "prompt": "After reaching the required recovery vacuum, you close the valves and the system pressure rises back above 0 psig. What does that most likely mean?",
+    "choices": [
+      "The gauges are broken",
+      "Liquid refrigerant remains in the system, or refrigerant is boiling out of the oil",
+      "The system is fully empty",
+      "The recovery cylinder is leaking"
+    ],
+    "answer": 1,
+    "explain": "A pressure rise means refrigerant is still present. Repeat recovery until the level holds."
+  },
+  {
+    "section": "type2",
+    "prompt": "What is a good first step in leak checking a system that has lost its charge?",
+    "choices": [
+      "Pressurize with dry nitrogen and check with soap bubbles or a pressure hold",
+      "Pressurize with compressed air",
+      "Charge it full of refrigerant and wait",
+      "Pull a vacuum and listen for hissing"
+    ],
+    "answer": 0,
+    "explain": "Dry nitrogen is safe and inexpensive for pressure testing. Bubble solution pinpoints the leak and a standing pressure test confirms tightness."
+  },
+  {
+    "section": "type2",
+    "prompt": "Oil traces on a fitting or coil most often point to what?",
+    "choices": [
+      "Normal condensation",
+      "Overcharge",
+      "A restricted metering device",
+      "A refrigerant leak at that spot"
+    ],
+    "answer": 3,
+    "explain": "Oil travels with the refrigerant, so an oily spot is a classic sign of a leak location."
+  },
+  {
+    "section": "type2",
+    "prompt": "Why should a system be evacuated with the largest practical hoses and with valve cores removed?",
+    "choices": [
+      "To make the gauges read higher",
+      "To protect the compressor windings",
+      "To reduce restriction so the vacuum pump can pull down faster and deeper",
+      "To keep oil in the pump"
+    ],
+    "answer": 2,
+    "explain": "Small hoses and valve cores choke flow at low pressure. Less restriction means faster, deeper evacuation."
+  },
+  {
+    "section": "type2",
+    "prompt": "Where should the micron gauge be placed for the most accurate reading during evacuation?",
+    "choices": [
+      "On the vacuum pump inlet",
+      "On the system, as far from the vacuum pump as practical",
+      "On the recovery cylinder",
+      "On the nitrogen regulator"
+    ],
+    "answer": 1,
+    "explain": "A gauge at the pump reads the pump, not the system. Measuring at the system, then isolating the pump, shows the true vacuum."
+  },
+  {
+    "section": "type2",
+    "prompt": "Why should a hermetic compressor never be run or meggered while the system is in a deep vacuum?",
+    "choices": [
+      "The motor windings can arc and be damaged",
+      "The oil will overheat",
+      "The refrigerant will freeze",
+      "The contactor will weld shut"
+    ],
+    "answer": 0,
+    "explain": "In a deep vacuum the windings lose their insulating gas and can short. Never energize a compressor under vacuum."
+  },
+  {
+    "section": "type2",
+    "prompt": "When liquid charging a system that is in a vacuum, why is vapor often added first to raise the pressure?",
+    "choices": [
+      "To save refrigerant",
+      "To warm the cylinder",
+      "To clean the filter-drier",
+      "To avoid freezing water in a chiller barrel or damaging components with very cold liquid"
+    ],
+    "answer": 3,
+    "explain": "Liquid entering a deep vacuum flashes to a very low temperature. Raising pressure with vapor first prevents freezing in water-containing heat exchangers."
+  },
+  {
+    "section": "type3",
+    "prompt": "Which refrigerant is used in low-pressure appliances?",
+    "choices": [
+      "R-410A",
+      "R-123",
+      "R-404A",
+      "R-22"
+    ],
+    "answer": 1,
+    "explain": "R-123 and R-11 are low-pressure refrigerants found in centrifugal chillers. The others are high-pressure refrigerants."
+  },
+  {
+    "section": "type3",
+    "prompt": "What is unusual about how a low-pressure chiller's evaporator operates?",
+    "choices": [
+      "It runs below atmospheric pressure",
+      "It runs above 300 psig",
+      "It uses no refrigerant",
+      "It runs only in winter"
+    ],
+    "answer": 0,
+    "explain": "The low side of an R-123 or R-11 chiller operates in a vacuum, which is why leaks behave differently than in high-pressure systems."
+  },
+  {
+    "section": "type3",
+    "prompt": "A low-pressure chiller develops a leak on the evaporator side while running. What happens?",
+    "choices": [
+      "Refrigerant sprays out at high pressure",
+      "Oil is forced out of the leak",
+      "Nothing, until the charge is gone",
+      "Air and moisture are drawn into the system"
+    ],
+    "answer": 3,
+    "explain": "Because the low side is below atmospheric pressure, leaks pull air and moisture in. This raises head pressure and causes corrosion."
+  },
+  {
+    "section": "type3",
+    "prompt": "What is the job of the purge unit on a low-pressure chiller?",
+    "choices": [
+      "Add oil to the compressor",
+      "Cool the motor",
+      "Remove air and other non-condensables from the system",
+      "Heat the refrigerant for leak testing"
+    ],
+    "answer": 2,
+    "explain": "The purge unit collects and removes non-condensables that leak into the machine, returning refrigerant to the system."
+  },
+  {
+    "section": "type3",
+    "prompt": "Where does the purge unit draw from?",
+    "choices": [
+      "The bottom of the evaporator",
+      "The top of the condenser",
+      "The oil sump",
+      "The chilled water piping"
+    ],
+    "answer": 1,
+    "explain": "Non-condensables collect at the top of the condenser, so the purge unit takes its suction there."
+  },
+  {
+    "section": "type3",
+    "prompt": "The purge unit on a centrifugal chiller is running far more often than normal. What does this suggest?",
+    "choices": [
+      "A leak is letting air into the system",
+      "The chiller is overcharged",
+      "The chilled water flow is too high",
+      "The oil heater has failed"
+    ],
+    "answer": 0,
+    "explain": "Frequent purge operation means a lot of air is entering. Find and repair the leak, because each purge cycle also loses some refrigerant."
+  },
+  {
+    "section": "type3",
+    "prompt": "At what pressure is the rupture disc on a low-pressure chiller typically set to relieve?",
+    "choices": [
+      "5 psig",
+      "10 psig",
+      "50 psig",
+      "15 psig"
+    ],
+    "answer": 3,
+    "explain": "The rupture disc protects the shell and typically relieves at 15 psig. Service procedures stay well below that."
+  },
+  {
+    "section": "type3",
+    "prompt": "Where is the rupture disc on a low-pressure chiller located?",
+    "choices": [
+      "On the compressor discharge",
+      "On the purge unit outlet",
+      "On the evaporator",
+      "On the oil pump"
+    ],
+    "answer": 2,
+    "explain": "The rupture disc is mounted on the evaporator and its discharge should be piped outdoors."
+  },
+  {
+    "section": "type3",
+    "prompt": "What is the required evacuation level when recovering refrigerant from a low-pressure appliance?",
+    "choices": [
+      "0 psig",
+      "25 mm Hg absolute",
+      "10 in. Hg vacuum",
+      "500 microns"
+    ],
+    "answer": 1,
+    "explain": "Low-pressure appliances must be evacuated to 25 mm of mercury absolute, regardless of when the recovery equipment was made."
+  },
+  {
+    "section": "type3",
+    "prompt": "What is the correct order for recovering the charge from a low-pressure chiller?",
+    "choices": [
+      "Liquid first, then vapor",
+      "Vapor first, then liquid",
+      "Oil first, then vapor",
+      "Purge gas first, then liquid"
+    ],
+    "answer": 0,
+    "explain": "Liquid is removed first, then the large amount of vapor left behind is recovered down to the required level."
+  },
+  {
+    "section": "type3",
+    "prompt": "After all the liquid is removed from a large low-pressure chiller, what remains true?",
+    "choices": [
+      "The system is empty",
+      "Only air remains",
+      "The remaining vapor can be vented",
+      "A significant weight of refrigerant vapor is still in the machine"
+    ],
+    "answer": 3,
+    "explain": "A large shell full of vapor can hold many pounds of refrigerant. It must be recovered to 25 mm Hg absolute."
+  },
+  {
+    "section": "type3",
+    "prompt": "While pulling a low-pressure chiller into a deep vacuum, what prevents water in the tubes from freezing?",
+    "choices": [
+      "Turning off all the pumps",
+      "Adding oil to the evaporator",
+      "Circulating water through the tubes",
+      "Closing the water valves and draining nothing"
+    ],
+    "answer": 2,
+    "explain": "As pressure drops, the refrigerant gets very cold. Keeping water moving through the evaporator and condenser tubes prevents freeze damage."
+  },
+  {
+    "section": "type3",
+    "prompt": "What is the preferred way to raise pressure in a low-pressure chiller for leak checking?",
+    "choices": [
+      "Pressurize to 50 psig with air",
+      "Use controlled heat, such as circulating warm water, to raise refrigerant pressure",
+      "Run the compressor backward",
+      "Fill the shell with water"
+    ],
+    "answer": 1,
+    "explain": "Warming the refrigerant with hot water or heater blankets raises it above atmospheric pressure without adding non-condensables."
+  },
+  {
+    "section": "type3",
+    "prompt": "When raising pressure for a leak test on a low-pressure chiller, what pressure should not be exceeded?",
+    "choices": [
+      "10 psig",
+      "15 psig",
+      "30 psig",
+      "100 psig"
+    ],
+    "answer": 0,
+    "explain": "Stay at or below 10 psig. Going higher risks bursting the 15 psig rupture disc."
+  },
+  {
+    "section": "type3",
+    "prompt": "When charging an evacuated low-pressure chiller, why is refrigerant introduced as vapor first?",
+    "choices": [
+      "To save time",
+      "To cool the compressor",
+      "To lubricate the bearings",
+      "To keep liquid from flashing cold enough to freeze water in the tubes"
+    ],
+    "answer": 3,
+    "explain": "Liquid entering a deep vacuum boils at a very low temperature. Vapor is added until the saturation temperature is above 32°F, then liquid can follow."
+  },
+  {
+    "section": "type3",
+    "prompt": "Before removing oil from a low-pressure chiller, why is the oil heated?",
+    "choices": [
+      "To thin it so it pours faster",
+      "To burn off moisture",
+      "To drive dissolved refrigerant out of the oil",
+      "To test the oil heater"
+    ],
+    "answer": 2,
+    "explain": "Warm oil holds much less refrigerant. Heating it, commonly to around 130°F, reduces the refrigerant released when the oil is drained."
+  },
+  {
+    "section": "type3",
+    "prompt": "What symptom do air and other non-condensables cause in a running low-pressure chiller?",
+    "choices": [
+      "Low head pressure",
+      "Higher than normal condenser pressure",
+      "Frost on the purge unit",
+      "Low oil temperature"
+    ],
+    "answer": 1,
+    "explain": "Air trapped in the condenser adds its own pressure and takes up heat transfer surface, raising head pressure."
+  },
+  {
+    "section": "type3",
+    "prompt": "How are tube leaks in a low-pressure chiller commonly found?",
+    "choices": [
+      "By testing the water side, such as checking the water box or a drain valve with a leak detector",
+      "By adding dye to the oil",
+      "By listening at the compressor",
+      "By measuring motor amps"
+    ],
+    "answer": 0,
+    "explain": "With the refrigerant side under positive pressure, a leaking tube lets refrigerant into the water side, where a detector can find it. A hydrostatic tube test is another method."
+  },
+  {
+    "section": "type3",
+    "prompt": "A low-pressure chiller will sit idle for an extended period. How can air infiltration be limited?",
+    "choices": [
+      "Leave it in a deep vacuum",
+      "Open the purge vent",
+      "Drain all the oil",
+      "Keep the refrigerant slightly above atmospheric pressure"
+    ],
+    "answer": 3,
+    "explain": "Holding the machine at a slight positive pressure means any leak pushes outward instead of drawing air and moisture in."
+  },
+  {
+    "section": "type3",
+    "prompt": "A high-pressure cutout on recovery equipment used with low-pressure chillers is typically set at what pressure?",
+    "choices": [
+      "50 psig",
+      "150 psig",
+      "10 psig",
+      "300 psig"
+    ],
+    "answer": 2,
+    "explain": "The cutout is set at 10 psig to keep recovery pressure safely under the chiller's 15 psig rupture disc."
+  },
+  {
+    "section": "type3",
+    "prompt": "What safety equipment does a machinery room containing an R-123 chiller need?",
+    "choices": [
+      "A carbon monoxide alarm only",
+      "A refrigerant vapor monitor that alarms and starts ventilation",
+      "A sprinkler head above the chiller",
+      "No special equipment"
+    ],
+    "answer": 1,
+    "explain": "R-123 has a B1 safety classification, meaning higher toxicity. ASHRAE Standard 15 calls for a refrigerant detector in the equipment room."
+  },
+  {
+    "section": "type3",
+    "prompt": "Why is moisture inside a low-pressure chiller a serious problem?",
+    "choices": [
+      "It combines with refrigerant to form acids that corrode the machine",
+      "It raises the refrigerant's boiling point",
+      "It makes the purge unit run less",
+      "It lowers condenser pressure"
+    ],
+    "answer": 0,
+    "explain": "Moisture drawn in through leaks reacts to form acids, attacking tubes and motor insulation."
+  },
+  {
+    "section": "type3",
+    "prompt": "After a major repair on a low-pressure chiller, the system is evacuated for dehydration. What should be done if the vacuum must be broken before the final pull-down?",
+    "choices": [
+      "Let room air in",
+      "Use oxygen",
+      "Add water to the tubes",
+      "Break the vacuum with dry nitrogen"
+    ],
+    "answer": 3,
+    "explain": "Dry nitrogen adds no moisture. Never let air back into a system you are trying to dehydrate."
+  },
+  {
+    "section": "type3",
+    "prompt": "On a low-pressure chiller, where is liquid refrigerant normally charged?",
+    "choices": [
+      "Into the top of the condenser",
+      "Into the purge unit",
+      "Through the evaporator charging valve, at the lowest access point",
+      "Into the oil sump"
+    ],
+    "answer": 2,
+    "explain": "After vapor has raised the pressure enough, liquid is added through the evaporator charging valve."
+  },
+  {
+    "section": "type3",
+    "prompt": "Compared with a high-pressure system, why does recovery from a low-pressure chiller need a much deeper final vacuum?",
+    "choices": [
+      "The refrigerant is flammable",
+      "Its vapor pressure is so low that substantial refrigerant remains even at atmospheric pressure",
+      "The shells are smaller",
+      "The oil is thicker"
+    ],
+    "answer": 1,
+    "explain": "R-123 boils near 82°F at atmospheric pressure, so a chiller at 0 psig still holds a lot of refrigerant. That is why the requirement is 25 mm Hg absolute."
+  }
+]

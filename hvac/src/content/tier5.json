@@ -1,0 +1,652 @@
+[
+  {
+    "id": "t5-refrigeration-basics",
+    "tier": 5,
+    "title": "From comfort cooling to refrigeration",
+    "summary": "Box temperatures, evaporator TD, compression ratio and the extra parts you find on a refrigeration system.",
+    "minutes": 8,
+    "tags": ["commercial-refrigeration", "pressure", "components"],
+    "why": "A walk-in is the same cycle as an air conditioner, but the targets, the pressures and the cost of a mistake are different. Product worth thousands of dollars depends on you reading the system correctly.",
+    "objectives": [
+      "Tell medium temperature from low temperature applications by box and evaporator temperature",
+      "Work out evaporator TD and explain how it affects humidity in the box",
+      "Calculate compression ratio from gauge pressures",
+      "Explain the job of the receiver, liquid line solenoid and sight glass"
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "Same cycle, colder targets",
+        "body": "Comfort cooling holds a room near 75°F with an evaporator around 40°F. Refrigeration holds a **box** much colder.\n\n**Medium temperature** boxes (coolers) usually run about 35°F to 40°F, with the evaporator typically in the 20s. **Low temperature** boxes (freezers) usually run about 0°F to -10°F, with the evaporator often at -10°F to -20°F or lower.",
+        "tip": "Always ask what product is in the box. Fresh meat, flowers and ice cream all need different temperatures."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A walk-in is holding 37°F with dairy inside. What kind of application is it?",
+        "choices": ["Medium temperature", "Low temperature", "Comfort cooling", "Ultra-low temperature"],
+        "answer": 0,
+        "explain": "Coolers that hold product above freezing, around 35°F to 40°F, are medium temperature. Freezers near 0°F and below are low temperature."
+      },
+      {
+        "type": "concept",
+        "title": "Evaporator TD",
+        "body": "In refrigeration, **TD** means box air temperature minus evaporator saturation temperature. You get the saturation temperature from suction pressure and the PT chart.\n\nTD controls humidity. A small TD keeps the coil closer to box temperature, so it pulls less moisture out of the air. A large TD dries the box. A typical walk-in cooler is designed for about a **10°F TD**, which holds fairly high humidity for general food storage.",
+        "tip": "Measure suction pressure at the evaporator outlet when you can. Pressure drop in a long suction line makes the reading at the compressor lower."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A cooler is at 38°F. Suction pressure at the evaporator converts to a saturation temperature of 27°F. What is the evaporator TD?",
+        "answer": 11,
+        "tolerance": 0.5,
+        "unit": "°F",
+        "explain": "TD = box temperature − evaporator saturation temperature = 38 − 27 = 11°F. That is close to the 10°F design value for a typical walk-in cooler."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A florist's cooler needs high humidity so the flowers do not dry out. What evaporator TD suits it?",
+        "choices": ["A small TD, with a generously sized coil", "A large TD, with a small coil", "TD does not affect humidity", "The largest TD the compressor can produce"],
+        "answer": 0,
+        "explain": "A small TD means the coil runs closer to box temperature and removes less moisture, so humidity stays high. That takes more coil surface for the same capacity."
+      },
+      {
+        "type": "concept",
+        "title": "Compression ratio",
+        "body": "**Compression ratio** = absolute discharge pressure ÷ absolute suction pressure. Absolute pressure (psia) is gauge pressure plus about 14.7 at sea level.\n\nYou must convert first. Dividing gauge pressures gives the wrong answer, and it gets badly wrong at low suction pressures.",
+        "tip": "If suction is in a vacuum, convert inches of mercury to psia before dividing. Do not add 14.7 to a vacuum reading."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A medium temperature system runs 45.3 psig suction and 225.3 psig discharge. What is the compression ratio?",
+        "answer": 4,
+        "tolerance": 0.1,
+        "unit": ":1",
+        "explain": "Suction: 45.3 + 14.7 = 60 psia. Discharge: 225.3 + 14.7 = 240 psia. 240 ÷ 60 = 4, so the ratio is 4 to 1."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A freezer runs 15.3 psig suction and 255.3 psig discharge. What is the compression ratio?",
+        "answer": 9,
+        "tolerance": 0.1,
+        "unit": ":1",
+        "explain": "Suction: 15.3 + 14.7 = 30 psia. Discharge: 255.3 + 14.7 = 270 psia. 270 ÷ 30 = 9, so the ratio is 9 to 1. Low suction pressure drives the ratio up fast."
+      },
+      {
+        "type": "concept",
+        "title": "Why low temp is hard on compressors",
+        "body": "A high compression ratio means more heat of compression and a **hotter discharge**. Very hot discharge gas breaks down oil and damages valves.\n\nThe compressor also moves less refrigerant per stroke, because the gas trapped at the top of the cylinder re-expands further. And the suction vapor is thin, so there is less mass flow to cool a suction-cooled motor. Anything that lowers suction or raises head pressure makes all of this worse."
+      },
+      {
+        "type": "tf",
+        "prompt": "On a freezer, a dirty condenser raises the compression ratio.",
+        "answer": true,
+        "explain": "A dirty condenser raises discharge pressure. With suction unchanged, absolute discharge ÷ absolute suction goes up, and so does discharge temperature."
+      },
+      {
+        "type": "concept",
+        "title": "Receiver, solenoid and sight glass",
+        "body": "A **receiver** is a tank after the condenser that stores liquid. It lets the charge move around as load and outdoor temperature change, and it holds the charge during pump-down.\n\nA **liquid line solenoid** valve stops liquid flow to the evaporator when the box is satisfied. A **sight glass** in the liquid line shows whether solid liquid is reaching the expansion valve, and its **moisture indicator** changes color when the system is wet."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each part to its job.",
+        "pairs": [
+          ["Receiver", "Stores liquid refrigerant"],
+          ["Liquid line solenoid", "Stops liquid flow to the evaporator"],
+          ["Sight glass", "Shows liquid condition in the line"],
+          ["Moisture indicator", "Changes color when the system is wet"]
+        ],
+        "explain": "The receiver stores liquid, the solenoid shuts off flow, the sight glass lets you see the liquid, and the indicator element reacts to moisture."
+      },
+      {
+        "type": "mcq",
+        "prompt": "You see bubbles in the liquid line sight glass. What is the right conclusion?",
+        "choices": [
+          "Something may be wrong, so check subcooling, the drier and operating conditions before adding refrigerant",
+          "The system is definitely low on charge, so add refrigerant until the glass clears",
+          "The system is overcharged",
+          "The compressor valves have failed"
+        ],
+        "answer": 0,
+        "explain": "Bubbles can come from low charge, but also from a restricted drier upstream, low head pressure or a sudden load change. Charging to a clear glass alone can overcharge the system."
+      }
+    ],
+    "flashcards": [
+      { "q": "Typical medium temp box temperature?", "a": "About 35°F to 40°F, with the evaporator usually in the 20s." },
+      { "q": "Typical low temp box temperature?", "a": "About 0°F to -10°F, with the evaporator often -10°F to -20°F or lower." },
+      { "q": "What is evaporator TD?", "a": "Box air temperature minus evaporator saturation temperature." },
+      { "q": "How does TD affect humidity?", "a": "Small TD keeps humidity high. Large TD dries the box." },
+      { "q": "Compression ratio formula?", "a": "Absolute discharge pressure ÷ absolute suction pressure (psig + 14.7)." },
+      { "q": "What does a receiver do?", "a": "Stores liquid refrigerant after the condenser and holds the charge during pump-down." }
+    ]
+  },
+  {
+    "id": "t5-defrost",
+    "tier": 5,
+    "title": "Defrost",
+    "summary": "How coolers and freezers clear frost from the coil, and what it looks like when defrost fails.",
+    "minutes": 7,
+    "tags": ["defrost", "commercial-refrigeration", "controls"],
+    "why": "Any coil running below 32°F collects frost. A failed defrost turns into an iced coil and a warm box within a day or two, and it is one of the most common refrigeration calls.",
+    "objectives": [
+      "Choose between off-cycle, electric and hot gas defrost for an application",
+      "Explain how a defrost starts and how it ends",
+      "Explain fan delay and drain line heat",
+      "Recognize the symptoms of a failed defrost"
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "Why coils frost",
+        "body": "Moisture in the box air freezes onto any coil surface below 32°F. Frost insulates the fins and blocks airflow.\n\nAs frost builds, the coil picks up less heat, suction pressure falls and the box warms up. **Defrost** is the planned break that melts the frost and drains the water away."
+      },
+      {
+        "type": "concept",
+        "title": "Off-cycle (air) defrost",
+        "body": "In a medium temperature box, the air is above freezing. If the compressor stops and the **evaporator fans keep running**, the box air itself melts the frost.\n\nThis is **off-cycle** or **air defrost**. It needs no heaters. It only works when box air is warm enough, typically about 35°F or higher.",
+        "tip": "A cooler set too cold, or one that never cycles off, can ice up even though nothing is broken. Check the setpoint and run time first."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Why does off-cycle defrost not work in a freezer?",
+        "choices": [
+          "The box air is below freezing, so it cannot melt the frost",
+          "Freezer coils never frost",
+          "Freezer fans cannot run with the compressor off",
+          "Freezers use a different refrigerant"
+        ],
+        "answer": 0,
+        "explain": "Air defrost uses box air as the heat source. Air at 0°F cannot melt ice, so freezers need added heat from electric heaters or hot gas."
+      },
+      {
+        "type": "concept",
+        "title": "Electric and hot gas defrost",
+        "body": "**Electric defrost** uses resistance heaters fastened to the coil and drain pan. Refrigeration stops, the fans stop and the heaters melt the frost.\n\n**Hot gas defrost** sends hot discharge gas through the evaporator to heat it from the inside. It is fast and uses heat the system already has, but it needs extra valves and piping. It is common on supermarket racks and many ice machines."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each defrost type to its heat source.",
+        "pairs": [
+          ["Off-cycle defrost", "Box air above freezing"],
+          ["Electric defrost", "Resistance heaters on the coil"],
+          ["Hot gas defrost", "Compressor discharge gas"]
+        ],
+        "explain": "Air defrost uses the box air, electric defrost uses heaters, and hot gas defrost uses discharge gas routed through the evaporator."
+      },
+      {
+        "type": "concept",
+        "title": "Starting and ending a defrost",
+        "body": "A defrost clock or electronic controller usually **starts defrost by time**, for example several times a day on a freezer.\n\nThe best way to end it is **by temperature**: a termination sensor on the coil ends defrost when the coil is clear, often set around 45°F to 55°F depending on the manufacturer. A **maximum time** setting is the fail-safe. It ends the defrost anyway if the sensor never trips.",
+        "tip": "If every defrost runs to the fail-safe time, find out why. Suspect a bad termination sensor, a weak or open heater, or very heavy frost."
+      },
+      {
+        "type": "mcq",
+        "prompt": "On a time-initiated, temperature-terminated defrost, what is the fail-safe time for?",
+        "choices": [
+          "It ends the defrost if the termination sensor never reaches its setpoint",
+          "It starts the defrost early when the coil is iced",
+          "It sets how long the fans run after defrost",
+          "It locks out the compressor on high pressure"
+        ],
+        "answer": 0,
+        "explain": "Temperature normally ends the defrost. The fail-safe is a maximum time that stops the heaters if temperature termination fails, so the box does not overheat."
+      },
+      {
+        "type": "concept",
+        "title": "Fan delay and drain heat",
+        "body": "Right after defrost, the coil is warm and wet. If the fans started at once, they would blow warm air and water droplets onto the product. **Fan delay** keeps the fans off until the coil has pulled back down, often to around 25°F to 30°F, so the droplets refreeze on the fins.\n\nIn a freezer, the **drain pan and drain line need heat** too, or the meltwater refreezes and backs up into the coil. The trap belongs outside the freezing space."
+      },
+      {
+        "type": "order",
+        "prompt": "Put the steps of an electric defrost on a freezer in order.",
+        "items": [
+          "The controller starts defrost; refrigeration and fans stop",
+          "Heaters come on and frost melts",
+          "The termination sensor reaches its setpoint; heaters go off",
+          "Refrigeration restarts with the fans still off",
+          "The coil gets cold again and the fans restart"
+        ],
+        "explain": "Time starts the defrost, heaters melt the frost, temperature ends it, then the coil is cooled before the fans come back on. That last step is the fan delay."
+      },
+      {
+        "type": "tf",
+        "prompt": "After a freezer defrost, the evaporator fans should start at the same moment as the heaters shut off.",
+        "answer": false,
+        "explain": "The fans wait until the coil is cold again. Starting them at once would blow heat and water into the box and can build ice on the ceiling and product."
+      },
+      {
+        "type": "concept",
+        "title": "When defrost fails",
+        "body": "The signs are a coil **packed solid with ice**, weak or no air from the evaporator, **box temperature creeping up** and **low suction pressure**, because the iced coil cannot absorb heat.\n\nCheck the simple things first: the clock or controller time and settings, the heaters for amp draw, the termination sensor and the drain. Ice only at the bottom of the coil or in the pan points to a drain problem."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A walk-in freezer is at 20°F and climbing. The coil is a block of ice and suction pressure is low. What do you check first?",
+        "choices": [
+          "The defrost system: clock or controller, heaters and termination",
+          "Whether to add refrigerant because suction is low",
+          "Whether the compressor needs replacing",
+          "Whether to raise the box setpoint"
+        ],
+        "answer": 0,
+        "explain": "An iced coil causes low suction by itself. Clear the ice safely and find out why defrost failed before touching the charge."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A freezer coil defrosts clean, but ice builds in the drain pan and creeps up into the bottom of the coil. What is the likely cause?",
+        "choices": [
+          "A failed drain pan or drain line heater, or a blocked drain",
+          "A low refrigerant charge",
+          "A defrost that ends too early by time",
+          "An oversized expansion valve"
+        ],
+        "answer": 0,
+        "explain": "If the frost melts but the water cannot leave, it refreezes in the pan. Check the pan heater, drain line heater, slope and trap location."
+      }
+    ],
+    "flashcards": [
+      { "q": "What is off-cycle defrost?", "a": "Compressor off, fans running. Box air above freezing melts the frost." },
+      { "q": "How does a defrost usually start?", "a": "By time, from a defrost clock or controller." },
+      { "q": "Best way to end a defrost?", "a": "By coil temperature, with a maximum time as the fail-safe." },
+      { "q": "What is fan delay for?", "a": "Keeps fans off after defrost until the coil is cold, so heat and water are not blown into the box." },
+      { "q": "Why heat a freezer drain line?", "a": "So meltwater does not refreeze and back up into the pan and coil." },
+      { "q": "Three signs of failed defrost?", "a": "Iced coil, rising box temperature and low suction pressure." }
+    ]
+  },
+  {
+    "id": "t5-controls-valves",
+    "tier": 5,
+    "title": "Refrigeration controls and valves",
+    "summary": "Pump-down, pressure controls, EPR and CPR valves, head pressure control and oil safety.",
+    "minutes": 9,
+    "tags": ["commercial-refrigeration", "controls", "components"],
+    "why": "Refrigeration systems run all year, in all weather, often with the compressor outdoors. These controls are what keep liquid out of the compressor and keep the system working at 0°F outside.",
+    "objectives": [
+      "Describe the pump-down cycle step by step",
+      "Set and check a low pressure control using cut-in, cut-out and differential",
+      "Tell an EPR valve from a CPR valve and say what each protects",
+      "Explain head pressure control and net oil pressure"
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "The pump-down cycle",
+        "body": "In a pump-down system, the box thermostat does not switch the compressor. It switches the **liquid line solenoid**.\n\nWhen the box is cold enough, the solenoid closes. The compressor keeps running and pumps the low side refrigerant into the condenser and receiver. When suction falls to the **low pressure control** cut-out, the compressor stops. On a call for cooling, the solenoid opens, low side pressure rises to the cut-in and the compressor starts.",
+        "tip": "Pump-down keeps liquid out of the evaporator and crankcase during the off cycle, which protects the compressor on start-up."
+      },
+      {
+        "type": "order",
+        "prompt": "Put the pump-down sequence in order, starting with the box reaching temperature.",
+        "items": [
+          "The thermostat is satisfied and opens",
+          "The liquid line solenoid closes",
+          "The compressor pumps the low side down",
+          "The low pressure control opens and the compressor stops",
+          "The thermostat calls and the solenoid opens",
+          "Suction rises to cut-in and the compressor starts"
+        ],
+        "explain": "The thermostat controls the solenoid, and the low pressure control starts and stops the compressor based on suction pressure."
+      },
+      {
+        "type": "concept",
+        "title": "Cut-in, cut-out and differential",
+        "body": "A pressure control has two points. On a low pressure control, **cut-in** is the pressure where the contacts close and **cut-out** is where they open.\n\n**Differential** is the gap between them: cut-out = cut-in − differential. Many controls are set by adjusting cut-in and differential, so read the scale labels carefully. Verify the real trip points with gauges, because the scales are only approximate."
+      },
+      {
+        "type": "numeric",
+        "prompt": "A low pressure control is set for a 30 psig cut-in and a 20 psig differential. At what pressure does it cut out?",
+        "answer": 10,
+        "tolerance": 0.5,
+        "unit": "psig",
+        "explain": "Cut-out = cut-in − differential = 30 − 20 = 10 psig."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A pump-down system shuts off, then restarts for a few seconds every couple of minutes with no call for cooling. What is the likely cause?",
+        "choices": [
+          "Refrigerant leaking back to the low side through the solenoid or the compressor valves",
+          "A low pressure control differential set too wide",
+          "A dirty condenser",
+          "Too much subcooling"
+        ],
+        "answer": 0,
+        "explain": "If low side pressure creeps back up to cut-in during the off cycle, something is leaking through: usually a liquid line solenoid that does not seal or leaking compressor discharge valves."
+      },
+      {
+        "type": "concept",
+        "title": "EPR and CPR valves",
+        "body": "An **EPR** (evaporator pressure regulator) sits at the evaporator outlet. It keeps evaporator pressure from dropping **below** its setting, so that coil does not run too cold. It is used where one compressor serves boxes at different temperatures.\n\nA **CPR** (crankcase pressure regulator) sits in the suction line near the compressor. It keeps the pressure reaching the compressor from rising **above** its setting, which protects the motor from overload during a hot pull-down or after defrost.",
+        "tip": "Memory aid: EPR looks back at the evaporator. CPR looks forward at the compressor."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each valve or control to what it protects.",
+        "pairs": [
+          ["EPR valve", "Evaporator from running too cold"],
+          ["CPR valve", "Compressor motor from overload"],
+          ["High pressure control", "System from excessive head pressure"],
+          ["Low pressure control", "Compressor from running at low suction"]
+        ],
+        "explain": "The EPR holds evaporator pressure up, the CPR limits suction pressure at the compressor, and the high and low pressure controls stop the compressor at unsafe pressures."
+      },
+      {
+        "type": "concept",
+        "title": "Head pressure control",
+        "body": "In cold weather, an outdoor condenser works too well. Head pressure drops, and the expansion valve no longer has enough pressure difference to feed the coil.\n\n**Fan cycling** turns condenser fans off as head pressure falls. A **condenser flooding valve**, often called a headmaster, backs liquid up in the condenser to take surface out of use. Flooding needs a receiver and extra refrigerant, the **winter charge**, to fill the condenser and still feed the liquid line.",
+        "tip": "A flooded-condenser system that works in summer and starves in winter is often short of charge. Follow the manufacturer's charging method for the lowest expected ambient."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Why does a system with a condenser flooding valve need more refrigerant than the same system without one?",
+        "choices": [
+          "In cold weather much of the condenser fills with liquid, and the liquid line still needs a full supply",
+          "The valve leaks refrigerant in normal operation",
+          "The extra charge raises the evaporator temperature",
+          "Extra refrigerant lubricates the compressor"
+        ],
+        "answer": 0,
+        "explain": "Flooding works by filling condenser tubes with liquid to reduce the surface that can condense. That liquid has to come from somewhere, so the system carries a winter charge in the receiver."
+      },
+      {
+        "type": "concept",
+        "title": "Oil pressure and other safeties",
+        "body": "On compressors with an oil pump, what matters is **net oil pressure**: oil pump discharge pressure minus crankcase (suction) pressure. An **oil pressure safety** control trips if net pressure stays too low for longer than its time delay, and it usually needs a manual reset.\n\nA **crankcase heater** keeps the oil warm during the off cycle so refrigerant does not migrate into it. Oil thinned with liquid refrigerant foams on start-up and washes out the bearings."
+      },
+      {
+        "type": "numeric",
+        "prompt": "The oil pump discharge gauge reads 65 psig and crankcase pressure is 25 psig. What is the net oil pressure?",
+        "answer": 40,
+        "tolerance": 0.5,
+        "unit": "psi",
+        "explain": "Net oil pressure = oil pump discharge − crankcase pressure = 65 − 25 = 40 psi. Compare it with the compressor manufacturer's required range."
+      },
+      {
+        "type": "tf",
+        "prompt": "If an oil pressure safety control trips, the right fix is to reset it and leave.",
+        "answer": false,
+        "explain": "A trip means the compressor ran without enough oil pressure. Find the cause, such as low oil level, oil trapped in the system, liquid floodback or a worn pump, before resetting. Repeated resets destroy compressors."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A compressor has sat off in cold weather with a failed crankcase heater. What is the risk on start-up?",
+        "choices": [
+          "Refrigerant has migrated into the oil, which will foam and leave the bearings poorly lubricated",
+          "The oil is too hot and too thin",
+          "Head pressure will be too high to start",
+          "The low pressure control will not close"
+        ],
+        "answer": 0,
+        "explain": "Refrigerant migrates to the coldest part of the system and condenses in the oil. On start-up the pressure drops, the refrigerant boils out, and the oil foams and leaves the crankcase."
+      }
+    ],
+    "flashcards": [
+      { "q": "In a pump-down system, what does the thermostat control?", "a": "The liquid line solenoid. The low pressure control runs the compressor." },
+      { "q": "Cut-out formula for a low pressure control?", "a": "Cut-out = cut-in − differential." },
+      { "q": "What does an EPR valve do?", "a": "Keeps evaporator pressure from falling below its setting." },
+      { "q": "What does a CPR valve do?", "a": "Limits suction pressure at the compressor to prevent motor overload." },
+      { "q": "What is net oil pressure?", "a": "Oil pump discharge pressure minus crankcase (suction) pressure." },
+      { "q": "What is winter charge?", "a": "Extra refrigerant needed to flood the condenser in cold weather and still feed the liquid line." }
+    ]
+  },
+  {
+    "id": "t5-refrigerant-blends",
+    "tier": 5,
+    "title": "Blends, glide and newer refrigerants",
+    "summary": "Temperature glide, dew and bubble points, A2L handling, propane and the basics of CO2.",
+    "minutes": 9,
+    "tags": ["refrigerants", "a2l", "co2"],
+    "why": "The refrigerants on your truck are changing. Reading the wrong column of a PT chart, or treating a flammable or very high pressure refrigerant like an old one, leads to bad charges and real danger.",
+    "objectives": [
+      "Explain temperature glide and why zeotropic blends are charged as liquid",
+      "Use dew point for superheat and bubble point for subcooling",
+      "Describe the handling changes for A2L and A3 refrigerants",
+      "Explain what makes CO2 systems different"
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "Zeotropic blends and glide",
+        "body": "A **zeotropic blend** is a mix of refrigerants that boil at different temperatures. At one pressure, it does not boil at a single temperature. It starts boiling at the **bubble point** and finishes at the **dew point**.\n\nThe difference between the two is **temperature glide**. Blends with a 400-series number, such as R-407C or R-448A, are zeotropic. Blends with a 500-series number, such as R-507A, behave almost like a single refrigerant.",
+        "visual": "saturation"
+      },
+      {
+        "type": "mcq",
+        "prompt": "At a fixed pressure, at what point has a zeotropic blend just finished boiling into vapor?",
+        "choices": ["Dew point", "Bubble point", "Critical point", "Triple point"],
+        "answer": 0,
+        "explain": "Bubble point is where the liquid first starts to boil. Dew point is where the last liquid has boiled, which is also where vapor first starts to condense."
+      },
+      {
+        "type": "concept",
+        "title": "Which column to use",
+        "body": "Superheat is measured on vapor, so use the **dew point** temperature: superheat = suction line temperature − dew point.\n\nSubcooling is measured on liquid, so use the **bubble point** temperature: subcooling = bubble point − liquid line temperature.\n\nA digital manifold set to the right refrigerant does this for you. With a paper chart, check which column you are reading.",
+        "tip": "Memory aid: dew forms from vapor, so dew goes with superheat. Bubbles form in liquid, so bubble goes with subcooling."
+      },
+      {
+        "type": "numeric",
+        "prompt": "On a blend with glide, the PT chart at your suction pressure shows bubble point 17°F and dew point 27°F. The suction line is 35°F. What is the superheat?",
+        "answer": 8,
+        "tolerance": 0.5,
+        "unit": "°F",
+        "explain": "Use dew point for superheat: 35 − 27 = 8°F. Using the bubble point would give 18°F and make the coil look starved."
+      },
+      {
+        "type": "numeric",
+        "prompt": "At the liquid line pressure, the chart shows bubble point 100°F and dew point 108°F. The liquid line is 92°F. What is the subcooling?",
+        "answer": 8,
+        "tolerance": 0.5,
+        "unit": "°F",
+        "explain": "Use bubble point for subcooling: 100 − 92 = 8°F. Using the dew point would give 16°F and hide a low charge."
+      },
+      {
+        "type": "concept",
+        "title": "R-404A and what replaces it",
+        "body": "**R-404A** and **R-507A** were the standard for commercial refrigeration. Both have very little glide and a very high global warming potential, close to 4,000.\n\nLower-GWP replacements such as **R-448A** and **R-449A** have a GWP near 1,400 and a noticeable glide of several degrees. They are not drop-in: follow the equipment and refrigerant manufacturer's retrofit guidance for oil, valve settings and seals."
+      },
+      {
+        "type": "concept",
+        "title": "Fractionation",
+        "body": "Because the parts of a zeotropic blend boil at different temperatures, the vapor in a cylinder is not the same mix as the liquid. If you charge vapor, the system gets the wrong composition. This is **fractionation**.\n\nAlways take zeotropic blends from the cylinder **as liquid**. Meter the liquid into the suction side carefully so the compressor is not slugged. A vapor leak from a system can shift the blend too, so follow the manufacturer's advice on topping off after a leak."
+      },
+      {
+        "type": "tf",
+        "prompt": "Zeotropic blends should be removed from the cylinder as liquid.",
+        "answer": true,
+        "explain": "The liquid in the cylinder has the correct blend. Vapor is richer in the lower boiling components, so vapor charging puts the wrong mix in the system and leaves the wrong mix in the cylinder."
+      },
+      {
+        "type": "concept",
+        "title": "A2L and A3 refrigerants",
+        "body": "**A2L** refrigerants such as **R-454B** and **R-32** have low toxicity and are **mildly flammable**: hard to ignite and slow burning, but they can burn. **A3** refrigerants such as **R-290 (propane)** are highly flammable.\n\nUse recovery machines, vacuum pumps and leak detectors rated for flammable refrigerants. Ventilate the work area, remove ignition sources, and purge with nitrogen before brazing. Flammable refrigerant cylinders carry red markings, and their connections are commonly **left-hand thread**. That convention comes from flammable gases such as A3, and many A2L cylinders follow it.",
+        "tip": "Never use air or oxygen to pressure test. Use dry nitrogen, and read the unit label for the refrigerant before connecting anything."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each refrigerant to its safety class.",
+        "pairs": [
+          ["R-404A", "A1: no flame propagation"],
+          ["R-454B", "A2L: mildly flammable"],
+          ["R-290", "A3: highly flammable"],
+          ["R-744", "A1: non-flammable, very high pressure"]
+        ],
+        "explain": "R-404A and CO2 (R-744) are A1. R-454B and R-32 are A2L. Propane (R-290) is A3."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Why is R-290 mostly found in small self-contained cases and reach-ins?",
+        "choices": [
+          "Standards limit how much propane one circuit may hold, so it suits small factory-sealed systems",
+          "Propane is a poor refrigerant that only works in small systems",
+          "Propane cannot be used below freezing",
+          "Propane needs very high operating pressures"
+        ],
+        "answer": 0,
+        "explain": "Propane is an efficient refrigerant, but it is highly flammable. Charge was long limited to about 150 grams per circuit, and newer standards allow somewhat more in certified equipment. Always charge by weight to the data plate."
+      },
+      {
+        "type": "concept",
+        "title": "CO2 (R-744) basics",
+        "body": "CO2 runs at **very high pressures**. A cylinder at room temperature is already above 800 psig, and the high side of a system can run well over 1,000 psig.\n\nIts **critical temperature is about 88°F**. Above that, CO2 cannot condense, so in warm weather the system runs **transcritical** and the condenser acts as a **gas cooler**. Its **triple point** is about 60 psig. If liquid CO2 drops below that pressure, it turns to **dry ice**, which can block lines and relief valves.",
+        "tip": "Only work on CO2 with gauges, hoses and components rated for it, and follow the manufacturer's procedure for charging and venting to stay above the triple point."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A CO2 system is rejecting heat on a 95°F day. What is happening on the high side?",
+        "choices": [
+          "It is transcritical: the gas is cooled but does not condense in the gas cooler",
+          "It condenses normally at about 95°F",
+          "It turns to dry ice in the gas cooler",
+          "The system must shut down above 88°F"
+        ],
+        "answer": 0,
+        "explain": "Above the critical temperature of about 88°F there is no condensing. The gas cooler removes heat from a dense supercritical fluid, and liquid forms only after the pressure is dropped."
+      },
+      {
+        "type": "tf",
+        "prompt": "Venting liquid CO2 straight down to atmospheric pressure can form dry ice inside the line.",
+        "answer": true,
+        "explain": "Below the triple point pressure of about 60 psig, liquid CO2 cannot exist. It becomes solid and vapor. Dry ice can plug a line and trap pressure behind it."
+      }
+    ],
+    "flashcards": [
+      { "q": "What is temperature glide?", "a": "The difference between bubble point and dew point of a blend at one pressure." },
+      { "q": "Which point for superheat?", "a": "Dew point." },
+      { "q": "Which point for subcooling?", "a": "Bubble point." },
+      { "q": "How do you charge a zeotropic blend?", "a": "As liquid from the cylinder, to avoid fractionation." },
+      { "q": "What does A2L mean?", "a": "Low toxicity, mildly flammable. Examples: R-454B and R-32." },
+      { "q": "CO2 critical temperature and triple point?", "a": "About 88°F critical. Triple point about 60 psig, below which liquid turns to dry ice." }
+    ]
+  },
+  {
+    "id": "t5-walkins-ice",
+    "tier": 5,
+    "title": "Walk-ins, reach-ins and ice machines",
+    "summary": "Infiltration, airflow and icing patterns in boxes, plus how an ice machine makes and drops ice.",
+    "minutes": 8,
+    "tags": ["commercial-refrigeration", "diagnostics", "airflow"],
+    "why": "Most restaurant and store calls are warm boxes and ice machines that stopped making ice. Many of them are door, airflow or cleaning problems you can find before you ever connect gauges.",
+    "objectives": [
+      "Find infiltration problems at doors and openings",
+      "Read coil icing patterns to narrow down the cause",
+      "Describe the fill, freeze and harvest sequence of an ice machine",
+      "Decide what to check first on common calls"
+    ],
+    "cards": [
+      {
+        "type": "concept",
+        "title": "Infiltration load",
+        "body": "Every time warm, humid air gets into a box, the system has to cool it and freeze out its moisture. This **infiltration load** is often the biggest avoidable load on a walk-in.\n\nLook at the **door gaskets**, the door closer and latch, and the sweep at the bottom. **Strip curtains** cut air exchange while the door is open. On freezers, **door frame heaters** stop the gasket freezing to the frame, and a heated pressure relief port lets the door open after it closes.",
+        "tip": "Heavy, fluffy frost near the door or on the coil face nearest the door usually means air is leaking in."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A walk-in freezer coil frosts over between defrosts, and there is snow on the ceiling near the door. What do you check first?",
+        "choices": [
+          "Door gaskets, closer, heater and how long the door is left open",
+          "Refrigerant charge",
+          "Compressor amp draw",
+          "Condenser fan motor"
+        ],
+        "answer": 0,
+        "explain": "Snow near the door and rapid frosting point to humid air getting in. Fix the infiltration before changing defrost settings or the charge."
+      },
+      {
+        "type": "concept",
+        "title": "Reading coil icing patterns",
+        "body": "The frost pattern tells a story. **Even, heavy frost over the whole coil** points to a defrost problem, too much moisture getting in, or poor airflow.\n\n**Frost only on the first few passes** after the expansion valve, with the rest of the coil bare, points to a starved coil: low charge, a restricted drier or an underfeeding valve. **Ice at the bottom and in the pan** points to the drain or its heater.\n\nAlso check that every **evaporator fan** runs, turns the right way and has its blade."
+      },
+      {
+        "type": "match",
+        "prompt": "Match each icing pattern to its most likely cause.",
+        "pairs": [
+          ["Whole coil packed with frost", "Defrost failure or infiltration"],
+          ["Frost only at the coil inlet", "Starved coil or low charge"],
+          ["Ice in pan and bottom rows", "Drain or drain heater problem"]
+        ],
+        "explain": "A fully iced coil is a defrost, moisture or airflow issue. A partly frosted coil is short of refrigerant. Ice building from the bottom is water that could not drain."
+      },
+      {
+        "type": "concept",
+        "title": "Product loading and airflow",
+        "body": "The evaporator can only cool air that reaches it and returns. Product stacked against the coil, up to the ceiling or tight to the walls **blocks the air path** and leaves warm spots.\n\nA box is built to **hold** cold product, not to pull down large loads of warm product. A delivery of warm product can keep the box above setpoint for hours with nothing wrong. In a reach-in, check that shelves are not lined with foil or trays that block air."
+      },
+      {
+        "type": "tf",
+        "prompt": "A walk-in cooler that runs warm for a few hours after a large warm delivery always has a refrigeration fault.",
+        "answer": false,
+        "explain": "Storage boxes are sized mainly to hold temperature. A big warm load can exceed capacity for a while. Ask what was loaded and when before diagnosing the equipment."
+      },
+      {
+        "type": "concept",
+        "title": "How a cuber makes ice",
+        "body": "A typical cube ice machine repeats three steps. **Fill**: the water valve fills the sump. **Freeze**: a pump runs water over the cold evaporator plate and ice builds. **Harvest**: when a thickness probe, timer or pressure signal says the ice is ready, hot gas warms the plate and the slab drops into the bin.\n\nA **bin control** stops the machine when the bin is full. Exact sequences and signals differ by manufacturer, so use the service manual for that model."
+      },
+      {
+        "type": "order",
+        "prompt": "Put one ice-making cycle in order.",
+        "items": [
+          "The water valve fills the sump",
+          "The pump runs water over the cold evaporator",
+          "Ice builds to full thickness",
+          "Hot gas warms the evaporator plate",
+          "Ice drops into the bin"
+        ],
+        "explain": "Fill, then freeze, then harvest. Harvest starts when the control senses the ice is ready, and hot gas releases it from the plate."
+      },
+      {
+        "type": "concept",
+        "title": "Scale, water and cleaning",
+        "body": "As water freezes, minerals stay behind and form **scale** on the evaporator, sensors and water system. Scale makes ice stick during harvest, causes long cycles and can trip safeties.\n\nCleaning is two jobs. First **descale** with a cleaner approved for that machine, since some evaporator plating needs a nickel-safe product. Then **sanitize** to kill slime and bacteria. A good water filter and regular changes slow the problem down.",
+        "tip": "Use only the chemicals and mix ratios in the manual, and never mix cleaner and sanitizer together."
+      },
+      {
+        "type": "mcq",
+        "prompt": "An ice machine makes cloudy, incomplete cubes and ice hangs on the plate at harvest. What is the most likely cause?",
+        "choices": [
+          "Scale on the evaporator and water system",
+          "Too much refrigerant",
+          "A bin control stuck closed",
+          "Incoming water that is too cold"
+        ],
+        "answer": 0,
+        "explain": "Scale roughens the plate so ice sticks, and it clogs the water distributor so cubes form badly. Clean and sanitize, then recheck the cycle."
+      },
+      {
+        "type": "concept",
+        "title": "What to check first",
+        "body": "On a warm box: the setpoint and controller, the door and gaskets, the evaporator for ice and running fans, then the condenser for dirt and airflow. Most calls end there.\n\nOn an ice machine: water supply and filter, the bin control, a dirty condenser or air filter, room and water temperature, and how clean the machine is. Ice production drops as the air and incoming water get warmer, so compare output with the manufacturer's chart for those conditions before calling it low."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A restaurant says the ice machine cannot keep up on summer afternoons, but it is fine in the morning. What do you check first?",
+        "choices": [
+          "Condenser cleanliness, air temperature around the machine and incoming water temperature",
+          "The compressor for failed valves",
+          "The refrigerant charge by adding some",
+          "The harvest hot gas valve by replacing it"
+        ],
+        "answer": 0,
+        "explain": "Ice output falls as air and water temperature rise. A dirty condenser or a machine boxed into a hot kitchen corner is far more common than a refrigeration fault."
+      },
+      {
+        "type": "mcq",
+        "prompt": "One of two evaporator fans in a walk-in cooler has stopped. What happens?",
+        "choices": [
+          "Airflow drops, part of the coil ices and the box warms",
+          "The remaining fan speeds up to make up for it",
+          "Suction pressure rises",
+          "Nothing, because one fan is a spare"
+        ],
+        "answer": 0,
+        "explain": "Less air across the coil means less heat picked up. The coil runs colder, frosts more and the box temperature climbs. Check every fan on every warm box call."
+      }
+    ],
+    "flashcards": [
+      { "q": "What is infiltration load?", "a": "Heat and moisture from outside air entering the box through doors and gaps." },
+      { "q": "What does a strip curtain do?", "a": "Cuts air exchange while the door is open." },
+      { "q": "Frost only at the coil inlet means?", "a": "A starved coil: low charge, restriction or an underfeeding valve." },
+      { "q": "Three steps of an ice machine cycle?", "a": "Fill, freeze, harvest." },
+      { "q": "Order for cleaning an ice machine?", "a": "Descale first, then sanitize, using approved chemicals." },
+      { "q": "First checks on a warm box?", "a": "Setpoint, door and gaskets, evaporator ice and fans, then the condenser." }
+    ]
+  }
+]

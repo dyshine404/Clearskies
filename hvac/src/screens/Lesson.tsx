@@ -1,6 +1,7 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { isQuestion, lessonById, resourcesFor, tierLabel, tierOf, type QuestionCard } from '../lib/content';
-import { addXp, completeLesson, recordAnswer } from '../lib/store';
+import { addXp, completeLesson, recordAnswer, update, useStore } from '../lib/store';
+import { stopVoice, syncMusic, toggleVoice, useVoice } from '../lib/audio';
 import { fx } from '../lib/fx';
 import { Question } from '../components/Question';
 import { VisualView } from '../components/Visuals';
@@ -8,6 +9,28 @@ import { Icon, tagIcon } from '../components/Icons';
 import { CloseButton, Confetti, Rich, Ring, go } from '../components/ui';
 
 interface Step { index: number; retry: boolean }
+
+/** Play / pause pill for one narration clip, with a progress fill. */
+function Listen({ lesson, clip }: { lesson: string; clip: string }) {
+  const v = useVoice(lesson, clip);
+  if (!v.available) return null;
+  return (
+    <button className={`listen ${v.playing ? 'on' : ''}`} onClick={() => toggleVoice(lesson, clip, v.progress >= 1)} aria-label={v.playing ? 'Pause narration' : 'Play narration'}>
+      <i style={{ width: `${v.progress * 100}%` }} />
+      <Icon name={v.playing ? 'pause' : 'play'} size={15} stroke={2.4} /><span>{v.playing ? 'Pause' : v.progress >= 1 ? 'Listen again' : v.progress > 0 ? 'Resume' : 'Listen'}</span>
+    </button>
+  );
+}
+/** Narration and music switches that sit in the lesson's top bar. */
+function AudioToggles() {
+  const s = useStore();
+  return (
+    <>
+      <button className={`icon-btn mini ${s.voice ? 'lit' : ''}`} onClick={() => { update((x) => { x.voice = !x.voice; }); if (s.voice) stopVoice(); }} aria-label={s.voice ? 'Turn narration off' : 'Turn narration on'}><Icon name={s.voice ? 'sound' : 'mute'} size={18} /></button>
+      <button className={`icon-btn mini ${s.music ? 'lit' : ''}`} onClick={() => { update((x) => { x.music = !x.music; }); syncMusic(); }} aria-label={s.music ? 'Turn music off' : 'Turn music on'}><Icon name="music" size={18} /></button>
+    </>
+  );
+}
 
 export function LessonScreen({ id }: { id: string }) {
   const lesson = lessonById(id);
@@ -17,6 +40,11 @@ export function LessonScreen({ id }: { id: string }) {
   const [missed, setMissed] = useState<number[]>([]);
   const [earned, setEarned] = useState(0);
   const total = useMemo(() => lesson?.cards.filter(isQuestion).length || 0, [lesson]);
+  const voiceOn = useStore().voice;
+  const current = phase === 'run' && lesson ? lesson.cards[queue[pos]?.index] : undefined;
+  const clip = current?.type === 'concept' ? String(queue[pos].index) : '';
+  // read each teaching card aloud as it appears; stop when the learner moves on
+  useEffect(() => { if (clip && voiceOn) toggleVoice(id, clip, true); return stopVoice; }, [id, clip, pos, voiceOn]);
   if (!lesson) return <div className="screen"><p>Lesson not found.</p><button className="btn" onClick={() => go('/learn')}>Back to lessons</button></div>;
   const tier = tierOf(lesson.tier);
   const accent = { '--a1': tier.color, '--a2': tier.color2 } as React.CSSProperties;
@@ -24,12 +52,12 @@ export function LessonScreen({ id }: { id: string }) {
   if (phase === 'intro') {
     return (
       <div className="screen lesson-intro" style={accent}>
-        <button className="icon-btn" onClick={() => go('/learn')} aria-label="Close"><Icon name="x" /></button>
+        <div className="run-top"><button className="icon-btn" onClick={() => go('/learn')} aria-label="Close"><Icon name="x" /></button><span className="grow" /><AudioToggles /></div>
         <div className="hero-badge"><Icon name={tagIcon(lesson.tags)} size={44} stroke={1.5} /></div>
         <div className="eyebrow">{tierLabel(lesson.tier)}</div>
         <h1>{lesson.title}</h1>
         <div className="meta-row"><span><Icon name="clock" size={16} /> {lesson.minutes} min</span><span><Icon name="practice" size={16} /> {total} questions</span></div>
-        <div className="card why"><div className="eyebrow">Why it matters on the job</div><p>{lesson.why}</p></div>
+        <div className="card why"><div className="row between"><div className="eyebrow">Why it matters on the job</div><Listen lesson={lesson.id} clip="why" /></div><p>{lesson.why}</p></div>
         <div className="card"><div className="eyebrow">After this lesson you can</div>
           <ul className="ticks">{lesson.objectives.map((o) => <li key={o}><Icon name="check" size={16} stroke={2.6} />{o.replace(/^After this lesson,? you can\s*/i, '').replace(/^./, (c) => c.toUpperCase())}</li>)}</ul>
         </div>
@@ -89,11 +117,12 @@ export function LessonScreen({ id }: { id: string }) {
         <CloseButton onClose={() => go('/learn')} />
         <div className="bar"><div style={{ width: `${(pos / queue.length) * 100}%` }} /></div>
         <span className="run-count">{pos + 1}/{queue.length}</span>
+        <AudioToggles />
       </div>
       <div className="slide" key={pos}>
         {card.type === 'concept' ? (
           <>
-            <div className="eyebrow">{lesson.title}</div>
+            <div className="row between"><div className="eyebrow">{lesson.title}</div><Listen lesson={lesson.id} clip={String(step.index)} /></div>
             <h2 className="concept-title">{card.title}</h2>
             {card.visual && <VisualView kind={card.visual} />}
             <div className="prose"><Rich text={card.body} /></div>

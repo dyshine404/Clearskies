@@ -7,7 +7,7 @@ export type Grade = 'again' | 'hard' | 'good' | 'easy';
 
 export interface SrsItem { box: number; due: number; seen: number; lapses: number }
 export interface State {
-  onboarded: boolean; name: string; goal: number; startTier: number; sound: boolean;
+  onboarded: boolean; name: string; goal: number; startTier: number; sound: boolean; music: boolean; voice: boolean;
   xp: number; streak: number; lastDay: number; days: Record<string, number>;
   lessons: Record<string, { best: number; done: number; at: number }>;
   srs: Record<string, SrsItem>;
@@ -18,7 +18,7 @@ export interface State {
 
 const KEY = 'superheat.v1';
 const fresh = (): State => ({
-  onboarded: false, name: '', goal: 50, startTier: 1, sound: true, xp: 0, streak: 0, lastDay: 0, days: {},
+  onboarded: false, name: '', goal: 50, startTier: 1, sound: true, music: true, voice: true, xp: 0, streak: 0, lastDay: 0, days: {},
   lessons: {}, srs: {}, faults: {}, best: { gauge: 0, match: 0, exam: {} }, answered: 0, correct: 0,
 });
 

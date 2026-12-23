@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { LESSONS, RESOURCES, SCIENCE, TIERS } from '../lib/content';
+import { TRACKS, stopVoice, syncMusic } from '../lib/audio';
 import { LEVELS, levelOf, liveStreak, mastery, resetAll, today, update, useStore } from '../lib/store';
 import { Icon } from '../components/Icons';
 import { Ring } from '../components/ui';
@@ -48,10 +49,16 @@ export function Me() {
           </div>
           <div className="card"><div className="eyebrow">Settings</div>
             <div className="row between set"><span>Daily goal</span><div className="seg small">{[30, 50, 100].map((g) => <button key={g} className={s.goal === g ? 'on' : ''} onClick={() => update((x) => { x.goal = g; })}>{g} XP</button>)}</div></div>
+            <div className="row between set"><span>Narration</span><div className="seg small"><button className={s.voice ? 'on' : ''} onClick={() => update((x) => { x.voice = true; })}>On</button><button className={!s.voice ? 'on' : ''} onClick={() => { update((x) => { x.voice = false; }); stopVoice(); }}>Off</button></div></div>
+            <div className="row between set"><span>Music</span><div className="seg small"><button className={s.music ? 'on' : ''} onClick={() => { update((x) => { x.music = true; }); syncMusic(); }}>On</button><button className={!s.music ? 'on' : ''} onClick={() => { update((x) => { x.music = false; }); syncMusic(); }}>Off</button></div></div>
             <div className="row between set"><span>Sound effects</span><div className="seg small"><button className={s.sound ? 'on' : ''} onClick={() => update((x) => { x.sound = true; })}>On</button><button className={!s.sound ? 'on' : ''} onClick={() => update((x) => { x.sound = false; })}>Off</button></div></div>
             {armed
               ? <div className="row gap"><button className="btn small ghost" onClick={() => setArmed(false)}>Keep my progress</button><button className="btn small danger" onClick={resetAll}>Erase everything</button></div>
               : <button className="link danger" onClick={() => setArmed(true)}>Reset all progress</button>}
+          </div>
+          <div className="card"><div className="eyebrow">Audio credits</div>
+            <p className="muted small">Music: {TRACKS.map((t) => `"${t.title}"`).join(', ')} by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0, creativecommons.org/licenses/by/4.0</p>
+            <p className="muted small">Narration: computer-generated with the open-source Kokoro text-to-speech model (Apache 2.0 licence).</p>
           </div>
         </>
       )}
